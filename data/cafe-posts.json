@@ -3,8 +3,14 @@
   "cafeId": "31098081",
   "menuId": "21",
   "boardTitle": "슬요 똥글",
-  "fetchedAt": "2026-11-29T03:03:39.966Z",
+  "fetchedAt": "2026-11-29T12:00:18.836Z",
   "posts": [
+    {
+      "id": "40846",
+      "title": "휴방하니까",
+      "publishedAt": "2026-11-29T13:36:44.217+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40846"
+    },
     {
       "id": "40820",
       "title": "짐 일어나따",
@@ -28,12 +34,6 @@
       "title": "8만이라니.. ㅠㅠ",
       "publishedAt": "2026-11-24T14:21:02.553+09:00",
       "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40734"
-    },
-    {
-      "id": "40724",
-      "title": "콜오브듀티",
-      "publishedAt": "2026-11-23T17:21:01.780+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40724"
     }
   ]
 }
