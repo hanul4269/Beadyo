@@ -3,8 +3,20 @@
   "cafeId": "31098081",
   "menuId": "21",
   "boardTitle": "슬요 똥글",
-  "fetchedAt": "2026-12-01T00:24:56.410Z",
+  "fetchedAt": "2026-12-01T16:40:45.065Z",
   "posts": [
+    {
+      "id": "40871",
+      "title": "모지??",
+      "publishedAt": "2026-12-01T20:33:03.087+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40871"
+    },
+    {
+      "id": "40868",
+      "title": "힣",
+      "publishedAt": "2026-12-01T18:49:02.820+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40868"
+    },
     {
       "id": "40860",
       "title": "오늘의 일기",
@@ -22,18 +34,6 @@
       "title": "야심한 밤",
       "publishedAt": "2026-11-30T00:35:54.293+09:00",
       "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40852"
-    },
-    {
-      "id": "40846",
-      "title": "휴방하니까",
-      "publishedAt": "2026-11-29T13:36:44.217+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40846"
-    },
-    {
-      "id": "40820",
-      "title": "짐 일어나따",
-      "publishedAt": "2026-11-27T16:00:20.970+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40820"
     }
   ]
 }
