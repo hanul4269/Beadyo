@@ -3,8 +3,14 @@
   "cafeId": "31098081",
   "menuId": "21",
   "boardTitle": "슬요 똥글",
-  "fetchedAt": "2026-11-30T11:46:58.681Z",
+  "fetchedAt": "2026-12-01T00:24:56.410Z",
   "posts": [
+    {
+      "id": "40860",
+      "title": "오늘의 일기",
+      "publishedAt": "2026-12-01T05:17:45.273+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40860"
+    },
     {
       "id": "40853",
       "title": "나 이세돌 팝업스토어 자만추 했어",
@@ -28,12 +34,6 @@
       "title": "짐 일어나따",
       "publishedAt": "2026-11-27T16:00:20.970+09:00",
       "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40820"
-    },
-    {
-      "id": "40800",
-      "title": "헤헤",
-      "publishedAt": "2026-11-26T16:18:28.187+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40800"
     }
   ]
 }
