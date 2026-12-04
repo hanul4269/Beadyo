@@ -3,8 +3,14 @@
   "cafeId": "31098081",
   "menuId": "21",
   "boardTitle": "슬요 똥글",
-  "fetchedAt": "2026-12-03T16:37:41.871Z",
+  "fetchedAt": "2026-12-04T09:01:54.832Z",
   "posts": [
+    {
+      "id": "40899",
+      "title": "봐떠?",
+      "publishedAt": "2026-12-04T16:29:35.810+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40899"
+    },
     {
       "id": "40888",
       "title": "내일 점심에 크리스마스 곡 발매 되자나",
@@ -28,12 +34,6 @@
       "title": "모지??",
       "publishedAt": "2026-12-01T20:33:03.087+09:00",
       "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40871"
-    },
-    {
-      "id": "40868",
-      "title": "힣",
-      "publishedAt": "2026-12-01T18:49:02.820+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40868"
     }
   ]
 }
