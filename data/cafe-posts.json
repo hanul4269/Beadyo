@@ -3,8 +3,14 @@
   "cafeId": "31098081",
   "menuId": "21",
   "boardTitle": "슬요 똥글",
-  "fetchedAt": "2026-12-05T09:08:08.853Z",
+  "fetchedAt": "2026-12-05T18:03:23.509Z",
   "posts": [
+    {
+      "id": "40912",
+      "title": "혹시 뒷북으로",
+      "publishedAt": "2026-12-05T20:12:16.857+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40912"
+    },
     {
       "id": "40908",
       "title": "마지막 휴식날!",
@@ -28,12 +34,6 @@
       "title": "집에 냐냐 놀러왔는데",
       "publishedAt": "2026-12-03T22:36:30.300+09:00",
       "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40887"
-    },
-    {
-      "id": "40881",
-      "title": "오늘",
-      "publishedAt": "2026-12-02T21:29:36.080+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40881"
     }
   ]
 }
