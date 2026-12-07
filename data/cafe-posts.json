@@ -3,8 +3,26 @@
   "cafeId": "31098081",
   "menuId": "21",
   "boardTitle": "슬요 똥글",
-  "fetchedAt": "2026-12-07T04:17:45.645Z",
+  "fetchedAt": "2026-12-07T16:23:23.773Z",
   "posts": [
+    {
+      "id": "40951",
+      "title": "장기 휴방에 구슬요가 본 넷플릭스들",
+      "publishedAt": "2026-12-07T16:31:21.610+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40951"
+    },
+    {
+      "id": "40950",
+      "title": "결과!",
+      "publishedAt": "2026-12-07T16:07:04.007+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40950"
+    },
+    {
+      "id": "40949",
+      "title": "현 상황",
+      "publishedAt": "2026-12-07T15:01:34.467+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40949"
+    },
     {
       "id": "40948",
       "title": "좀 있다",
@@ -16,24 +34,6 @@
       "title": "다 해봤는데 안켜진다 ㅠㅠ",
       "publishedAt": "2026-12-06T20:49:53.523+09:00",
       "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40940"
-    },
-    {
-      "id": "40937",
-      "title": "옹?",
-      "publishedAt": "2026-12-06T20:02:02.460+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40937"
-    },
-    {
-      "id": "40930",
-      "title": "조심히 들어가",
-      "publishedAt": "2026-12-06T15:47:47.720+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40930"
-    },
-    {
-      "id": "40926",
-      "title": "우아..",
-      "publishedAt": "2026-12-06T13:00:20.770+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40926"
     }
   ]
 }
