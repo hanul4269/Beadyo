@@ -3,8 +3,14 @@
   "cafeId": "31098081",
   "menuId": "21",
   "boardTitle": "슬요 똥글",
-  "fetchedAt": "2026-12-08T05:27:38.127Z",
+  "fetchedAt": "2026-12-08T17:13:07.761Z",
   "posts": [
+    {
+      "id": "40958",
+      "title": "ㅠㅠㅠ",
+      "publishedAt": "2026-12-08T14:34:10.920+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40958"
+    },
     {
       "id": "40951",
       "title": "장기 휴방에 구슬요가 본 넷플릭스들",
@@ -28,12 +34,6 @@
       "title": "좀 있다",
       "publishedAt": "2026-12-07T12:14:54.263+09:00",
       "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40948"
-    },
-    {
-      "id": "40940",
-      "title": "다 해봤는데 안켜진다 ㅠㅠ",
-      "publishedAt": "2026-12-06T20:49:53.523+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40940"
     }
   ]
 }
