@@ -15,7 +15,7 @@ html[data-page][data-site-backdrop="home"] {
     background-attachment: fixed;
 }
 /* Desktop keeps the forest on HOME only; archive pages retain the same quiet solid surfaces. */
-html[data-page="index"][data-site-backdrop="home"]:has(body.home-view) {
+html[data-page="index"][data-site-backdrop="home"]:has(body.forest-shell) {
     background-image: linear-gradient(var(--site-backdrop-wash), var(--site-backdrop-wash)), url('assets/home/forest-background.webp');
 }
 /* Phones show the HOME forest behind every page. A fixed layer (not the html background) keeps it
@@ -108,30 +108,31 @@ html[data-page="nikke"][data-site-backdrop="home"] .storyline-embed {
     background: transparent !important;
 }
 
-/* HOME's header sits over the forest; other menus keep their original green header. */
-html[data-page="index"][data-site-backdrop="home"] body.home-view {
+/* The header sits over the forest on HOME, and on phones for every menu (body.forest-shell). */
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell {
     --header-bg: transparent;
     --tab-hover: rgba(244,248,239,.32);
 }
-html[data-page="index"][data-site-backdrop="home"][data-theme="dark"] body.home-view {
+html[data-page="index"][data-site-backdrop="home"][data-theme="dark"] body.forest-shell {
     --tab-hover: rgba(15,23,15,.32);
 }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header { background: transparent; }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .header-top { border-bottom-color: var(--site-backdrop-line); }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .logo-text { color: var(--ink); }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .header-links { background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); border-radius: 999px; }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header :is(.header-link, .quick-menu-btn, #signout-btn) { color: var(--ink); border-color: var(--site-backdrop-line); }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .quick-menu-btn { background: var(--site-backdrop-control); }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .tab { color: var(--ink); }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .tab:hover { color: var(--accent-dark); }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .tab.active { color: var(--accent-dark); background: transparent; border-bottom-color: var(--accent-dark); }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .tab-icon { background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); box-shadow: none; }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .tab.active .tab-icon { background: var(--accent-light); border-color: var(--accent-dark); }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .subtab { color: var(--ink); background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .subtab.active { color: var(--accent-dark); background: var(--surface); }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .live-badge { color: var(--ink); background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header .live-badge.is-live { color: var(--site-backdrop-live); border-color: currentColor; }
-html[data-page="index"][data-site-backdrop="home"] body.home-view .header :is(a, button, .tab):focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 2px; }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header { background: transparent; }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .header-top { border-bottom-color: var(--site-backdrop-line); }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .logo-text { color: var(--ink); }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .header-links { background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); border-radius: 999px; }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header :is(.header-link, .quick-menu-btn, #signout-btn) { color: var(--ink); border-color: var(--site-backdrop-line); }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .quick-menu-btn { background: var(--site-backdrop-control); }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .tab { color: var(--ink); }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .tab:hover { color: var(--accent-dark); }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .tab.active { color: var(--accent-dark); background: transparent; border-bottom-color: var(--accent-dark); }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .tab-icon { background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); box-shadow: none; }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .tab.active .tab-icon { background: var(--accent-light); border-color: var(--accent-dark); }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .subtab { color: var(--ink); background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .subtab.active { color: #fff; background: var(--accent-dark); border-color: var(--accent-dark); }
+html[data-page="index"][data-site-backdrop="home"][data-theme="dark"] body.forest-shell .header .subtab.active { color: #14200e; }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .live-badge { color: var(--ink); background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header .live-badge.is-live { color: var(--site-backdrop-live); border-color: currentColor; }
+html[data-page="index"][data-site-backdrop="home"] body.forest-shell .header :is(a, button, .tab):focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 2px; }
 html[data-page="index"][data-site-backdrop="home"] .site-footer { background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); }
 
 /* Warm, readable filter shelves connect the archive pages to the forest. */

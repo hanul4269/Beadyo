@@ -1,6 +1,7 @@
 /* HOME only. Existing pages inherit no rules from this module. */
-/* HOME shares one static backdrop across the shell, header and content. */
-body.home-view {
+/* HOME (and every menu on phones) shares one static backdrop across the shell, header and content.
+   index-app.js sets body.forest-shell for those views. */
+body.forest-shell {
     --home-background-wash: rgba(244,248,239,.58);
     --home-control-surface: rgba(244,248,239,.82);
     --home-control-line: rgba(40,66,45,.22);
@@ -13,7 +14,7 @@ body.home-view {
     background-position: center;
     background-repeat: no-repeat;
 }
-html[data-theme="dark"] body.home-view {
+html[data-theme="dark"] body.forest-shell {
     --home-background-wash: rgba(15,23,15,.58);
     --home-control-surface: rgba(15,23,15,.82);
     --home-control-line: rgba(224,243,217,.25);
@@ -21,26 +22,26 @@ html[data-theme="dark"] body.home-view {
     --tab-hover: rgba(15,23,15,.32);
 }
 .home-root { overflow-y: auto; background: transparent; color: var(--ink); overscroll-behavior: contain; }
-html body.home-view .content { background: transparent; }
-body.home-view .header { background: transparent; }
-body.home-view .header .header-top { border-bottom-color: var(--home-control-line); }
-body.home-view .header .logo-text { color: var(--ink); }
-body.home-view .header .header-links { background: var(--home-control-surface); border-color: var(--home-control-line); }
-body.home-view .header .header-link,
-body.home-view .header .quick-menu-btn,
-body.home-view .header #signout-btn { color: var(--ink); border-color: var(--home-control-line); }
-body.home-view .header .quick-menu-btn { background: var(--home-control-surface); }
-body.home-view .header .tab { color: var(--ink); }
-body.home-view .header .tab:hover { color: var(--accent-dark); }
-body.home-view .header .tab.active { color: var(--ink); background: transparent; border-bottom-color: var(--home-control-line); }
-body.home-view .header .tab.active .tab-icon { border-color: var(--ink); }
-body.home-view .header .tab-icon { background: var(--home-control-surface); border-color: var(--home-control-line); box-shadow: none; }
-body.home-view .header .live-badge { color: var(--ink); background: var(--home-control-surface); border-color: var(--home-control-line); }
-body.home-view .header .live-badge.is-live { color: var(--home-live-color); background: var(--home-control-surface); border-color: currentColor; }
-body.home-view .header :is(a,button,.tab):focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 2px; }
-html body.home-view .site-footer { background: var(--home-control-surface); border-color: var(--home-control-line); }
-body.home-view .explore-nav { background: var(--home-control-surface); border-bottom: 1px solid var(--home-control-line); }
-body.home-view .explore-nav button { color: var(--ink); }
+html body.forest-shell .content { background: transparent; }
+body.forest-shell .header { background: transparent; }
+body.forest-shell .header .header-top { border-bottom-color: var(--home-control-line); }
+body.forest-shell .header .logo-text { color: var(--ink); }
+body.forest-shell .header .header-links { background: var(--home-control-surface); border-color: var(--home-control-line); }
+body.forest-shell .header .header-link,
+body.forest-shell .header .quick-menu-btn,
+body.forest-shell .header #signout-btn { color: var(--ink); border-color: var(--home-control-line); }
+body.forest-shell .header .quick-menu-btn { background: var(--home-control-surface); }
+body.forest-shell .header .tab { color: var(--ink); }
+body.forest-shell .header .tab:hover { color: var(--accent-dark); }
+body.forest-shell .header .tab.active { color: var(--ink); background: transparent; border-bottom-color: var(--home-control-line); }
+body.forest-shell .header .tab.active .tab-icon { border-color: var(--ink); }
+body.forest-shell .header .tab-icon { background: var(--home-control-surface); border-color: var(--home-control-line); box-shadow: none; }
+body.forest-shell .header .live-badge { color: var(--ink); background: var(--home-control-surface); border-color: var(--home-control-line); }
+body.forest-shell .header .live-badge.is-live { color: var(--home-live-color); background: var(--home-control-surface); border-color: currentColor; }
+body.forest-shell .header :is(a,button,.tab):focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 2px; }
+html body.forest-shell .site-footer { background: var(--home-control-surface); border-color: var(--home-control-line); }
+body.forest-shell .explore-nav { background: var(--home-control-surface); border-bottom: 1px solid var(--home-control-line); }
+body.forest-shell .explore-nav button { color: var(--ink); }
 .home-root *, .home-root *::before, .home-root *::after { box-sizing: border-box; }
 .home-root .home-wrap { max-width: 1160px; margin: 0 auto; padding: 28px 28px 36px; }
 .home-root .home-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
@@ -189,7 +190,7 @@ body.home-view .explore-nav button { color: var(--ink); }
     .home-root .home-news-copy .home-item-date { font-size: 11px; }
 }
 
-body.home-view .explore-nav button.active { color: var(--accent-dark); background: transparent; box-shadow: inset 0 -3px var(--accent-dark); }
+body.forest-shell .explore-nav button.active { color: var(--accent-dark); background: transparent; box-shadow: inset 0 -3px var(--accent-dark); }
 
 .home-root .home-news-copy .home-item-title { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; overflow-wrap:anywhere; line-height:1.55; }
 .home-root .monthly-counts { display:flex; flex-wrap:wrap; gap:14px 24px; margin:14px 0 20px; }

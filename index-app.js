@@ -1141,9 +1141,20 @@ function openCalendarDate(date) {
     invokeCalendarFrameFunction('openCalendarDate', [date]);
 }
 
+// The header sits over the forest photo on HOME, and on phones for every menu.
+const FOREST_SHELL_PHONE_QUERY = window.matchMedia('(max-width: 640px)');
+
+function syncForestShell() {
+    document.body.classList.toggle('forest-shell', document.body.classList.contains('home-view') || FOREST_SHELL_PHONE_QUERY.matches);
+}
+
+FOREST_SHELL_PHONE_QUERY.addEventListener('change', syncForestShell);
+syncForestShell();
+
 function switchTab(index, options = {}) {
     const { updateUrl = true, replaceUrl = false } = options;
     document.body.classList.toggle('home-view', index === HOME_TAB_INDEX);
+    syncForestShell();
     document.querySelector('.content').classList.toggle('external-sheet-view', index === 1);
     document.querySelectorAll('.tab').forEach((t, i) => {
         const tabIndex = Number(t.dataset.tabIndex ?? i);

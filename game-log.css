@@ -1,4 +1,4 @@
-@import url('site-backdrop.css?v=mobile-forest-20261211');
+@import url('site-backdrop.css?v=forest-header-20261211');
 
 :root{--accent:#76ad39;--accent-dark:#4f7f25;--accent-soft:#edf5e4;--bg:#f4f5f1;--surface:#fff;--surface-soft:#fafbf8;--ink:#293025;--muted:#7a8172;--line:#e5e9de;--shadow:0 6px 22px #33452109;color-scheme:light}
 html[data-theme="dark"]{--accent:#9bc761;--accent-dark:#bbdc92;--accent-soft:#25351e;--bg:#121a10;--surface:#1b2517;--surface-soft:#202c1c;--ink:#edf3e6;--muted:#a3b098;--line:#35402e;--shadow:0 8px 24px #0002;color-scheme:dark}
