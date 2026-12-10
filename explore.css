@@ -76,3 +76,10 @@
     .start-profile-facts { padding: 10px 14px; }
     .start-profile-facts > div { grid-template-columns: 96px minmax(0, 1fr); gap: 8px; }
 }
+
+/* 폭 319px 이하: 영어 메뉴 이름이 칸을 넘쳐서 한글 이름만 크게 보인다. */
+@media (max-width: 319px) {
+    .explore-nav { padding-inline: 2px; gap: 1px; }
+    .explore-nav button { font-size: 0; letter-spacing: 0; }
+    .explore-nav button span { margin-top: 0; font-size: 12px; font-weight: 800; }
+}
