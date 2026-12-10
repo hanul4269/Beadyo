@@ -51,7 +51,7 @@
     <link rel="stylesheet" href="explore.css?v=device-fit-20261211">
     <script defer src="explore-data.js?v=records-20261114"></script>
     <script defer src="explore.js?v=release-20261011-all"></script>
-    <script defer src="index-app.js?v=device-fit-20261211"></script>
+    <script defer src="index-app.js?v=tight-gaps-20261211"></script>
     <script defer src="explore-shell.js?v=top-nav-20261210"></script>
     <link rel="stylesheet" href="home.css?v=forest-header-20261211">
     <script defer src="home-data.js?v=kst-20261125"></script>
@@ -62,8 +62,8 @@
     <script defer src="monthly.js?v=release-20261011-all"></script>
     <script defer src="video-metadata.js?v=release-20261011-all"></script>
     <script defer src="home.js?v=kst-20261125"></script>
-    <link rel="stylesheet" href="page-footer.css?v=release-20261011-all">
-    <script defer src="page-footer.js?v=release-20261011-all"></script>
+    <link rel="stylesheet" href="page-footer.css?v=safe-bottom-20261211">
+    <script defer src="page-footer.js?v=safe-bottom-20261211"></script>
     <script>
         (() => {
             const key = 'beadyo:theme';
@@ -99,8 +99,9 @@
             display: flex;
             flex-direction: column;
             overflow: hidden;
-            /* Keep pages and their bottom buttons off the iPhone home bar and out of the landscape notch. */
-            padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+            /* 가로 화면에서는 노치 쪽으로 내용이 들어가지 않게 양옆만 비운다.
+               아래쪽 홈 바 자리는 비우지 않고, 각 메뉴의 안내 문구가 그 높이만큼 아래 여백을 가진다(page-footer.css). */
+            padding: 0 env(safe-area-inset-right) 0 env(safe-area-inset-left);
         }
 
         /* ── 헤더 ── */
@@ -110,6 +111,9 @@
             display: flex;
             flex-direction: column;
             position: relative;
+            /* 가로 화면에서도 헤더 배경은 화면 양끝까지 채우고, 내용만 노치 안쪽에 둔다. */
+            margin-inline: calc(-1 * env(safe-area-inset-left, 0px)) calc(-1 * env(safe-area-inset-right, 0px));
+            padding-inline: env(safe-area-inset-left, 0px) env(safe-area-inset-right, 0px);
         }
 
         .header-top {
@@ -622,7 +626,8 @@
                 overflow-x: auto;
                 scrollbar-width: none;
                 gap: 5px;
-                padding-inline: 8px;
+                /* 위 메뉴 줄과 아래 본문 사이에 끼는 빈 공간을 줄인다. */
+                padding: 4px 8px;
             }
             .tab-subnav::-webkit-scrollbar { display: none; }
             .subtab {
@@ -826,14 +831,16 @@
                 height: 100%;
             }
 
+            /* 로고 위·아래 빈 공간을 줄여 휴대폰 첫 화면에 본문이 더 많이 보이게 한다. */
             .header-top {
-                padding: 10px 12px 8px;
-                gap: 6px;
+                padding: 4px 12px 6px;
+                gap: 4px;
             }
 
             .logo-text {
                 font-size: 35px;
                 letter-spacing: 2px;
+                line-height: 1.05;
             }
 
             .logo-mascot {

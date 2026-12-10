@@ -1,5 +1,5 @@
 /* 참가 콘텐츠·같이 본 작품 — '플레이한 게임' 페이지의 기본 스타일 위에 덧붙임 */
-@import url('game-log.css?v=game-images-20261103');
+@import url('game-log.css?v=tight-gaps-20261211');
 
 .copy-buffer{position:fixed;left:-9999px;top:0;opacity:0}
 .toolbar .chip-row{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}

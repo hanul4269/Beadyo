@@ -17,7 +17,7 @@
             </div>
             <div class="footer-line">© 2026 BEADYO 사이트 모든 저작물의 권리는 원저작자에게 있습니다.</div>
         </footer>`;
-    const stylesheet = new URL('page-footer.css?v=release-20261011-all', location.href).href;
+    const stylesheet = new URL('page-footer.css?v=safe-bottom-20261211', location.href).href;
     const home = document.getElementById('frame-7');
     if (!home) {
         mountDocumentFooter(document, window);
@@ -30,10 +30,32 @@
     new MutationObserver(placeHomeFooter).observe(home, { childList: true });
     placeHomeFooter();
 
+    // 아이폰·아이패드 홈 바 자리(화면 아래 안전 여백)는 맨 바깥 문서에서만 잴 수 있다.
+    // 메뉴 문서들은 화면 맨 아래까지 닿으므로, 그 높이를 --beadyo-safe-bottom으로 넘겨
+    // 안내 문구 아래 여백과 바닥 고정 버튼 위치에 쓰게 한다.
+    const safeBottomProbe = document.createElement('div');
+    safeBottomProbe.setAttribute('aria-hidden', 'true');
+    safeBottomProbe.style.cssText = 'position:fixed;left:0;bottom:0;width:0;height:env(safe-area-inset-bottom,0px);visibility:hidden;pointer-events:none';
+    document.body.append(safeBottomProbe);
+    function shareSafeBottom(doc) {
+        doc.documentElement.style.setProperty('--beadyo-safe-bottom', `${safeBottomProbe.offsetHeight}px`);
+    }
+    function shareSafeBottomWithFrames() {
+        document.querySelectorAll('iframe.sheet-frame').forEach(frame => {
+            if (frame.id === 'frame-1') return;
+            let doc;
+            try { doc = frame.contentDocument; } catch { return; }
+            if (doc?.documentElement && doc.location?.origin === location.origin) shareSafeBottom(doc);
+        });
+    }
+    window.addEventListener('resize', shareSafeBottomWithFrames);
+    window.addEventListener('orientationchange', () => setTimeout(shareSafeBottomWithFrames, 300));
+
     function mountFrameFooter(frame) {
         let doc;
         try { doc = frame.contentDocument; } catch { return; }
         if (!doc?.body || !doc.location || doc.location.origin !== location.origin) return;
+        shareSafeBottom(doc);
         mountDocumentFooter(doc, frame.contentWindow);
     }
     function mountDocumentFooter(doc, pageWindow) {

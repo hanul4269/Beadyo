@@ -261,13 +261,13 @@ html[data-theme="dark"] .duplicate-warning { background: #43391f; color: #f1d47b
     .select-row label:nth-child(4), .select-row .reset-btn { grid-column: span 1; }
     /* The sticky header with every filter covered over half the phone screen; let it scroll away and fold the selects. */
     .archive-header { position: relative; }
-    .archive-heading { min-height: 0; padding: 12px 0 10px; }
-    .archive-tools { grid-template-columns: minmax(0, 1fr) auto; padding-bottom: 12px; }
+    .archive-heading { min-height: 0; padding: 6px 0 8px; }
+    .archive-tools { grid-template-columns: minmax(0, 1fr) auto; padding-bottom: 10px; }
     .filter-toggle { display: inline-flex; }
     .select-row { grid-column: 1 / -1; }
     .archive-tools:not(.is-filter-open) .select-row { display: none; }
     .content-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
-    .archive-main { padding-top: 18px; }
+    .archive-main { padding-top: 8px; }
     .card-body { padding: 12px; }
     .card-title { font-size: 17px; }
     .card-summary { font-size: 12px; }

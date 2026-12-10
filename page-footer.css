@@ -101,3 +101,19 @@ body.page-footer-document > .beadyo-page-footer { margin-top: auto; }
 
 /* Keep breathing room after the calendar without enlarging the footer. */
 body.page-footer-document > #mobileScheduleView ~ .outer-layout { margin-bottom: 24px; }
+
+/* 아이폰·아이패드 홈 바 자리까지 안내 문구 배경이 닿게 하고, 글자는 그 위에 둔다.
+   메뉴 문서에서는 바깥 화면이 잰 값(--beadyo-safe-bottom)을, HOME에서는 직접 잰 값을 쓴다. */
+.beadyo-page-footer { padding-bottom: calc(7px + var(--beadyo-safe-bottom, env(safe-area-inset-bottom, 0px))); }
+
+/* 메뉴 문서는 화면 맨 아래까지 닿으므로, 바닥에 붙은 버튼과 알림을 홈 바 높이만큼 올린다. */
+:is(#edit-fab, .fab-menu, .memo-fab, .mobile-add-fab, .toast, .game-toast) {
+    translate: 0 calc(-1 * var(--beadyo-safe-bottom, 0px));
+}
+
+/* 본문 끝에서 안내 문구까지의 여백을 메뉴마다 28px 안팎으로 맞춘다.
+   (노래책 84px, 라이브 기록 60px, 콘텐츠 52px, 노래 44px로 들쭉날쭉했다.) */
+html body.page-footer-document > .sb-body { padding-bottom: 28px; }
+html body.page-footer-document > .sb-body .wc-card { margin-bottom: 0; }
+html body.page-footer-document > .songs-body { padding-bottom: 28px; }
+html body.page-footer-document .archive-main { padding-bottom: 28px; }
