@@ -17,7 +17,7 @@
             </div>
             <div class="footer-line">© 2026 BEADYO 사이트 모든 저작물의 권리는 원저작자에게 있습니다.</div>
         </footer>`;
-    const stylesheet = new URL('page-footer.css?v=footer-bottom-11-20261211', location.href).href;
+    const stylesheet = new URL('page-footer.css?v=footer-even-20261211', location.href).href;
     const home = document.getElementById('frame-7');
     if (!home) {
         mountDocumentFooter(document, window);
