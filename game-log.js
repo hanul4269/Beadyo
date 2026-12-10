@@ -613,7 +613,7 @@
         try {
             return await Promise.race([
                 (async () => {
-                    const response = await fetch('data/game-log-genres.json?v=vod-20261125', { cache: 'no-cache', credentials: 'omit', signal: controller.signal });
+                    const response = await fetch('data/game-log-genres.json?v=vod-20261211', { cache: 'no-cache', credentials: 'omit', signal: controller.signal });
                     if (!response.ok) return null;
                     const data = await response.json();
                     if (!Array.isArray(data.categories) || !data.games || typeof data.games !== 'object') return null;
@@ -630,7 +630,7 @@
         $('games').setAttribute('aria-busy', 'true');
         try {
             const [response, genreData] = await Promise.all([
-                fetch('data/game-log.json?v=vod-webp-20261125', { cache: 'no-cache', credentials: 'omit' }),
+                fetch('data/game-log.json?v=vod-webp-20261211', { cache: 'no-cache', credentials: 'omit' }),
                 loadGenres(),
                 loadCustomRecords(),
                 loadMemos(),

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-11",
   "calendarPeriod": "2026년 5월 1일~10월 27일",
   "videoReview": {
-    "period": "2026-10-31 수집 방송국 전체 목록(2023–2026년) + 2026-11-03~11-24 추가 검토(11월 2~3일 경계 방송 포함)",
-    "totalVods": 1102,
-    "reviewedVods": 1053,
+    "period": "2026-10-31 수집 방송국 전체 목록(2023–2026년) + 2026-11-03~12-11 추가 검토(11월 2~3일 경계 방송 포함)",
+    "totalVods": 1119,
+    "reviewedVods": 1070,
     "restrictedVods": 47,
     "partialVods": 0,
     "pendingVods": 0,
@@ -13,7 +13,7 @@
     "sampleIntervalSeconds": 60,
     "continuousPlaybackReviewed": false,
     "reviewComplete": false,
-    "replayVods": 1068,
+    "replayVods": 1085,
     "clipVods": 34,
     "recheckedOn": "2026-11-02",
     "baseSampleIntervalSeconds": 60,
@@ -32,34 +32,40 @@
     "publicSampleReviewComplete": true,
     "unavailableRecheckedOn": "2026-11-02",
     "latestIncrementalReview": {
-      "reviewedOn": "2026-11-24",
-      "from": "2026-11-15",
-      "through": "2026-11-24",
+      "reviewedOn": "2026-12-11",
+      "from": "2026-11-24",
+      "through": "2026-12-11",
       "vodIds": [
-        212750033,
-        212832027,
-        212930469,
-        212966905,
-        212979531,
-        213000399,
-        213100401,
-        213163665,
-        213178263,
-        213212593,
-        213223797,
-        213252391,
-        213358535,
-        213440689
+        213529433,
+        213546027,
+        213595265,
+        213651381,
+        213665261,
+        213677143,
+        213705093,
+        213781669,
+        214095333,
+        214760369,
+        214797107,
+        214838861,
+        214854865,
+        214858783,
+        214891863,
+        214930631,
+        214967115
       ],
-      "reviewedVods": 14,
-      "directlyViewedSampleFrames": 1959,
+      "reviewedVods": 17,
+      "directlyViewedSampleFrames": 1687,
+      "gapCandidateFramesViewed": 534,
+      "additionalOriginalFramesViewed": 56,
       "baseSampleIntervalSeconds": 120,
-      "addedGames": 7,
+      "gapCandidateScanIntervalSeconds": 15,
+      "addedGames": 9,
       "addedGameDates": 12,
       "previouslyReviewedBoundaryVodIds": [
-        212650121
+        213440689
       ],
-      "scopeNote": "11월 15일 새벽까지의 방송은 기존 검토·기록을 보존하고, 이후 새 공개 다시보기 14개(11월 15일 저녁~24일 새벽)를 120초 간격 장면 표본으로 추가 검토했습니다. 11월 24일 공개 목록 기준이며 클립은 제외했습니다.",
+      "scopeNote": "11월 24일 새벽까지의 방송은 기존 검토·기록을 보존하고, 이후 새 공개 다시보기 17개(11월 24일 저녁~12월 11일 새벽)를 120초 간격 장면 표본과 15초 변화 후보로 추가 검토했습니다. 12월 11일 공개 목록 기준이며 클립은 제외했습니다.",
       "continuousPlaybackReviewed": false,
       "audioReviewed": false
     },
@@ -162,6 +168,44 @@
           212650121
         ],
         "scopeNote": "11월 15일 새벽까지의 방송은 기존 검토·기록을 보존하고, 이후 새 공개 다시보기 14개(11월 15일 저녁~24일 새벽)를 120초 간격 장면 표본으로 추가 검토했습니다. 11월 24일 공개 목록 기준이며 클립은 제외했습니다.",
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      },
+      {
+        "reviewedOn": "2026-12-11",
+        "from": "2026-11-24",
+        "through": "2026-12-11",
+        "vodIds": [
+          213529433,
+          213546027,
+          213595265,
+          213651381,
+          213665261,
+          213677143,
+          213705093,
+          213781669,
+          214095333,
+          214760369,
+          214797107,
+          214838861,
+          214854865,
+          214858783,
+          214891863,
+          214930631,
+          214967115
+        ],
+        "reviewedVods": 17,
+        "directlyViewedSampleFrames": 1687,
+        "gapCandidateFramesViewed": 534,
+        "additionalOriginalFramesViewed": 56,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "addedGames": 9,
+        "addedGameDates": 12,
+        "previouslyReviewedBoundaryVodIds": [
+          213440689
+        ],
+        "scopeNote": "11월 24일 새벽까지의 방송은 기존 검토·기록을 보존하고, 이후 새 공개 다시보기 17개(11월 24일 저녁~12월 11일 새벽)를 120초 간격 장면 표본과 15초 변화 후보로 추가 검토했습니다. 12월 11일 공개 목록 기준이며 클립은 제외했습니다.",
         "continuousPlaybackReviewed": false,
         "audioReviewed": false
       }
@@ -14079,6 +14123,24 @@
       ],
       "dates": [
         {
+          "date": "2026-11-25",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213595265?change_second=15035",
+          "confidence": "video",
+          "eventTitle": "5시) 고물호구 합방 \"그래서 뭐 한다고?\" | \"그날 우리처럼\" 발매",
+          "timestampLabel": "04:10:35",
+          "seconds": 15035,
+          "playedAt": "2026-11-25T20:12:02.650+09:00",
+          "broadcastDate": "2026-11-25",
+          "vodId": 213595265,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        },
+        {
           "date": "2025-06-29",
           "dateEnd": null,
           "sourceLabel": "SOOP 다시보기",
@@ -25226,6 +25288,360 @@
         "label": "공식 게임 이미지",
         "sourceUrl": "https://store.steampowered.com/app/4435490/"
       }
+    },
+    {
+      "id": "how-they-built-the-pyramids",
+      "title": "How They Built the Pyramids",
+      "aliases": [
+        "피라미드 짓기",
+        "하우 데이 빌트 더 피라미드"
+      ],
+      "image": "assets/game-log/how-they-built-the-pyramids-official-20261211.webp",
+      "officialUrl": "https://store.steampowered.com/app/5458210/",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://store.steampowered.com/app/5458210/"
+      },
+      "dates": [
+        {
+          "date": "2026-11-25",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213529433?change_second=22800",
+          "confidence": "video",
+          "eventTitle": "9시 30분) 친구들을 납치해서 피라미드 짓게 만들기  | D-1 듀엣곡 발매🔥",
+          "timestampLabel": "06:20:00",
+          "seconds": 22800,
+          "playedAt": "2026-11-25T00:20:56.000+09:00",
+          "broadcastDate": "2026-11-24",
+          "vodId": 213529433,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213529433?change_second=14160",
+          "confidence": "video",
+          "eventTitle": "9시 30분) 친구들을 납치해서 피라미드 짓게 만들기  | D-1 듀엣곡 발매🔥",
+          "timestampLabel": "03:56:00",
+          "seconds": 14160,
+          "playedAt": "2026-11-24T21:56:53.000+09:00",
+          "broadcastDate": "2026-11-24",
+          "vodId": 213529433,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gonggi-recess",
+      "title": "공기: 쉬는 시간",
+      "aliases": [
+        "Gonggi: Recess",
+        "공기 쉬는 시간",
+        "공기놀이"
+      ],
+      "image": "assets/game-log/gonggi-recess-official-20261211.webp",
+      "officialUrl": "https://store.steampowered.com/app/5475700/",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://store.steampowered.com/app/5475700/"
+      },
+      "dates": [
+        {
+          "date": "2026-11-24",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213529433?change_second=10200",
+          "confidence": "video",
+          "eventTitle": "9시 30분) 친구들을 납치해서 피라미드 짓게 만들기  | D-1 듀엣곡 발매🔥",
+          "timestampLabel": "02:50:00",
+          "seconds": 10200,
+          "playedAt": "2026-11-24T20:50:53.000+09:00",
+          "broadcastDate": "2026-11-24",
+          "vodId": 213529433,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scam-with-your-friends",
+      "title": "Scam With Your Friends",
+      "aliases": [
+        "스캠 위드 유어 프렌즈",
+        "사기 콜센터 게임"
+      ],
+      "image": "assets/game-log/scam-with-your-friends-official-20261211.webp",
+      "officialUrl": "https://store.steampowered.com/app/4954910/",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://store.steampowered.com/app/4954910/"
+      },
+      "dates": [
+        {
+          "date": "2026-11-25",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213595265?change_second=5555",
+          "confidence": "video",
+          "eventTitle": "5시) 고물호구 합방 \"그래서 뭐 한다고?\" | \"그날 우리처럼\" 발매",
+          "timestampLabel": "01:32:35",
+          "seconds": 5555,
+          "playedAt": "2026-11-25T17:34:02.650+09:00",
+          "broadcastDate": "2026-11-25",
+          "vodId": 213595265,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hands-over",
+      "title": "HANDS OVER",
+      "aliases": [
+        "Hands Over",
+        "핸즈 오버"
+      ],
+      "image": "assets/game-log/hands-over-official-20261211.webp",
+      "officialUrl": "https://store.steampowered.com/app/4661070/",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://store.steampowered.com/app/4661070/"
+      },
+      "dates": [
+        {
+          "date": "2026-11-25",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213595265?change_second=8915",
+          "confidence": "video",
+          "eventTitle": "5시) 고물호구 합방 \"그래서 뭐 한다고?\" | \"그날 우리처럼\" 발매",
+          "timestampLabel": "02:28:35",
+          "seconds": 8915,
+          "playedAt": "2026-11-25T18:30:02.650+09:00",
+          "broadcastDate": "2026-11-25",
+          "vodId": 213595265,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forgetax",
+      "title": "ForgeTax",
+      "aliases": [
+        "FORGE TAX",
+        "포지택스",
+        "검 강화하기"
+      ],
+      "image": "assets/game-log/forgetax-official-20261211.webp",
+      "officialUrl": "https://store.steampowered.com/app/5245810/",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://store.steampowered.com/app/5245810/"
+      },
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213705093?change_second=5760",
+          "confidence": "video",
+          "eventTitle": "구구가 오래 (w.타요 힌콕 자희언니 모구구 또오냥 ) | \"그날 우리처럼\" 발매",
+          "timestampLabel": "01:36:00",
+          "seconds": 5760,
+          "playedAt": "2026-11-27T00:35:11.000+09:00",
+          "broadcastDate": "2026-11-26",
+          "vodId": 213705093,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213705093?change_second=840",
+          "confidence": "video",
+          "eventTitle": "구구가 오래 (w.타요 힌콕 자희언니 모구구 또오냥 ) | \"그날 우리처럼\" 발매",
+          "timestampLabel": "00:14:00",
+          "seconds": 840,
+          "playedAt": "2026-11-26T23:13:11.000+09:00",
+          "broadcastDate": "2026-11-26",
+          "vodId": 213705093,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gamble-with-your-friends",
+      "title": "Gamble With Your Friends",
+      "aliases": [
+        "갬블 위드 유어 프렌즈",
+        "Gamble Friends"
+      ],
+      "image": "assets/game-log/gamble-with-your-friends-official-20261211.webp",
+      "officialUrl": "https://store.steampowered.com/app/3892270/",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://store.steampowered.com/app/3892270/"
+      },
+      "dates": [
+        {
+          "date": "2026-11-27",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213705093?change_second=12000",
+          "confidence": "video",
+          "eventTitle": "구구가 오래 (w.타요 힌콕 자희언니 모구구 또오냥 ) | \"그날 우리처럼\" 발매",
+          "timestampLabel": "03:20:00",
+          "seconds": 12000,
+          "playedAt": "2026-11-27T02:19:11.000+09:00",
+          "broadcastDate": "2026-11-26",
+          "vodId": 213705093,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isunchae-tycoon",
+      "title": "이순채 타이쿤",
+      "aliases": [
+        "이순채타이쿤",
+        "아케이드보부상 토스트 게임"
+      ],
+      "image": "assets/game-log/isunchae-tycoon-official-20261211.webp",
+      "officialUrl": "https://arcade-bobusang.pages.dev/toast/",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://arcade-bobusang.pages.dev/toast/"
+      },
+      "dates": [
+        {
+          "date": "2026-12-09",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/214838861?change_second=3480",
+          "confidence": "video",
+          "eventTitle": "7시) 여자배구 중계  SOOPers VS 정관장 ( 승부 예측 투표 중! )",
+          "timestampLabel": "00:58:00",
+          "seconds": 3480,
+          "playedAt": "2026-12-09T17:59:43.000+09:00",
+          "broadcastDate": "2026-12-09",
+          "vodId": 214838861,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "professor-layton-and-the-new-world-of-steam",
+      "title": "레이튼 교수와 증기의 신세계",
+      "aliases": [
+        "Professor Layton and the New World of Steam",
+        "레이튼 증기의 신세계"
+      ],
+      "image": "assets/game-log/professor-layton-and-the-new-world-of-steam-official-20261211.webp",
+      "officialUrl": "https://store.steampowered.com/app/3384600/",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://store.steampowered.com/app/3384600/"
+      },
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/214891863?change_second=1920",
+          "confidence": "video",
+          "eventTitle": "벽부수기",
+          "timestampLabel": "00:32:00",
+          "seconds": 1920,
+          "playedAt": "2026-12-10T00:30:50.000+09:00",
+          "broadcastDate": "2026-12-09",
+          "vodId": 214891863,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "punch-the-walls",
+      "title": "Punch The Walls",
+      "aliases": [
+        "펀치 더 월스",
+        "벽 부수기",
+        "벽부수기"
+      ],
+      "image": "assets/game-log/punch-the-walls-official-20261211.webp",
+      "officialUrl": "https://store.steampowered.com/app/5455340/",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://store.steampowered.com/app/5455340/"
+      },
+      "dates": [
+        {
+          "date": "2026-12-10",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/214891863?change_second=4200",
+          "confidence": "video",
+          "eventTitle": "벽부수기",
+          "timestampLabel": "01:10:00",
+          "seconds": 4200,
+          "playedAt": "2026-12-10T01:08:50.000+09:00",
+          "broadcastDate": "2026-12-09",
+          "vodId": 214891863,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -3,9 +3,9 @@
   "preparedOn": "2026-11-16",
   "channel": "beadyo97",
   "coverage": {
-    "period": "2026-10-31 수집 방송국 전체 목록(2023–2026년) + 2026-11-03~11-24 추가 검토(11월 2~3일 경계 방송 포함)",
-    "totalVods": 1102,
-    "reviewedVods": 1053,
+    "period": "2026-10-31 수집 방송국 전체 목록(2023–2026년) + 2026-11-03~12-11 추가 검토(11월 2~3일 경계 방송 포함)",
+    "totalVods": 1119,
+    "reviewedVods": 1070,
     "restrictedVods": 47,
     "partialVods": 0,
     "pendingVods": 0,
@@ -13,7 +13,7 @@
     "sampleIntervalSeconds": 60,
     "continuousPlaybackReviewed": false,
     "reviewComplete": false,
-    "replayVods": 1068,
+    "replayVods": 1085,
     "clipVods": 34,
     "recheckedOn": "2026-11-02",
     "baseSampleIntervalSeconds": 60,
@@ -32,34 +32,40 @@
     "publicSampleReviewComplete": true,
     "unavailableRecheckedOn": "2026-11-02",
     "latestIncrementalReview": {
-      "reviewedOn": "2026-11-24",
-      "from": "2026-11-15",
-      "through": "2026-11-24",
+      "reviewedOn": "2026-12-11",
+      "from": "2026-11-24",
+      "through": "2026-12-11",
       "vodIds": [
-        212750033,
-        212832027,
-        212930469,
-        212966905,
-        212979531,
-        213000399,
-        213100401,
-        213163665,
-        213178263,
-        213212593,
-        213223797,
-        213252391,
-        213358535,
-        213440689
+        213529433,
+        213546027,
+        213595265,
+        213651381,
+        213665261,
+        213677143,
+        213705093,
+        213781669,
+        214095333,
+        214760369,
+        214797107,
+        214838861,
+        214854865,
+        214858783,
+        214891863,
+        214930631,
+        214967115
       ],
-      "reviewedVods": 14,
-      "directlyViewedSampleFrames": 1959,
+      "reviewedVods": 17,
+      "directlyViewedSampleFrames": 1687,
+      "gapCandidateFramesViewed": 534,
+      "additionalOriginalFramesViewed": 56,
       "baseSampleIntervalSeconds": 120,
-      "addedGames": 7,
+      "gapCandidateScanIntervalSeconds": 15,
+      "addedGames": 9,
       "addedGameDates": 12,
       "previouslyReviewedBoundaryVodIds": [
-        212650121
+        213440689
       ],
-      "scopeNote": "11월 15일 새벽까지의 방송은 기존 검토·기록을 보존하고, 이후 새 공개 다시보기 14개(11월 15일 저녁~24일 새벽)를 120초 간격 장면 표본으로 추가 검토했습니다. 11월 24일 공개 목록 기준이며 클립은 제외했습니다.",
+      "scopeNote": "11월 24일 새벽까지의 방송은 기존 검토·기록을 보존하고, 이후 새 공개 다시보기 17개(11월 24일 저녁~12월 11일 새벽)를 120초 간격 장면 표본과 15초 변화 후보로 추가 검토했습니다. 12월 11일 공개 목록 기준이며 클립은 제외했습니다.",
       "continuousPlaybackReviewed": false,
       "audioReviewed": false
     },
@@ -162,6 +168,44 @@
           212650121
         ],
         "scopeNote": "11월 15일 새벽까지의 방송은 기존 검토·기록을 보존하고, 이후 새 공개 다시보기 14개(11월 15일 저녁~24일 새벽)를 120초 간격 장면 표본으로 추가 검토했습니다. 11월 24일 공개 목록 기준이며 클립은 제외했습니다.",
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      },
+      {
+        "reviewedOn": "2026-12-11",
+        "from": "2026-11-24",
+        "through": "2026-12-11",
+        "vodIds": [
+          213529433,
+          213546027,
+          213595265,
+          213651381,
+          213665261,
+          213677143,
+          213705093,
+          213781669,
+          214095333,
+          214760369,
+          214797107,
+          214838861,
+          214854865,
+          214858783,
+          214891863,
+          214930631,
+          214967115
+        ],
+        "reviewedVods": 17,
+        "directlyViewedSampleFrames": 1687,
+        "gapCandidateFramesViewed": 534,
+        "additionalOriginalFramesViewed": 56,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "addedGames": 9,
+        "addedGameDates": 12,
+        "previouslyReviewedBoundaryVodIds": [
+          213440689
+        ],
+        "scopeNote": "11월 24일 새벽까지의 방송은 기존 검토·기록을 보존하고, 이후 새 공개 다시보기 17개(11월 24일 저녁~12월 11일 새벽)를 120초 간격 장면 표본과 15초 변화 후보로 추가 검토했습니다. 12월 11일 공개 목록 기준이며 클립은 제외했습니다.",
         "continuousPlaybackReviewed": false,
         "audioReviewed": false
       }
@@ -106668,6 +106712,921 @@
         "complete": true,
         "samplesActuallyViewed": 231,
         "baseSampleIntervalSeconds": 120,
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 213529433,
+      "title": "9시 30분) 친구들을 납치해서 피라미드 짓게 만들기  | D-1 듀엣곡 발매🔥",
+      "sourceUrl": "https://vod.sooplive.com/player/213529433",
+      "broadcastStart": "2026-11-24 18:00:53",
+      "durationSeconds": 30773.267,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [
+        {
+          "date": "2026-11-24",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213529433?change_second=10200",
+          "confidence": "video",
+          "eventTitle": "9시 30분) 친구들을 납치해서 피라미드 짓게 만들기  | D-1 듀엣곡 발매🔥",
+          "timestampLabel": "02:50:00",
+          "seconds": 10200,
+          "playedAt": "2026-11-24T20:50:53.000+09:00",
+          "broadcastDate": "2026-11-24",
+          "vodId": 213529433,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "gonggi-recess",
+          "description": "교실 책상 위 공깃돌 판에서 “4년! 공기 점수는 ‘년’으로 세요” 문구와 상대(민준) 점수판이 보이는 원본 프레임을 확인했다. 20:42 무렵 실행해 20:55 무렵 상장 화면까지 이어지고, 21:16 Steam 라이브러리 최근 목록에 ‘공기: 쉬는 시간’이 있다.",
+          "broadcastTitle": "9시 30분) 친구들을 납치해서 피라미드 짓게 만들기  | D-1 듀엣곡 발매🔥",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-24 18:00:53",
+          "fileLocalSeconds": 10200,
+          "fileIndex": 0
+        },
+        {
+          "date": "2026-11-24",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213529433?change_second=14160",
+          "confidence": "video",
+          "eventTitle": "9시 30분) 친구들을 납치해서 피라미드 짓게 만들기  | D-1 듀엣곡 발매🔥",
+          "timestampLabel": "03:56:00",
+          "seconds": 14160,
+          "playedAt": "2026-11-24T21:56:53.000+09:00",
+          "broadcastDate": "2026-11-24",
+          "vodId": 213529433,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "how-they-built-the-pyramids",
+          "description": "How They Built the Pyramids 로고와 스팀 게임 열기(호스트) 화면을 원본 프레임으로 확인했다. 21:16 무렵 Steam 라이브러리에 같은 게임 페이지가 열려 있고, 표본에서 11월 25일 02:26 무렵까지 이어진다.",
+          "broadcastTitle": "9시 30분) 친구들을 납치해서 피라미드 짓게 만들기  | D-1 듀엣곡 발매🔥",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-24 18:00:53",
+          "fileLocalSeconds": 14160,
+          "fileIndex": 0
+        },
+        {
+          "date": "2026-11-25",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213529433?change_second=22800",
+          "confidence": "video",
+          "eventTitle": "9시 30분) 친구들을 납치해서 피라미드 짓게 만들기  | D-1 듀엣곡 발매🔥",
+          "timestampLabel": "06:20:00",
+          "seconds": 22800,
+          "playedAt": "2026-11-25T00:20:56.000+09:00",
+          "broadcastDate": "2026-11-24",
+          "vodId": 213529433,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "how-they-built-the-pyramids",
+          "description": "자정 이후 친구 3명과 함께 벽돌 생산 라인을 돌리는 협동 플레이 화면(벽돌 6,722/23,426개)을 원본 프레임으로 확인했다.",
+          "broadcastTitle": "9시 30분) 친구들을 납치해서 피라미드 짓게 만들기  | D-1 듀엣곡 발매🔥",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-24 23:00:56",
+          "fileLocalSeconds": 4800.0,
+          "fileIndex": 1
+        }
+      ],
+      "unresolved": [],
+      "excluded": [
+        "19:00~19:08 다른 버튜버 데뷔 영상·쇼츠 같이보기다.",
+        "21:00~21:03 다른 방송(마인크래프트 화면)을 보는 장면이다.",
+        "21:40~21:54 쇼핑 검색 화면은 게임이 아니다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록.",
+        "19:18~20:38 콜 오브 듀티: 모던 워페어 4 캠페인 플레이를 확인했다(19:30 원본 프레임). 11월 24일 날짜가 이미 기록돼 있어 날짜를 새로 추가하지 않았다."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 257,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 66,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 213546027,
+      "title": "D-DAY 12시 구슬요 X 따린 \"그날 우리처럼\" 발매 대기방🔥",
+      "sourceUrl": "https://vod.sooplive.com/player/213546027",
+      "broadcastStart": "2026-11-25 11:00:17",
+      "durationSeconds": 7718.45,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "듀엣곡 발매 대기방과 뮤직비디오 감상이라 게임이 없다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 65,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 54,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 213595265,
+      "title": "5시) 고물호구 합방 \"그래서 뭐 한다고?\" | \"그날 우리처럼\" 발매",
+      "sourceUrl": "https://vod.sooplive.com/player/213595265",
+      "broadcastStart": "2026-11-25 16:00:26",
+      "durationSeconds": 26714.184,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [
+        {
+          "date": "2026-11-25",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213595265?change_second=5555",
+          "confidence": "video",
+          "eventTitle": "5시) 고물호구 합방 \"그래서 뭐 한다고?\" | \"그날 우리처럼\" 발매",
+          "timestampLabel": "01:32:35",
+          "seconds": 5555,
+          "playedAt": "2026-11-25T17:34:02.650+09:00",
+          "broadcastDate": "2026-11-25",
+          "vodId": 213595265,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "scam-with-your-friends",
+          "description": "사기 콜센터 업무 화면(Scamazon, Kolkata OS)과 ‘Quota Achieved’ 결과를 원본 프레임으로 확인했다. 17:20 로비 화면 아래에 ‘Scam With Your Friends Early Access’ 표기가 있고, 표본에서 18:24 무렵까지 이어진다.",
+          "broadcastTitle": "5시) 고물호구 합방 \"그래서 뭐 한다고?\" | \"그날 우리처럼\" 발매",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-25 17:22:03",
+          "fileLocalSeconds": 719.65,
+          "fileIndex": 1
+        },
+        {
+          "date": "2026-11-25",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213595265?change_second=8915",
+          "confidence": "video",
+          "eventTitle": "5시) 고물호구 합방 \"그래서 뭐 한다고?\" | \"그날 우리처럼\" 발매",
+          "timestampLabel": "02:28:35",
+          "seconds": 8915,
+          "playedAt": "2026-11-25T18:30:02.650+09:00",
+          "broadcastDate": "2026-11-25",
+          "vodId": 213595265,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "hands-over",
+          "description": "악어 이빨 장치가 놓인 테이블에서 카드(패스·함정·속박·역방향·도둑질)를 고르는 화면을 원본 프레임으로 확인했다. 12월 10일 Steam 라이브러리 최근 목록에 HANDS OVER가 있고, 표본에서 19:56 무렵까지 이어진다.",
+          "broadcastTitle": "5시) 고물호구 합방 \"그래서 뭐 한다고?\" | \"그날 우리처럼\" 발매",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-25 17:22:03",
+          "fileLocalSeconds": 4079.65,
+          "fileIndex": 1
+        },
+        {
+          "date": "2026-11-25",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213595265?change_second=15035",
+          "confidence": "video",
+          "eventTitle": "5시) 고물호구 합방 \"그래서 뭐 한다고?\" | \"그날 우리처럼\" 발매",
+          "timestampLabel": "04:10:35",
+          "seconds": 15035,
+          "playedAt": "2026-11-25T20:12:02.650+09:00",
+          "broadcastDate": "2026-11-25",
+          "vodId": 213595265,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "repo",
+          "description": "20:02 무렵 Steam 라이브러리에서 R.E.P.O.를 연 뒤 친구들과 맵을 탐색하는 원본 프레임(체력 100/100)을 확인했다. 표본에서 21:32 무렵 결과 화면까지 이어진다.",
+          "broadcastTitle": "5시) 고물호구 합방 \"그래서 뭐 한다고?\" | \"그날 우리처럼\" 발매",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-25 17:22:03",
+          "fileLocalSeconds": 10199.65,
+          "fileIndex": 1
+        }
+      ],
+      "unresolved": [],
+      "excluded": [
+        "16:00~17:14 소통·뮤직비디오, 21:34 이후 합방 손님과 뮤직비디오 반응이다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [
+        "11-25 17:21~17:22 (약 1분) 공개 파일 사이 공백"
+      ],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 224,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 115,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 213651381,
+      "title": "7시) 나 이번엔 믿어도 될까? 배구 SOOPers VS 현대건설  배구 승부 예측 투표 중! |",
+      "sourceUrl": "https://vod.sooplive.com/player/213651381",
+      "broadcastStart": "2026-11-26 18:00:55",
+      "durationSeconds": 2762.0,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "V리그 배구 경기 같이보기 준비·소통이다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 24,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 13,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 213665261,
+      "title": "7시) 나 이번엔 믿어도 될까? 배구 SOOPers VS 현대건설  배구 승부 예측 투표 중! |",
+      "sourceUrl": "https://vod.sooplive.com/player/213665261",
+      "broadcastStart": "2026-11-26 18:46:58",
+      "durationSeconds": 8880.0,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "V리그 배구 경기 같이보기다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 75,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 0,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 213677143,
+      "title": "3부) 검 강화하기 |",
+      "sourceUrl": "https://vod.sooplive.com/player/213677143",
+      "broadcastStart": "2026-11-26 21:14:59",
+      "durationSeconds": 396.0,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "짧은 소통과 영화 같이보기 안내 화면만 있다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [
+        "11-26 21:21~22:59 (약 1시간 38분) 공개 파일에 없음"
+      ],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 6,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 0,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 213705093,
+      "title": "구구가 오래 (w.타요 힌콕 자희언니 모구구 또오냥 ) | \"그날 우리처럼\" 발매",
+      "sourceUrl": "https://vod.sooplive.com/player/213705093",
+      "broadcastStart": "2026-11-26 22:59:11",
+      "durationSeconds": 22912.417,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [
+        {
+          "date": "2026-11-26",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213705093?change_second=840",
+          "confidence": "video",
+          "eventTitle": "구구가 오래 (w.타요 힌콕 자희언니 모구구 또오냥 ) | \"그날 우리처럼\" 발매",
+          "timestampLabel": "00:14:00",
+          "seconds": 840,
+          "playedAt": "2026-11-26T23:13:11.000+09:00",
+          "broadcastDate": "2026-11-26",
+          "vodId": 213705093,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "forgetax",
+          "description": "검 강화 화면(낡은 검 +0)을 원본 프레임으로 확인했다. 23:03 무렵 FORGE TAX 시작 화면, 다음 날 01:17 무렵 Steam 상점의 FORGETAX 페이지가 보이고, 표본에서 11월 27일 01:17 무렵까지 이어진다.",
+          "broadcastTitle": "구구가 오래 (w.타요 힌콕 자희언니 모구구 또오냥 ) | \"그날 우리처럼\" 발매",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-26 22:59:11",
+          "fileLocalSeconds": 840,
+          "fileIndex": 0
+        },
+        {
+          "date": "2026-11-27",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213705093?change_second=5760",
+          "confidence": "video",
+          "eventTitle": "구구가 오래 (w.타요 힌콕 자희언니 모구구 또오냥 ) | \"그날 우리처럼\" 발매",
+          "timestampLabel": "01:36:00",
+          "seconds": 5760,
+          "playedAt": "2026-11-27T00:35:11.000+09:00",
+          "broadcastDate": "2026-11-26",
+          "vodId": 213705093,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "forgetax",
+          "description": "자정 이후 ‘용살검 그람 : 파프니르의 저주 +30’ 강화 화면을 원본 프레임으로 확인했다.",
+          "broadcastTitle": "구구가 오래 (w.타요 힌콕 자희언니 모구구 또오냥 ) | \"그날 우리처럼\" 발매",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-26 22:59:11",
+          "fileLocalSeconds": 5760,
+          "fileIndex": 0
+        },
+        {
+          "date": "2026-11-27",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/213705093?change_second=12000",
+          "confidence": "video",
+          "eventTitle": "구구가 오래 (w.타요 힌콕 자희언니 모구구 또오냥 ) | \"그날 우리처럼\" 발매",
+          "timestampLabel": "03:20:00",
+          "seconds": 12000,
+          "playedAt": "2026-11-27T02:19:11.000+09:00",
+          "broadcastDate": "2026-11-26",
+          "vodId": 213705093,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "gamble-with-your-friends",
+          "description": "01:47 Steam 라이브러리의 Gamble With Your Friends 페이지와 02:01 타이틀 화면에 이어, 친구 5명과 카지노 슬롯머신 층을 도는 원본 프레임을 확인했다. 표본에서 05:19 무렵까지 이어진다.",
+          "broadcastTitle": "구구가 오래 (w.타요 힌콕 자희언니 모구구 또오냥 ) | \"그날 우리처럼\" 발매",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-26 22:59:11",
+          "fileLocalSeconds": 12000,
+          "fileIndex": 0
+        }
+      ],
+      "unresolved": [],
+      "excluded": [],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 192,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 8,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 213781669,
+      "title": "장기휴방 전 마지막 소통 | \"그날 우리처럼\" 발매",
+      "sourceUrl": "https://vod.sooplive.com/player/213781669",
+      "broadcastStart": "2026-11-27 19:00:16",
+      "durationSeconds": 27915.284,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [
+        "19:34~20:38 일본어 웹 미니게임 모음(돼지 씻기, 대나무 베기, 대머리 털 뽑기, USB 꽂기, 색 맞추기, 도마뱀 탈피 돕기 등)을 직접 플레이했다. 전체 화면이라 주소가 보이지 않고 사이트·게임 이름을 확인하지 못해 목록에 넣지 않았다(결과 창 문구: もう一回, 作品を見る, ジャンボぐるぐるポテト)."
+      ],
+      "excluded": [
+        "00:16~00:36 다른 방송의 VRChat 질문 보드 화면을 보는 장면이다.",
+        "00:38 무렵 Steam 상점 둘러보기는 플레이가 아니다.",
+        "이후 노래·굿즈 소개 구간이다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 233,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 53,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 214095333,
+      "title": "3시) 15년생과 97년생의 팟캐스트",
+      "sourceUrl": "https://vod.sooplive.com/player/214095333",
+      "broadcastStart": "2026-12-01 14:02:32",
+      "durationSeconds": 12367.417,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "팟캐스트 방송이라 게임이 없다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [
+        "12-01 15:12~15:13 (약 1분) 공개 파일 사이 공백"
+      ],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 104,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 15,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 214760369,
+      "title": "또 복귀합니다..",
+      "sourceUrl": "https://vod.sooplive.com/player/214760369",
+      "broadcastStart": "2026-12-08 18:01:50",
+      "durationSeconds": 8605.335,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "소통·그림판 구간이라 게임이 없다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [
+        "12-08 18:19~18:21, 19:28~19:32, 19:50~19:53 공개 파일 사이 공백"
+      ],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 73,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 14,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 214797107,
+      "title": "뒷북 슬이봤 보기",
+      "sourceUrl": "https://vod.sooplive.com/player/214797107",
+      "broadcastStart": "2026-12-08 21:48:53",
+      "durationSeconds": 16558.1,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "3D 의상 소개와 영상 같이보기라 게임이 없다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 138,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 132,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 214838861,
+      "title": "7시) 여자배구 중계  SOOPers VS 정관장 ( 승부 예측 투표 중! )",
+      "sourceUrl": "https://vod.sooplive.com/player/214838861",
+      "broadcastStart": "2026-12-09 17:01:43",
+      "durationSeconds": 5986.0,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [
+        {
+          "date": "2026-12-09",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/214838861?change_second=3480",
+          "confidence": "video",
+          "eventTitle": "7시) 여자배구 중계  SOOPers VS 정관장 ( 승부 예측 투표 중! )",
+          "timestampLabel": "00:58:00",
+          "seconds": 3480,
+          "playedAt": "2026-12-09T17:59:43.000+09:00",
+          "broadcastDate": "2026-12-09",
+          "vodId": 214838861,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "isunchae-tycoon",
+          "description": "아케이드보부상의 웹게임 ‘이순채 타이쿤’(arcade-bobusang.pages.dev/toast) 탭에서 주문서를 보며 철판에 토스트를 굽는 원본 프레임을 확인했다. 17:58~18:03 무렵 약 5분 플레이했다.",
+          "broadcastTitle": "7시) 여자배구 중계  SOOPers VS 정관장 ( 승부 예측 투표 중! )",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-12-09 17:01:43",
+          "fileLocalSeconds": 3480,
+          "fileIndex": 0
+        }
+      ],
+      "unresolved": [],
+      "excluded": [
+        "17:27 레이튼 교수와 증기의 신세계 상점 페이지는 둘러보기만 했다(플레이는 12월 10일).",
+        "17:47 다른 방송 영상 속 리그 오브 레전드 화면은 플레이가 아니다.",
+        "18:03~18:11 뮤직비디오 감상이다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 50,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 25,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 214854865,
+      "title": "7시) 여자배구 중계  SOOPers VS 정관장 ( 승부 예측 투표 중! )",
+      "sourceUrl": "https://vod.sooplive.com/player/214854865",
+      "broadcastStart": "2026-12-09 18:41:30",
+      "durationSeconds": 9726.0,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "V리그 배구 경기 같이보기다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 82,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 0,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 214858783,
+      "title": "난 패배요정이 아니야!",
+      "sourceUrl": "https://vod.sooplive.com/player/214858783",
+      "broadcastStart": "2026-12-09 21:23:37",
+      "durationSeconds": 1413.934,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "소통 구간이라 게임이 없다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 13,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 15,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 214891863,
+      "title": "벽부수기",
+      "sourceUrl": "https://vod.sooplive.com/player/214891863",
+      "broadcastStart": "2026-12-09 23:58:50",
+      "durationSeconds": 11921.45,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [
+        {
+          "date": "2026-12-10",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/214891863?change_second=1920",
+          "confidence": "video",
+          "eventTitle": "벽부수기",
+          "timestampLabel": "00:32:00",
+          "seconds": 1920,
+          "playedAt": "2026-12-10T00:30:50.000+09:00",
+          "broadcastDate": "2026-12-09",
+          "vodId": 214891863,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "professor-layton-and-the-new-world-of-steam",
+          "description": "00:04 무렵 Steam 라이브러리에서 레이튼 교수와 증기의 신세계를 실행한 뒤 수수께끼 ‘정답’ 화면을 원본 프레임으로 확인했다. 표본에서 01:04 무렵까지 이어진다.",
+          "broadcastTitle": "벽부수기",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-12-09 23:58:50",
+          "fileLocalSeconds": 1920,
+          "fileIndex": 0
+        },
+        {
+          "date": "2026-12-10",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/214891863?change_second=4200",
+          "confidence": "video",
+          "eventTitle": "벽부수기",
+          "timestampLabel": "01:10:00",
+          "seconds": 4200,
+          "playedAt": "2026-12-10T01:08:50.000+09:00",
+          "broadcastDate": "2026-12-09",
+          "vodId": 214891863,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "punch-the-walls",
+          "description": "감방에서 부순 벽 큐브를 분쇄기에 넣어 돈(+$5)으로 바꾸는 화면을 원본 프레임으로 확인했다. 00:04 Steam 라이브러리 최근 목록에 Punch The Walls가 있고, 표본에서 03:12 무렵까지 이어진다.",
+          "broadcastTitle": "벽부수기",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 전체 120초 표본·15초 변화 후보 대조",
+          "reviewedOn": "2026-12-11",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-12-09 23:58:50",
+          "fileLocalSeconds": 4200,
+          "fileIndex": 0
+        }
+      ],
+      "unresolved": [],
+      "excluded": [],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 100,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 7,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 214930631,
+      "title": "소드아트온라인 보는 날 🐢",
+      "sourceUrl": "https://vod.sooplive.com/player/214930631",
+      "broadcastStart": "2026-12-10 18:00:24",
+      "durationSeconds": 4022.0,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "소통과 애니메이션 같이보기 준비 구간이다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 34,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 13,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 214967115,
+      "title": "내일은 2쿨 보기 🐢",
+      "sourceUrl": "https://vod.sooplive.com/player/214967115",
+      "broadcastStart": "2026-12-10 19:07:27",
+      "durationSeconds": 1879.717,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "소통 구간이라 게임이 없다."
+      ],
+      "notes": [
+        "실제 플레이 날짜가 2026-11-24~2026-12-11인 추가 기록."
+      ],
+      "missingSceneSegments": [
+        "12-10 19:07~12-11 00:10 (약 5시간) 공개 파일에 없음"
+      ],
+      "reviewedOn": "2026-12-11",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 17,
+        "baseSampleIntervalSeconds": 120,
+        "gapCandidateScanIntervalSeconds": 15,
+        "gapCandidatesViewed": 4,
+        "gapCandidateScope": "확인된 게임 구간과 배구 중계를 뺀 나머지 구간에서 앞뒤 120초 표본과 크게 다른 15초 장면",
         "displayedTileResolution": [
           240,
           135

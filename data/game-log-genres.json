@@ -6323,6 +6323,112 @@
         "Party",
         "Voice dubbing"
       ]
+    },
+    "how-they-built-the-pyramids": {
+      "genres": [
+        "simulation"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/5458210/",
+      "sourceTags": [
+        "Co-op",
+        "Building",
+        "Casual",
+        "Simulation"
+      ]
+    },
+    "gonggi-recess": {
+      "genres": [
+        "simulation"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/5475700/",
+      "sourceTags": [
+        "Casual",
+        "Simulation",
+        "Traditional play"
+      ]
+    },
+    "scam-with-your-friends": {
+      "genres": [
+        "party-social",
+        "simulation"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/4954910/",
+      "sourceTags": [
+        "Co-op",
+        "Casual",
+        "Simulation"
+      ]
+    },
+    "hands-over": {
+      "genres": [
+        "horror",
+        "party-social"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/4661070/",
+      "sourceTags": [
+        "Co-op horror",
+        "Bluffing",
+        "Party"
+      ]
+    },
+    "forgetax": {
+      "genres": [
+        "simulation",
+        "strategy"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/5245810/",
+      "sourceTags": [
+        "Roguelite",
+        "Smithing",
+        "Simulation",
+        "Strategy"
+      ]
+    },
+    "gamble-with-your-friends": {
+      "genres": [
+        "party-social",
+        "simulation"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/3892270/",
+      "sourceTags": [
+        "Co-op",
+        "Casino",
+        "Adventure",
+        "Simulation"
+      ]
+    },
+    "isunchae-tycoon": {
+      "genres": [
+        "simulation"
+      ],
+      "sourceUrl": "https://arcade-bobusang.pages.dev/toast/",
+      "sourceTags": [
+        "Cooking",
+        "Tycoon",
+        "Web game"
+      ]
+    },
+    "professor-layton-and-the-new-world-of-steam": {
+      "genres": [
+        "puzzle",
+        "adventure"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/3384600/",
+      "sourceTags": [
+        "Puzzle",
+        "Adventure"
+      ]
+    },
+    "punch-the-walls": {
+      "genres": [
+        "simulation"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/5455340/",
+      "sourceTags": [
+        "Casual",
+        "Digging",
+        "Simulation"
+      ]
     }
   }
 }
