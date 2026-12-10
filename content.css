@@ -86,7 +86,8 @@ html[data-theme="dark"] .primary-btn { color: #14200e; background: var(--accent)
 .primary-btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.4; }
 .primary-btn:disabled, button:disabled { opacity: .55; cursor: wait; }
 
-.archive-main { padding: 24px 0 52px; }
+/* '총 N개의 콘텐츠' 위 간격을 그 아래(첫 카드까지 12px)와 같게 맞춘다. */
+.archive-main { padding: 12px 0 52px; }
 .result-line { min-height: 30px; display: flex; align-items: baseline; gap: 10px; color: var(--muted); font-size: 13px; }
 .result-line strong { color: var(--text); font-size: 15px; }
 .content-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
@@ -267,7 +268,7 @@ html[data-theme="dark"] .duplicate-warning { background: #43391f; color: #f1d47b
     .select-row { grid-column: 1 / -1; }
     .archive-tools:not(.is-filter-open) .select-row { display: none; }
     .content-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
-    .archive-main { padding-top: 8px; }
+    .archive-main { padding-top: 12px; }
     .card-body { padding: 12px; }
     .card-title { font-size: 17px; }
     .card-summary { font-size: 12px; }
@@ -302,7 +303,7 @@ html[data-theme="dark"] .duplicate-warning { background: #43391f; color: #f1d47b
     .filter-toggle { display: inline-flex; }
     .select-row { grid-column: 1 / -1; }
     .archive-tools:not(.is-filter-open) .select-row { display: none; }
-    .archive-main { padding-top: 16px; }
+    .archive-main { padding-top: 12px; }
 }
 
 @media (max-width: 420px) {
