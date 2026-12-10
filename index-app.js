@@ -1141,16 +1141,6 @@ function openCalendarDate(date) {
     invokeCalendarFrameFunction('openCalendarDate', [date]);
 }
 
-// The header sits over the forest photo on HOME, and on phones for every menu.
-const FOREST_SHELL_PHONE_QUERY = window.matchMedia('(max-width: 640px)');
-
-function syncForestShell() {
-    document.body.classList.toggle('forest-shell', document.body.classList.contains('home-view') || FOREST_SHELL_PHONE_QUERY.matches);
-}
-
-FOREST_SHELL_PHONE_QUERY.addEventListener('change', syncForestShell);
-syncForestShell();
-
 function switchTab(index, options = {}) {
     const { updateUrl = true, replaceUrl = false } = options;
     document.body.classList.toggle('home-view', index === HOME_TAB_INDEX);
@@ -1213,6 +1203,18 @@ function switchMusicPage(page) {
     startFrameLoad(MUSIC_TAB_INDEX);
     syncTabUrl(MUSIC_TAB_INDEX);
 }
+
+// HOME, 그리고 휴대폰에서는 모든 메뉴의 헤더를 숲 배경 사진 위에 얹는다.
+function syncForestShell() {
+    const isPhone = window.matchMedia('(max-width: 640px)').matches;
+    document.body.classList.toggle('forest-shell', document.body.classList.contains('home-view') || isPhone);
+}
+
+// iOS 13 이하 Safari의 MediaQueryList에는 addEventListener가 없고 addListener만 있다.
+const forestShellPhoneQuery = window.matchMedia('(max-width: 640px)');
+if (forestShellPhoneQuery.addEventListener) forestShellPhoneQuery.addEventListener('change', syncForestShell);
+else if (forestShellPhoneQuery.addListener) forestShellPhoneQuery.addListener(syncForestShell);
+syncForestShell();
 
 // 첫 탭 초기 로드
 updateGuideNewBadges();
