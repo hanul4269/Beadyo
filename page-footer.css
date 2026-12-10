@@ -103,9 +103,10 @@ body.page-footer-document > .beadyo-page-footer { margin-top: auto; }
 body.page-footer-document > #mobileScheduleView ~ .outer-layout { margin-bottom: 24px; }
 
 /* 아이폰·아이패드 홈 바 자리까지 안내 문구 배경이 닿게 하고, 글자는 홈 바 막대만 피할 만큼 위에 둔다.
-   안전 여백(아이폰 34px)을 통째로 비우면 글자 아래가 너무 휑해서, 홈 바가 있을 때 10px만 더한다.
+   안전 여백(아이폰 34px)을 통째로 비우면 글자 아래가 너무 휑해서, 홈 바가 있을 때 4px만 더해 11px로 둔다.
+   (홈 바 막대는 화면 아래 8~13px 자리에 있고, 글자 획은 줄 상자 바닥보다 3px쯤 위에서 끝난다.)
    메뉴 문서에서는 바깥 화면이 잰 값(--beadyo-safe-bottom)을, HOME에서는 직접 잰 값을 쓴다. */
-.beadyo-page-footer { padding-bottom: calc(7px + min(var(--beadyo-safe-bottom, env(safe-area-inset-bottom, 0px)), 10px)); }
+.beadyo-page-footer { padding-bottom: calc(7px + min(var(--beadyo-safe-bottom, env(safe-area-inset-bottom, 0px)), 4px)); }
 
 /* 메뉴 문서는 화면 맨 아래까지 닿으므로, 바닥에 붙은 버튼과 알림을 홈 바 높이만큼 올린다. */
 :is(#edit-fab, .fab-menu, .memo-fab, .mobile-add-fab, .toast, .game-toast) {
