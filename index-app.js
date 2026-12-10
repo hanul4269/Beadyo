@@ -15,6 +15,27 @@ const NOTIFICATION_READ_STORAGE_KEY = 'beadyo:notification-read:v1';
 const NOTIFICATION_REFRESH_INTERVAL_MS = 2 * 60 * 1000;
 const JWT_FUTURE_FINAL_RETRY_DELAYS_MS = [2000, 5000];
 const JWT_FUTURE_MAX_WAIT_MS = 90000;
+// SOOP 방송국 주소. sooplive.co.kr 주소는 sooplive.com으로 한 번 더 넘어가므로 바로 .com을 쓴다.
+const SOOP_STATION_URL = 'https://www.sooplive.com/station/beadyo97';
+
+// 아이폰 홈 화면 앱(PWA)에서는 새 창(target=_blank) 링크가 앱 안 브라우저 창으로 열린다.
+// SOOP 주소는 그 창 안에서 SOOP 앱으로 넘어가 버려, 돌아오면 내용 없는 흰 창(X 버튼)만 남는다.
+// 그 창을 거치지 않도록 같은 창 이동으로 열어 iOS가 유니버설 링크로 SOOP 앱을 바로 열게 한다
+// (앱이 없으면 iOS가 앱 안 브라우저로 SOOP 페이지를 연다).
+const IS_IOS_HOME_SCREEN_APP = window.navigator.standalone === true;
+
+function openSoopLink(href) {
+    if (IS_IOS_HOME_SCREEN_APP) {
+        window.location.href = href;
+        return;
+    }
+    window.open(href, '_blank', 'noopener');
+}
+
+if (IS_IOS_HOME_SCREEN_APP) {
+    document.querySelectorAll('a[data-soop-app-link]').forEach(link => link.removeAttribute('target'));
+}
+
 const THEME_META_COLORS = {
     light: '#76ad39',
     dark: '#4f7d2b',
@@ -181,7 +202,7 @@ const TABS = [
     { type: 'songbook', src: 'songbook.html?view=songbook', directUrl: 'songbook.html?view=songbook', assetVersion: 'review-20261115' },
     { type: 'songbook', src: 'songbook.html?view=live', directUrl: 'songbook.html?view=live', assetVersion: 'review-20261115' },
     { type: 'songs', src: 'songs.html', directUrl: 'songs.html', assetVersion: 'review-20261115' },
-    { type: 'content', src: 'content.html', directUrl: 'content.html', assetVersion: 'security-20261025' },
+    { type: 'content', src: 'content.html', directUrl: 'content.html', assetVersion: 'mobile-filter-20261210' },
     { type: 'games', src: 'games.html', directUrl: 'games.html', assetVersion: 'storyline-20261115' },
     { type: 'home' },
     { type: 'game-log', src: 'game-log.html', directUrl: 'game-log.html', assetVersion: 'review-20261115' },
@@ -787,7 +808,7 @@ function liveNotificationItems(data) {
         meta: formatNotificationDate(updatedAt),
         timestamp: updatedAt,
         action: isLive ? 'live-link' : null,
-        href: 'https://www.sooplive.co.kr/station/beadyo97',
+        href: SOOP_STATION_URL,
         attention: isLive,
     }];
 }
@@ -1035,7 +1056,7 @@ function handleNotificationItemClick(id) {
     } else if (item.action === 'up-modal') {
         invokeCalendarFrameFunction('openUpModal');
     } else if (item.action === 'live-link' && item.href) {
-        window.open(item.href, '_blank', 'noopener');
+        openSoopLink(item.href);
     }
 }
 

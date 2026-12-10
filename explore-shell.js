@@ -24,7 +24,7 @@
         if (!menu) return;
         const parentIndex = menu.parentIndex ?? index;
         document.querySelectorAll('[data-explore-tab]').forEach(button => {
-            const activeIndex = button.closest('.explore-bottom') ? parentIndex : index;
+            const activeIndex = button.closest('.explore-nav') ? parentIndex : index;
             const active = Number(button.dataset.exploreTab) === activeIndex;
             button.classList.toggle('active', active);
             if (active) button.setAttribute('aria-current', 'page');

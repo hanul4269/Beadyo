@@ -72,6 +72,13 @@ h1 { margin: 0; font-size: clamp(30px, 5vw, 48px); line-height: 0.95; letter-spa
     border: 1px solid var(--border); border-radius: 10px; background: var(--surface); cursor: pointer; font-weight: 800;
 }
 .reset-btn { height: 44px; padding: 0 14px; white-space: nowrap; color: var(--muted); }
+/* Mobile only: the filter selects fold behind this button so the list gets the screen. */
+.filter-toggle { display: none; height: 44px; padding: 0 14px; align-items: center; gap: 6px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface-2); color: var(--text); font-weight: 800; white-space: nowrap; cursor: pointer; }
+.filter-toggle svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.filter-toggle[aria-expanded="true"] { border-color: color-mix(in srgb, var(--accent) 60%, var(--border)); background: var(--accent-soft); color: var(--accent-strong); }
+.filter-toggle-count { min-width: 20px; height: 20px; padding: 0 6px; display: inline-grid; place-items: center; border-radius: 999px; background: var(--accent-strong); color: #fff; font-size: 12px; line-height: 1; }
+html[data-theme="dark"] .filter-toggle-count { color: #14200e; }
+.filter-toggle-count[hidden] { display: none; }
 .primary-btn {
     min-height: 44px; padding: 0 18px; display: inline-flex; align-items: center; justify-content: center; gap: 7px; border: 0; border-radius: 12px; background: var(--accent-strong); color: #fff; font-weight: 900; cursor: pointer; box-shadow: 0 7px 18px rgba(79, 127, 37, .2);
 }
@@ -252,6 +259,13 @@ html[data-theme="dark"] .duplicate-warning { background: #43391f; color: #f1d47b
     .add-content-btn { font-size: 0; }
     .select-row { grid-template-columns: 1fr 1fr; }
     .select-row label:nth-child(4), .select-row .reset-btn { grid-column: span 1; }
+    /* The sticky header with every filter covered over half the phone screen; let it scroll away and fold the selects. */
+    .archive-header { position: relative; }
+    .archive-heading { min-height: 0; padding: 12px 0 10px; }
+    .archive-tools { grid-template-columns: minmax(0, 1fr) auto; padding-bottom: 12px; }
+    .filter-toggle { display: inline-flex; }
+    .select-row { grid-column: 1 / -1; }
+    .archive-tools:not(.is-filter-open) .select-row { display: none; }
     .content-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
     .archive-main { padding-top: 18px; }
     .card-body { padding: 12px; }

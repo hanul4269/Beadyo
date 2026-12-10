@@ -317,6 +317,7 @@
         $('#result-count').textContent = `총 ${items.length.toLocaleString('ko-KR')}개의 콘텐츠`;
         const active = [state.series && `${Series.name(state.series)} · 회차순 (미등록 회차는 날짜순)`, state.year && `${state.year}년`, state.category, state.planningType].filter(Boolean);
         $('#active-filter-summary').textContent = active.length ? `· ${active.join(' · ')}` : '';
+        updateFilterToggleCount();
 
         if (state.loadError) {
             $('#content-grid').innerHTML = `<div class="error-state"><div class="empty-icon">!</div><h2>콘텐츠를 불러오지 못했어요</h2><p>${esc(state.loadError)}</p><button class="primary-btn" type="button" data-retry-load>다시 불러오기</button></div>`;
@@ -804,6 +805,21 @@
         }
     }
 
+    function updateFilterToggleCount() {
+        const count = [state.series, state.year, state.category, state.planningType].filter(Boolean).length;
+        const badge = $('#filter-toggle-count');
+        badge.textContent = count ? String(count) : '';
+        badge.hidden = !count;
+        $('#filter-toggle').setAttribute('aria-label', count ? `필터 (${count}개 적용 중)` : '필터');
+    }
+
+    function toggleFilterPanel() {
+        const tools = $('.archive-tools');
+        const open = !tools.classList.contains('is-filter-open');
+        tools.classList.toggle('is-filter-open', open);
+        $('#filter-toggle').setAttribute('aria-expanded', String(open));
+    }
+
     function resetFilters() {
         state.series = '';
         state.query = '';
@@ -893,6 +909,7 @@
         $('#planning-filter').addEventListener('change', event => { state.planningType = event.target.value; syncFilterUrl(); renderGrid(); });
         $('#sort-filter').addEventListener('change', event => { state.sort = event.target.value; syncFilterUrl(); renderGrid(); });
         $('#filter-reset').addEventListener('click', resetFilters);
+        $('#filter-toggle').addEventListener('click', toggleFilterPanel);
         $('#add-content-btn').addEventListener('click', () => openForm());
         $$('[data-close-modal]').forEach(element => element.addEventListener('click', () => closeDetail()));
         $$('[data-close-form]').forEach(element => element.addEventListener('click', () => closeForm()));

@@ -14,9 +14,22 @@ html[data-page][data-site-backdrop="home"] {
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
-/* Keep the forest on HOME; archive pages retain the same quiet solid surfaces. */
+/* Desktop keeps the forest on HOME only; archive pages retain the same quiet solid surfaces. */
 html[data-page="index"][data-site-backdrop="home"]:has(body.home-view) {
     background-image: linear-gradient(var(--site-backdrop-wash), var(--site-backdrop-wash)), url('assets/home/forest-background.webp');
+}
+/* Phones show the HOME forest behind every page. A fixed layer (not the html background) keeps it
+   screen-sized on iOS, which ignores background-attachment: fixed and would stretch it down long pages.
+   Embedded pages stay transparent and show the main shell's layer. */
+@media (max-width: 640px) {
+    html[data-page][data-site-backdrop="home"]:not([data-site-backdrop-embedded="true"]) body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        background: linear-gradient(var(--site-backdrop-wash), var(--site-backdrop-wash)), url('assets/home/forest-background.webp') center / cover no-repeat;
+    }
 }
 /* Keep daylight soft across the shared reading surfaces. */
 html[data-page][data-site-backdrop="home"]:not([data-theme="dark"]) {
@@ -119,8 +132,7 @@ html[data-page="index"][data-site-backdrop="home"] body.home-view .header .subta
 html[data-page="index"][data-site-backdrop="home"] body.home-view .header .live-badge { color: var(--ink); background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); }
 html[data-page="index"][data-site-backdrop="home"] body.home-view .header .live-badge.is-live { color: var(--site-backdrop-live); border-color: currentColor; }
 html[data-page="index"][data-site-backdrop="home"] body.home-view .header :is(a, button, .tab):focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 2px; }
-html[data-page="index"][data-site-backdrop="home"] :is(.site-footer, .explore-bottom) { background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); }
-html[data-page="index"][data-site-backdrop="home"] .explore-bottom button.active { color: var(--accent-dark); background: var(--accent-light); box-shadow: inset 0 -2px var(--accent-dark); }
+html[data-page="index"][data-site-backdrop="home"] .site-footer { background: var(--site-backdrop-control); border-color: var(--site-backdrop-line); }
 
 /* Warm, readable filter shelves connect the archive pages to the forest. */
 html[data-page][data-site-backdrop="home"] :is(.sb-header, .songs-header, .archive-header) {
