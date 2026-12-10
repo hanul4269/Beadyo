@@ -2793,7 +2793,7 @@ async function fetchSoopRankingLive(bjId, postNo, options = {}) {
 }
 
 async function fetchSoopRankingLiveFresh(bjId, postNo) {
-    const PROXY = 'https://clever-rhino-36.hanul4269.deno.net';
+    const PROXY = 'https://qlmcwobfldgmhwhptkfz.supabase.co/functions/v1/soop-proxy';
     const allItems = [];
     let page = 1, lastPage = 1;
     // 본문까지 읽고 페이지 구조를 확인한 뒤에만 직접 호출 성공으로 인정한다.

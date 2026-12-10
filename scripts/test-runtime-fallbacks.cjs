@@ -19,7 +19,7 @@ function ranking(fetchPage) {
     class Clock extends Date { static now() { return now; } }
     const ctx = vm.createContext({Date: Clock, AbortSignal: {timeout(ms) {timeouts.push(ms); return {ms};}},
         fetch: async (url, options) => {
-            const proxy = url.includes('deno.net');
+            const proxy = url.includes('/functions/v1/soop-proxy');
             const target = proxy ? new URL(url).searchParams.get('url') : url;
             const n = Number(new URL(target).searchParams.get('page'));
             calls.push(`${proxy ? 'proxy' : 'direct'}${n}`);
@@ -91,7 +91,7 @@ const station = broad => ({station: {user_id: 'beadyo97'}, broad});
 function live(fetchResponse, cache = null, timers = { setTimeout, clearTimeout }) {
     const calls = [];
     const ctx = vm.createContext({Date, ...timers, applyLiveStatus() {},
-        fetchWithTimeout: async url => {const source = url.includes('deno.net') ? 'proxy' : 'direct'; calls.push(source); return fetchResponse(source);},
+        fetchWithTimeout: async url => {const source = url.includes('/functions/v1/soop-proxy') ? 'proxy' : 'direct'; calls.push(source); return fetchResponse(source);},
         fetchRuntimeCache: async () => {calls.push('cache'); return cache;}});
     vm.runInContext(liveSource + '\n' + freshSource, ctx);
     return {ctx, calls};
@@ -137,4 +137,10 @@ test('invalid or expired fallback is rejected', async () => {
         const r = live(() => ({ok:false}), cache);
         assert.equal(await r.ctx.fetchLiveStatus(), null);
     }
+});
+
+test('SOOP proxy is the beadyo Supabase soop-proxy function, not the retiring Deno app', () => {
+    const expected = 'https://qlmcwobfldgmhwhptkfz.supabase.co/functions/v1/soop-proxy';
+    assert.deepEqual([index, app].map(source => source.match(/const PROXY = '([^']+)'/)[1]), [expected, expected]);
+    for (const source of [index, app]) assert.equal(source.includes('deno.net'), false);
 });

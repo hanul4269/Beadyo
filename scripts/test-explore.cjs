@@ -45,7 +45,7 @@ test('mobile CONTENT stays selected for a game-log deep link while MORE selects 
             setAttribute(name, value) { attributes[name] = value; },
             removeAttribute(name) { delete attributes[name]; },
             getAttribute: name => attributes[name],
-            closest: selector => selector === '.explore-bottom' && bottom ? {} : null,
+            closest: selector => selector === '.explore-nav' && bottom ? {} : null,
         };
     }
     const bottomContent = button(5, true), moreContent = button(5), moreGames = button(8), morePlay = button(6), moreToggle = button(-1);

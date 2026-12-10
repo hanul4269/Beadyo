@@ -12,6 +12,7 @@ const live = between('const PROXY =', 'async function fetchRuntimeCache');
 const fresh = between('function isFreshRuntimeCache', 'function checkLiveStatus');
 const check = between('function checkLiveStatus', '\ncheckLiveStatus(true);');
 const timers = between('setTimeout(checkLiveStatus, 3000);', '// ── 로그인 모달');
+const stationUrl = source.match(/const SOOP_STATION_URL = '([^']+)'/)[1];
 const settle = () => new Promise(resolve => setImmediate(resolve));
 const defer = () => {let resolve; const promise = new Promise(r => {resolve = r}); return {promise, resolve};};
 const response = (on, title = '방송 제목') => ({ok:true,json:async()=>({station:{user_id:'beadyo97'},broad:on?{broad_no:123,broad_title:title}:null})});
@@ -22,12 +23,12 @@ function harness() {
         constructor(...args) {super(...(args.length ? args : [now]));}
         static now() {return now;}
     }
-    const ctx = vm.createContext({Date:Clock, NOTIFICATION_REFRESH_INTERVAL_MS:120000,
+    const ctx = vm.createContext({Date:Clock, NOTIFICATION_REFRESH_INTERVAL_MS:120000, SOOP_STATION_URL:stationUrl,
         notificationState:{items:[{id:'notice:1',type:'notice',isRead:true}],loadedAt:0,loading:false,promise:null},
         notificationHash:value=>value, formatNotificationDate:value=>value,
         document:{getElementById:()=>({classList:{toggle:(_,value)=>{badge=value}}}),visibilityState:'visible',addEventListener:(name,fn)=>{events[name]=fn}},
         renderNotificationPanel:()=>renders.push({badge,live:ctx.notificationState.items.filter(i=>i.type==='live').map(i=>i.title)}),
-        fetchWithTimeout:async url=>{calls.push({at:now,proxy:url.includes('deno.net')});return handler(url);},
+        fetchWithTimeout:async url=>{calls.push({at:now,proxy:url.includes('/functions/v1/soop-proxy')});return handler(url);},
         fetchRuntimeCache:async()=>null,
         loadPatchNotificationItems:async()=>[], loadNoticeNotificationItems:async()=>[{id:'notice:1',type:'notice',isRead:true}], loadUpNotificationItems:async()=>[],
         setInterval:(fn,ms)=>intervals.push({fn,ms}),setTimeout:(fn,ms)=>timeouts.push({fn,ms}),clearTimeout(){}});

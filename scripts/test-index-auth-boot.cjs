@@ -68,7 +68,7 @@ function boot({ sdk = 'normal', href = 'http://localhost:3000/index.html', sessi
         querySelectorAll: selector => ({ '.sheet-frame': frames, '.tab': tabs, '.login-btn': loginButtons }[selector] || []),
     };
     const ctx = vm.createContext({
-        document, location, window: { location, matchMedia: () => ({ matches: true }), addEventListener() {}, dispatchEvent() {},
+        document, location, window: { location, navigator: {}, matchMedia: () => ({ matches: true, addEventListener() {} }), addEventListener() {}, dispatchEvent() {},
             BeadyoHome: { activate() { calls.push(['home']); } }, fetch: async () => ({ ok: false }) },
         history: Object.fromEntries(['pushState', 'replaceState'].map(method => [method, (_, __, url) => {
             historyCalls.push([method, url]); location.href = new URL(url, location.href).href;

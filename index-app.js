@@ -1264,7 +1264,7 @@ window.addEventListener('storage', event => {
 initNotificationInbox();
 
 // ── 라이브 상태 체크 ──
-const PROXY = 'https://clever-rhino-36.hanul4269.deno.net';
+const PROXY = 'https://qlmcwobfldgmhwhptkfz.supabase.co/functions/v1/soop-proxy';
 const SOOP_STATION_API = 'https://chapi.sooplive.co.kr/api/beadyo97/station';
 
 // fetchWithTimeout bounds response headers; body parsing needs its own deadline.
