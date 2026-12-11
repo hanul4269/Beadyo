@@ -3823,7 +3823,8 @@ async function addEditor() {
 
 async function removeEditor(id) {
     await _ensureDb();
-    if (!confirm('이 편집자를 삭제하시겠습니까?')) return;
+    // 편집자를 빼면 DB 트리거(editors_delete_removed_account)가 그 로그인 계정도 지운다.
+    if (!confirm('이 편집자를 삭제하시겠습니까?\n\n로그인 계정도 함께 지워지며 되돌릴 수 없습니다. 이 사람이 쓴 개발요청 글과 댓글은 그대로 남습니다.')) return;
     const { error } = await db.from('editors').delete().eq('id', id).select('id').single();
     if (error) { showToast('삭제 실패'); return; }
     await loadEditors();
