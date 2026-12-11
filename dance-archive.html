@@ -1208,7 +1208,7 @@
                 const host = url.hostname.toLowerCase();
                 if (host === 'youtube.com' || host.endsWith('.youtube.com') || host === 'youtu.be') {
                     const id = getYouTubeId(url.href);
-                    return id ? `https://www.youtube.com/embed/${id}?autoplay=1&rel=0` : 'about:blank';
+                    return id ? `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0` : 'about:blank';
                 }
                 if (host === 'sooplive.com' || host.endsWith('.sooplive.com')) {
                     const id = url.pathname.match(/\/player\/(\d+)/)?.[1];

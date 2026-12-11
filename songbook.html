@@ -566,6 +566,15 @@
             box-shadow: 0 2px 7px rgba(127,184,63,0.26);
         }
 
+        /* Apple이 iTunes 커버를 쓸 때 커버 가까이에 두라고 한 출처 문구 (페이지 전체에 한 줄) */
+        .itunes-credit {
+            margin: 18px 0 0;
+            color: var(--muted);
+            font-size: 11px;
+            line-height: 1.4;
+            text-align: center;
+        }
+
         .song-cover-thumb {
             width: 54px;
             height: 54px;
@@ -3091,7 +3100,7 @@
             #wc-search-results .song-table tbody td.col-memo:empty { display: none; }
         }
     </style>
-    <script defer src="page-footer.js?v=release-20261011-all"></script>
+    <script defer src="page-footer.js?v=privacy-link-20261211"></script>
     <script defer src="modal-focus.js?v=deploy-20261126"></script>
     <link rel="stylesheet" href="heading-font.css?v=deploy-20261126">
 </head>
@@ -3175,6 +3184,7 @@
     <!-- 노래책 섹션 -->
     <div id="songbook-section">
         <div id="songbook-list"></div>
+        <p class="itunes-credit">앨범 커버: <span lang="en">provided courtesy of iTunes</span></p>
     </div>
 
     <!-- 라이브 섹션 -->

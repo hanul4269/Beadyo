@@ -9,3 +9,7 @@ Subset 2026-11-25: split into SUITE-Variable.woff2 (core: ASCII, Latin-1, punctu
 compatibility jamo, 800 most-used site syllables) and SUITE-Variable-ext.woff2 (the remaining
 KS X 1001 Hangul/symbols plus rare syllables present in the original font). heading-font.css
 assigns each a unicode-range. Full original kept outside the repo (asset-originals-20261125).
+
+Renamed 2026-12-11: SUITE is an OFL Reserved Font Name, so these modified (subset) files carry the
+internal name "BEADYO Heading" (PostScript BEADYOHeading-*) and heading-font.css uses the CSS family
+'BEADYO Heading'. The copyright line (name ID 0) and OFL.txt are kept unchanged.

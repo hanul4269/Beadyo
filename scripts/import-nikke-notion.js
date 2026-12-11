@@ -10,11 +10,9 @@ const assetsRoot = path.join(outputRoot, 'assets');
 const cwebp = '/opt/homebrew/bin/cwebp';
 
 const pages = [
-    { slug: 'tier', id: '37b91420541980a1a89df2a914cd98ad', label: '티어표', eyebrow: 'TIER ARCHIVE', custom: true },
-    { slug: 'skill', id: '38091420541980609838c6367eefc082', label: '스킬작', eyebrow: 'SKILL ARCHIVE' },
-    { slug: 'wish', id: '381914205419802a84fec5025cb88e5e', label: '위시', eyebrow: 'WISHLIST ARCHIVE' },
-    { slug: 'growth', id: '3889142054198042b4dad5aeb0cab396', label: '육성 추천 가이드', eyebrow: 'GROWTH ARCHIVE' },
-    { slug: 'raid', id: '3a3914205419805580f8e531694cd8ec', label: '솔로레이드 뮤지엄', eyebrow: 'RAID MUSEUM' }
+    // 육성 가이드(skill.html)는 skill-guide-data.js로 직접 만든 화면이라 노션 내보내기로 덮어쓰지 않는다.
+    { slug: 'skill', id: '38091420541980609838c6367eefc082', label: '육성 가이드', eyebrow: 'SKILL ARCHIVE', custom: true }
+    // 티어표·위시·육성 추천·솔로레이드 뮤지엄은 2026-12-11 사이트에서 삭제했다. 다시 만들지 않도록 목록에서 뺐다.
 ];
 
 function findExportedPage(id) {

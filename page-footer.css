@@ -81,6 +81,28 @@ html[data-theme="dark"] .beadyo-page-footer .footer-discord {
     color: #aeb6ff;
 }
 
+/* 저작권·출처 안내 페이지로 가는 공통 링크 */
+.beadyo-page-footer .footer-legal {
+    color: #5d6c42;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    white-space: nowrap;
+}
+
+.beadyo-page-footer .footer-legal:hover {
+    color: #46601c;
+}
+
+/* 개인정보 처리방침은 다른 링크보다 눈에 띄게 둔다. */
+.beadyo-page-footer .footer-privacy {
+    font-weight: 800;
+}
+
+html[data-theme="dark"] .beadyo-page-footer .footer-legal {
+    color: #bfd4b2;
+}
+
 
 .beadyo-page-footer { position: static; width: 100%; margin-top: 0; box-sizing: border-box; font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
 .beadyo-page-footer .footer-line { overflow-wrap: anywhere; }

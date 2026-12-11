@@ -2394,7 +2394,7 @@ function dayEventCardHtml(ev, dateStr) {
             <div class="day-event-title">${esc(ev.title)}</div>
             ${ev.subtitle ? `<div class="day-event-sub">${esc(ev.subtitle)}</div>` : ''}
             ${ev.collab ? `<div class="day-event-sub">w. ${esc(ev.collab)}</div>` : ''}
-            ${dateRange ? `<div class="day-event-meta">${dateRange}</div>` : ''}
+            ${dateRange ? `<div class="day-event-meta">${esc(dateRange)}</div>` : ''}
             ${links.length ? `<div class="day-link-row">${links.join('')}</div>` : ''}
         </div>
         ${state.isEditor ? `<div class="day-event-actions">
@@ -2495,10 +2495,10 @@ function openViewModal(id) {
     if (ev.date) {
         let d = formatDate(ev.date);
         if (ev.end_date && ev.end_date !== ev.date) d += ` ~ ${formatDate(ev.end_date)}`;
-        html += `<div class="view-section"><div class="view-label">날짜</div><div class="view-value">${d}</div></div>`;
+        html += `<div class="view-section"><div class="view-label">날짜</div><div class="view-value">${esc(d)}</div></div>`;
     }
     if (ev.start_time) {
-        let t2 = ev.start_time.slice(0, 5);
+        let t2 = esc(String(ev.start_time).slice(0, 5));
         if (ev.duration) t2 += ` (${esc(ev.duration)})`;
         html += `<div class="view-section"><div class="view-label">시간</div><div class="view-value">${t2}</div></div>`;
     }
@@ -4665,7 +4665,12 @@ async function setSessionUser(user) {
         closeEditModal({ reopenView: false, force: true });
     }
     refreshScheduleCopyUi();
-    state.isOwner = canEdit && expectedEmail === OWNER_EMAIL.toLowerCase();
+    // 오너 판별은 화면 표시용이며 실제 권한은 DB 정책이 막는다. 공개 JS에 이메일 원문을 두지 않으려고 해시로 비교한다.
+    const ownerMatch = canEdit && (typeof isBeadyoOwnerEmail === 'function'
+        ? await isBeadyoOwnerEmail(expectedEmail)
+        : typeof OWNER_EMAIL === 'string' && expectedEmail === OWNER_EMAIL.toLowerCase());
+    if (authRequest !== _scheduleAuthRequest || state.user?.email.toLowerCase() !== expectedEmail) return;
+    state.isOwner = ownerMatch;
     document.body.classList.toggle('is-editor', state.isEditor);
     renderCalendar();
     renderMemoSidebar();

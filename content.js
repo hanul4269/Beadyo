@@ -147,11 +147,23 @@
         return `beadyo:content-soop-thumbnail:${videoId}`;
     }
 
+    // r.jina.ai(제3자)가 돌려준 썸네일은 SOOP 자체 도메인의 이미지만 쓴다.
+    function soopThumbnailUrl(value) {
+        const normalized = contentSafeUrl(value);
+        if (!normalized) return '';
+        try {
+            const host = new URL(normalized).hostname.toLowerCase();
+            return /(^|\.)(sooplive\.com|sooplive\.co\.kr|afreecatv\.com)$/.test(host) ? normalized : '';
+        } catch {
+            return '';
+        }
+    }
+
     function cachedSoopThumbnail(videoId) {
         if (!videoId) return '';
         if (state.soopThumbnails.has(videoId)) return state.soopThumbnails.get(videoId);
         let thumbnail = '';
-        try { thumbnail = contentSafeUrl(sessionStorage.getItem(soopCacheKey(videoId))); } catch {}
+        try { thumbnail = soopThumbnailUrl(sessionStorage.getItem(soopCacheKey(videoId))); } catch {}
         if (thumbnail) state.soopThumbnails.set(videoId, thumbnail);
         return thumbnail;
     }
@@ -166,7 +178,7 @@
             return '';
         }
         const candidate = Array.isArray(value.thumbnailUrl) ? value.thumbnailUrl[0] : value.thumbnailUrl;
-        const direct = contentSafeUrl(candidate);
+        const direct = soopThumbnailUrl(candidate);
         if (direct) return direct;
         const graph = Array.isArray(value['@graph']) ? value['@graph'] : [];
         for (const entry of graph) {

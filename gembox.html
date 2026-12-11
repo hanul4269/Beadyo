@@ -760,7 +760,7 @@
             .video-head { min-height: 44px; padding-left: 12px; }
         }
     </style>
-    <script defer src="page-footer.js?v=release-20261011-all"></script>
+    <script defer src="page-footer.js?v=privacy-link-20261211"></script>
 </head>
 <body>
     <main class="page-shell">
@@ -1009,7 +1009,7 @@
 
         function youtubeEmbedUrl(url) {
             const id = youtubeId(url);
-            return /^[A-Za-z0-9_-]{11}$/.test(id) ? `https://www.youtube.com/embed/${id}?autoplay=1&rel=0` : '';
+            return /^[A-Za-z0-9_-]{11}$/.test(id) ? `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0` : '';
         }
 
         function soopProfileImage(stationId) {

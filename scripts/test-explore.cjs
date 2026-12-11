@@ -80,11 +80,11 @@ test('automatic UP policy never opens a modal or reads/writes the old hide prefe
     assert.ok(!source.includes('setTimeout(() => { maybeOpenUpModalOnStart(); }, 700)'));
     assert.ok(source.includes("const UP_AUTO_POPUP_HIDE_UNTIL_KEY = 'beadyoUpAutoPopupHideUntil'"));
 });
-test('guide selections use stable registered IDs and retain supplied attribution', () => {
+test('guide selections use stable registered IDs and credit the operator-written text', () => {
     const guide = JSON.parse(fs.readFileSync(path.join(root, 'start-here.json'), 'utf8'));
-    assert.equal(guide.source.revision, '2026-10-02 11:59:54');
-    assert.equal(guide.source.license, 'CC BY-NC-SA 2.0 KR');
-    assert.ok(guide.source.adaptation && guide.terms.length > 0);
+    // 본문은 운영자가 나무위키에 직접 쓴 글이라 운영자 작성으로 표시한다(2026-12-11 운영자 확인).
+    assert.equal(guide.source.label, '운영자 작성');
+    assert.ok(!guide.source.url && guide.source.note && guide.terms.length > 0);
     assert.ok([...guide.musicIds, ...guide.contentIds].every(id => /^[0-9a-f-]{36}$/.test(id)));
 });
 function readerContext(fetchWithTimeout, timers = {setTimeout, clearTimeout}) {

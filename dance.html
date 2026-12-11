@@ -520,7 +520,7 @@
             background: #10170f;
         }
     </style>
-    <script defer src="page-footer.js?v=release-20261011-all"></script>
+    <script defer src="page-footer.js?v=privacy-link-20261211"></script>
 </head>
 <body>
     <main class="page">
@@ -703,7 +703,7 @@
                     const id = url.pathname.includes('/shorts/')
                         ? url.pathname.split('/shorts/')[1]?.split('/')[0]
                         : url.searchParams.get('v') || url.pathname.split('/').filter(Boolean).pop();
-                    return /^[A-Za-z0-9_-]{11}$/.test(id || '') ? `https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0` : 'about:blank';
+                    return /^[A-Za-z0-9_-]{11}$/.test(id || '') ? `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0` : 'about:blank';
                 }
                 if (host === 'sooplive.com' || host.endsWith('.sooplive.com')) {
                     const id = url.pathname.match(/\/player\/(\d+)/)?.[1];

@@ -17,7 +17,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-08-21 · 2026-08 작열 레이드 서포터: 스킬 7/10/10 오버로드 기본 오버로드·소장품 적용(옵션 수 미제시). 작열 레이드 서포터 표.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 4/7/4 → 7/10/4 (→ 10/10/7) / PvP 스킬 4/4/4 / 오버로드 장탄 1~2줄 / 역할: 버퍼·버스트 쿨타임 감소·디버퍼·관통 / 현재 평가: 스토리A·보스A·PvPD"
       ],
-      "image": "assets/characters/dab4fc6d66191786.png",
+      "image": "assets/characters/dab4fc6d66191786.webp",
       "aliases": [
         "D: Killer Wife",
         "킬러D",
@@ -60,7 +60,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: PvP",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/4/4 → 4/4/4 / PvP 스킬 1/4/4 → 4/4/7 (→ 7/7/10) / 역할: 버퍼·힐러·도발 / 현재 평가: 스토리D·보스B·PvPSS"
       ],
-      "image": "assets/characters/b8c32bf403a491a9.png",
+      "image": "assets/characters/b8c32bf403a491a9.webp",
       "aliases": [
         "Noise"
       ],
@@ -90,7 +90,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 영상 시점 입지가 줄었다는 평가.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/4/7 → 10/4/10 (→ 10/7/10) / PvP 스킬 4/4/4 / 역할: 버퍼·버스트 쿨타임 감소·관통 / 현재 평가: 스토리C·보스B·PvPD"
       ],
-      "image": "assets/characters/921555e41428427f.png",
+      "image": "assets/characters/921555e41428427f.webp",
       "aliases": [
         "Dorothy"
       ],
@@ -121,7 +121,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김진서 2026-07-15 · 아레나 절약 육성: 스킬 4/4/4 오버로드 옵션작 생략 저투자 아레나용 권장. 퓨어 그레이스와 구분.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / PvP 스킬 1/1/1 → 4/4/4 (→ 7/4/4) / 역할: 버퍼·군중 제어·힐러·부활 / 현재 평가: 스토리C·보스B·PvPSS"
       ],
-      "image": "assets/characters/d550d9ea2de6ae83.png",
+      "image": "assets/characters/d550d9ea2de6ae83.webp",
       "aliases": [
         "Rapunzel"
       ],
@@ -156,7 +156,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 쉴더 겸 버퍼. 거쳐 가는 1버스트로 소개.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / PvP 스킬 1/1/1 / 역할: 버퍼·보호막 / 현재 평가: 스토리D·보스D·PvPD"
       ],
-      "image": "assets/characters/5427e0ec982c3b04.png",
+      "image": "assets/characters/5427e0ec982c3b04.webp",
       "aliases": [
         "Rapunzel: Pure Grace"
       ],
@@ -190,7 +190,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-08 · 초반 스테이지: 스킬 10/10/10 오버로드 초반우월 코드·장탄·공격력 몇 줄부터 진행. 이후10~12줄 종결. 초반 스테이지1군만 우선 집중. SR15·장비4/3/1/0→5/5/5/0(머리/장갑/상의/신발).",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 10/10/10 / PvP 스킬 4/4/4 → 4/4/4 → 7/7/7 (→ 10/10/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 4줄 / 역할: 버퍼·버스트 쿨타임 감소 / 현재 평가: 스토리SSS·보스SSS·PvPA"
       ],
-      "image": "assets/characters/241b366931c121de.png",
+      "image": "assets/characters/241b366931c121de.webp",
       "aliases": [
         "Rapi: Red Hood",
         "라피: 레드 후드(1버스트)",
@@ -251,7 +251,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-07-15 · 철갑 솔로레이드 · 레이드 시작 후 판단: 스킬 10/10/10 오버로드 우월 코드4와 추가 공격력·크리티컬·장탄. 유효 옵션 총5줄 목표. 철갑 솔로레이드의 준비 목표. 영상 시점과 레이드 사용 조합을 전제로 하며 모든 계정의 공통 최소 요구는 아님. 슬라이드에서 기다리라고 분류하므로 레이드 시작 후 채용 여부를 보고 투자한다.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 10/10/10 / 오버로드 우월 코드 4줄 · 장탄 1~2줄 · 공격력 4줄 / 남는 칸: 차지 속도 / 역할: 버퍼·관통 / 현재 평가: 스토리S·보스S·PvPA"
       ],
-      "image": "assets/characters/d0a23f2ae531eb2c.png",
+      "image": "assets/characters/d0a23f2ae531eb2c.webp",
       "aliases": [
         "Red Hood",
         "레드 후드 ·1버스트",
@@ -311,7 +311,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/7037c8d6787ea4d4.png",
+      "image": "assets/characters/7037c8d6787ea4d4.webp",
       "aliases": [
         "Rosanna",
         "로산나(원본)",
@@ -403,7 +403,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: PvP 버스트 수급",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / 역할: 버퍼·디버퍼·도발 / 현재 평가: 스토리D·보스D·PvPSS"
       ],
-      "image": "assets/characters/a53cf7c2bffd5018.png",
+      "image": "assets/characters/a53cf7c2bffd5018.webp",
       "aliases": [
         "Rumani"
       ],
@@ -433,7 +433,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 일반 초기4/4/4도 가능(2026표). 체력 덱은 뒤쪽 아군 배치·SR15 확인.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 7/4/4 → 10/7/7 (→ 10/10/10) / PvP 스킬 1/1/1 → 4/4/4 / 오버로드 장탄 1~2줄 / 남는 칸: 우월 코드 / 공격력 / 역할: 버퍼·버스트 쿨타임 감소 / 현재 평가: 스토리A·보스S·PvPD"
       ],
-      "image": "assets/characters/7a663da202c6097e.png",
+      "image": "assets/characters/7a663da202c6097e.webp",
       "aliases": [
         "Rouge"
       ],
@@ -475,7 +475,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-08 · 서포터 가성비: 스킬 7/4/7 오버로드 장비·소장품 투자 생략. 다른 주요 캐릭터를 먼저 키운 뒤 활용하는 가성비 대체재.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/4/7 → 7/4/10 (→ 10/4/10) / PvP 스킬 4/4/4 → 4/4/7 → 7/4/10 (→ 10/4/10) / 역할: 버퍼·버스트 쿨타임 감소·엄폐물 회복 / 현재 평가: 스토리A·보스S·PvPB"
       ],
-      "image": "assets/characters/016967d69fadd31d.png",
+      "image": "assets/characters/016967d69fadd31d.webp",
       "aliases": [
         "Liter"
       ],
@@ -517,7 +517,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-19 · 풍압 솔로레이드 · 범용 서포터 목표: 스킬 10/10/10 오버로드 우월 코드4·공격력4. 남는 칸 크리티컬·명중·장탄 중 선택. 풍압 솔로레이드 준비 목표. 최소·가성비 육성은 별도 가이드를 참고하고, 레이드 시작 뒤 우선순위를 보고 투자하라는 전제.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/4/4 → 10/7/7 (→ 10/10/10) / PvP 스킬 4/4/4 → 4/4/4 → 7/7/7 (→ 10/10/7) / 오버로드 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 크리티컬 확률 / 크리티컬 피해 / 장탄 / 역할: 버퍼·버스트 쿨타임 감소·군중 제어·디버퍼 / 현재 평가: 스토리SS·보스SS·PvPS"
       ],
-      "image": "assets/characters/afce831f63994a11.jpg",
+      "image": "assets/characters/afce831f63994a11.webp",
       "aliases": [
         "Little Mermaid",
         "리틀 머메이드(세이렌)",
@@ -564,7 +564,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 필요한 상황에서만",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 / 역할: 버퍼·힐러 / 현재 평가: 스토리E·보스F·PvPD"
       ],
-      "image": "assets/characters/bf640e44b4b29691.png",
+      "image": "assets/characters/bf640e44b4b29691.webp",
       "aliases": [
         "Mary"
       ],
@@ -594,7 +594,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 2026여름 가이드는 육성 비추천. 스킬은 과거 토템 권장값.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / PvP 스킬 1/1/1 / 역할: 버퍼·힐러 / 현재 평가: 스토리C·보스C·PvPD"
       ],
-      "image": "assets/characters/26ccd726d7c42101.png",
+      "image": "assets/characters/26ccd726d7c42101.webp",
       "aliases": [
         "Mary : Bay Goddess",
         "Mary: Bay Goddess"
@@ -645,7 +645,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/b6d676c122e00a67.png",
+      "image": "assets/characters/b6d676c122e00a67.webp",
       "aliases": [
         "Moran",
         "목단(애장품 이전)",
@@ -757,7 +757,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/4dbd3441f0572a3c.png",
+      "image": "assets/characters/4dbd3441f0572a3c.webp",
       "aliases": [
         "Miranda",
         "미란다(애장품)",
@@ -837,7 +837,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 초보자 추천 아님",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / PvP 스킬 1/1/1 → 4/4/4 (→ 4/10/7) / 역할: 버퍼·해제·중첩 활용 / 현재 평가: 스토리C·보스B·PvPB"
       ],
-      "image": "assets/characters/cf5be2869739b5d6.png",
+      "image": "assets/characters/cf5be2869739b5d6.webp",
       "aliases": [
         "Mica: Snow Buddy"
       ],
@@ -867,7 +867,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 자주 쓰는 캐릭터는 아님",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 / 역할: 버퍼·힐러 / 현재 평가: 스토리E·보스E·PvPD"
       ],
-      "image": "assets/characters/8a18f5d1506a4bc0.png",
+      "image": "assets/characters/8a18f5d1506a4bc0.webp",
       "aliases": [
         "Milk"
       ],
@@ -898,7 +898,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-19 · 풍압 솔로레이드 · 범용 서포터 목표: 스킬 1/10/10 오버로드 이 준비표에서는 오버로드 생략. 풍압 솔로레이드 준비 목표. 최소·가성비 육성은 별도 가이드를 참고하고, 레이드 시작 뒤 우선순위를 보고 투자하라는 전제.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 1/1/4 → 1/4/4 (→ 1/7/7) / PvP 스킬 1/1/1 / 역할: 버퍼·버스트 쿨타임 감소 / 현재 평가: 스토리B·보스A·PvPE"
       ],
-      "image": "assets/characters/d1b9891aa7ce9c70.png",
+      "image": "assets/characters/d1b9891aa7ce9c70.webp",
       "aliases": [
         "Volume"
       ],
@@ -933,7 +933,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 40초 쿨타임 감소 버퍼, PvP 흑련 덱 카운터 가능.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 (→ 4/4/7) / 역할: 버퍼·버스트 쿨타임 감소 / 현재 평가: 스토리C·보스B·PvPA"
       ],
-      "image": "assets/characters/d2f0152bf0a5cfdf.png",
+      "image": "assets/characters/d2f0152bf0a5cfdf.webp",
       "aliases": [
         "Sakura"
       ],
@@ -963,7 +963,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 순수 힐러.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 / PvP 스킬 1/1/1 → 4/4/4 / 역할: 버퍼·군중 제어·힐러·중첩 활용 / 현재 평가: 스토리D·보스E·PvPS"
       ],
-      "image": "assets/characters/156addcf84220e72.png",
+      "image": "assets/characters/156addcf84220e72.webp",
       "aliases": [
         "Soda",
         "소다(원본)"
@@ -995,7 +995,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-08 · 샷건 덱 가성비: 스킬 9/1/1 → 10/1/1 오버로드 수냉 솔로 레이드 때 옵션 투자. 별도 줄수 미제시. 샷건 덱의 가성비 경로. 일반 운용7/7 등의 다른 경로와 분리.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/1/1 → 8/1/1 (→ 10/4/1) / PvP 스킬 1/1/1 → 1/4/4 → 1/7/4 (→ 1/10/7) / 현재 평가: 스토리A·보스A·PvPS"
       ],
-      "image": "assets/characters/32133bd79bd0a923.png",
+      "image": "assets/characters/32133bd79bd0a923.webp",
       "aliases": [
         "솔린(이격)",
         "Soline: Frost Ticket"
@@ -1037,7 +1037,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-04-22 · 아니스: 스타 출시 초기 성능 평가·권장 세팅: 스킬 10/7/7 → 10/10/10 오버로드 우월 코드4·공격력4 + 크리티컬 확률/대미지 추가. 장탄0~1줄은 물음표가 붙은 잠정 선택. 차지 속도는 제외. 스테이지·PvP·테트라 타워·레이드에서 폭넓게 높이 평가하며, PvP에서는 게이지 수급과 버프·딜을 함께 제공한다고 설명한다. 요격전도 준수하나 미러 컨테이너는 아쉽다고 구분한다. 출시 직후 1차 평가이므로 장탄 선택은 확정 종결로 단정하지 않는다.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 10/10/7 (→ 10/10/10) / 현재 평가: 스토리SSS·보스SSS·PvPSSS"
       ],
-      "image": "assets/characters/d5d1a7850f86d476.png",
+      "image": "assets/characters/d5d1a7850f86d476.webp",
       "aliases": [
         "Anis: Star",
         "돌니스",
@@ -1100,7 +1100,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-08-21 · 2026-08 작열 레이드 서포터: 스킬 10/4/4 (생존 부족 시 추가 투자) 오버로드 기본 오버로드·소장품 적용(옵션 수 미제시). 다른 콘텐츠의 일반 가성비와 분리한 작열 생존 지원 경로.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 7/7/4 (→ 7/10/4) / PvP 스킬 1/1/1 → 4/4/4 / 오버로드 옵션작 매우 후순위: 장탄 1~3줄 / 역할: 버퍼·힐러·버스트 단계 재진입 / 현재 평가: 스토리C·보스B·PvPD"
       ],
-      "image": "assets/characters/c37a048a1220577d.png",
+      "image": "assets/characters/c37a048a1220577d.webp",
       "aliases": [
         "Alice: Wonderland Bunny",
         "바니 앨리스",
@@ -1142,7 +1142,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 전격 전용 딜 버퍼.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 1/7/4 → 1/10/7 (→ 1/10/10) / PvP 스킬 1/1/1 / 오버로드 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 차지 속도 / 크리티컬 확률 / 크리티컬 피해 / 역할: 디버퍼 / 현재 평가: 스토리B·보스B·PvPD"
       ],
-      "image": "assets/characters/e5aafdd6f59d7351.png",
+      "image": "assets/characters/e5aafdd6f59d7351.webp",
       "aliases": [
         "Exia",
         "엑시아 ·애장품",
@@ -1182,7 +1182,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: PvP 공격덱에서 머신건·SMG 카운터.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 / PvP 스킬 1/1/1 → 4/4/4 (→ 7/4/4) / 역할: 힐러 / 현재 평가: 스토리E·보스F·PvPC"
       ],
-      "image": "assets/characters/852e2d9bea0764b7.png",
+      "image": "assets/characters/852e2d9bea0764b7.webp",
       "aliases": [
         "Emma"
       ],
@@ -1212,7 +1212,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: PvE는 은화와 세트·별도 쿨타임 감소 요원 필수.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 7/10/10 (→ 10/10/10) / PvP 스킬 4/4/4 / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 4줄 / 현재 평가: 스토리A·보스A·PvPA"
       ],
-      "image": "assets/characters/bceb11a6483dd6be.png",
+      "image": "assets/characters/bceb11a6483dd6be.webp",
       "aliases": [
         "Emma: Tactical Upgrade"
       ],
@@ -1243,7 +1243,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김진서 2026-07-15 · 아레나 절약 육성: 오버로드 차지 속도 → 방어력. 나머지는 +@, 줄 수 미제시 저투자 아레나용 권장.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 / PvP 스킬 1/1/1 → 4/4/4 / 역할: 버퍼·디버퍼 / 현재 평가: 스토리D·보스E·PvPSSS"
       ],
-      "image": "assets/characters/7d8c2978b0a10c70.png",
+      "image": "assets/characters/7d8c2978b0a10c70.webp",
       "aliases": [
         "Jackal"
       ],
@@ -1293,7 +1293,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/a005e638b777b570.png",
+      "image": "assets/characters/a005e638b777b570.webp",
       "aliases": [
         "Zwei",
         "츠바이(애장품)",
@@ -1367,7 +1367,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 디버프 해제 버퍼.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / PvP 스킬 1/1/1 / 역할: 해제·엄폐물 회복·디버퍼 / 현재 평가: 스토리E·보스D·PvPC"
       ],
-      "image": "assets/characters/0f9ae99f6e0dd30a.png",
+      "image": "assets/characters/0f9ae99f6e0dd30a.webp",
       "aliases": [
         "Cocoa"
       ],
@@ -1412,7 +1412,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/bdbe60a0792a3988.png",
+      "image": "assets/characters/bdbe60a0792a3988.webp",
       "aliases": [
         "Tove",
         "토브(애장품)",
@@ -1516,7 +1516,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 나가와 세트, 단독 비추천, 솔로 레이드 중심.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/1/1 → 7/4/4 → 10/4/4 / 역할: 버퍼·엄폐물 회복·힐러·보호막·도발 / 현재 평가: 스토리A·보스A·PvPC"
       ],
-      "image": "assets/characters/329ab01d28e9ec85.png",
+      "image": "assets/characters/329ab01d28e9ec85.webp",
       "aliases": [
         "Tia"
       ],
@@ -1546,7 +1546,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 딜·힐러. 중후반 콘텐츠나 PvP에 사용.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / PvP 스킬 1/1/1 → 4/4/4 → 4/4/7 (→ 4/4/10) / 역할: 버퍼·디버퍼·힐러·중첩 활용 / 현재 평가: 스토리D·보스D·PvPA"
       ],
-      "image": "assets/characters/19fcf289ac07fc95.png",
+      "image": "assets/characters/19fcf289ac07fc95.webp",
       "aliases": [
         "Pepper"
       ],
@@ -1577,7 +1577,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-08-21 · 2026-08 작열 솔로 레이드: 스킬 7/10/10 오버로드 우코4·공격력4·크리티컬 피해4. 코어 없는 해당 작열 레이드에서는 후순위. 극고점 작열 이용자만 고려.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/4/7 → 7/4/10 (→ 10/10/10) / PvP 스킬 4/4/4 → 4/4/7 → 4/4/10 (→ 4/7/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 크리티컬 피해 4줄 / 역할: 버퍼·관통 / 현재 평가: 스토리A·보스S·PvPB"
       ],
-      "image": "assets/characters/3d47802354123c07.png",
+      "image": "assets/characters/3d47802354123c07.webp",
       "aliases": [
         "Grave"
       ],
@@ -1617,7 +1617,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 풍압 샷건 딜러",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 7/1/1 (→ 10/4/4) / PvP 스킬 1/1/1 / 역할: 버퍼·디버퍼 / 현재 평가: 스토리E·보스B·PvPD"
       ],
-      "image": "assets/characters/94d744e90f093189.png",
+      "image": "assets/characters/94d744e90f093189.webp",
       "aliases": [
         "Guilty"
       ],
@@ -1652,7 +1652,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 티아 세트 또는크라운 보호막·토템",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 7/7/7 (→ 10/10/10) / PvP 스킬 1/1/1 / 역할: 버퍼·엄폐물 회복·힐러·관통 / 현재 평가: 스토리A·보스A·PvPC"
       ],
-      "image": "assets/characters/4e3a8eff0f6841a0.png",
+      "image": "assets/characters/4e3a8eff0f6841a0.webp",
       "aliases": [
         "Naga"
       ],
@@ -1684,7 +1684,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-19 · 풍압 솔로레이드 · 범용 서포터 목표: 스킬 10/10/10 오버로드 우월 코드4·공격력4. 추가 크리티컬 피해. 풍압 솔로레이드 준비 목표. 최소·가성비 육성은 별도 가이드를 참고하고, 레이드 시작 뒤 우선순위를 보고 투자하라는 전제.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/4/7 → 10/5/10 (→ 10/10/10) / 역할: 버퍼·힐러·전체 공격·중첩 활용 / 현재 평가: 스토리SS·보스SS·PvPSS"
       ],
-      "image": "assets/characters/15d60c638f43bc52.png",
+      "image": "assets/characters/15d60c638f43bc52.webp",
       "aliases": [
         "Nayuta"
       ],
@@ -1724,7 +1724,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 스킬 숫자는2024 가이드 기준.2026표에는 숫자 미표기.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 / PvP 스킬 1/1/1 → 4/4/4 (→ 10/10/4) / 역할: 버퍼·도발 / 현재 평가: 스토리E·보스E·PvPS"
       ],
-      "image": "assets/characters/c16d820be0a32b09.png",
+      "image": "assets/characters/c16d820be0a32b09.webp",
       "aliases": [
         "Nero"
       ],
@@ -1759,7 +1759,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 후반 레이드 전용",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 1/1/7 (→ 4/4/10) / PvP 스킬 1/1/1 / 역할: 디버퍼 / 현재 평가: 스토리E·보스C·PvPE"
       ],
-      "image": "assets/characters/779f2081c9a335ee.png",
+      "image": "assets/characters/779f2081c9a335ee.webp",
       "aliases": [
         "Novel"
       ],
@@ -1790,7 +1790,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김진서 2026-07-15 · 아레나 절약 육성: 오버로드 차지 속도 증가. 나머지는 +@로 미지정 저투자 아레나용 권장.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / 역할: 버퍼·디버퍼·도발 / 현재 평가: 스토리D·보스D·PvPSSS"
       ],
-      "image": "assets/characters/e466c11e96a4ef29.png",
+      "image": "assets/characters/e466c11e96a4ef29.webp",
       "aliases": [
         "Noah"
       ],
@@ -1825,7 +1825,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 필그림 타워·PvP 수급",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / 역할: 관통 / 현재 평가: 스토리E·보스E·PvPB"
       ],
-      "image": "assets/characters/da3599c2cfbd4816.png",
+      "image": "assets/characters/da3599c2cfbd4816.webp",
       "aliases": [
         "Nihilister"
       ],
@@ -1855,7 +1855,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 받는 피해 증가 토템",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/1/1 → 7/1/1 (→ 10/3/4) / 역할: 디버퍼·힐러·보호막·도발 / 현재 평가: 스토리B·보스B·PvPC"
       ],
-      "image": "assets/characters/e28e799943e465d6.png",
+      "image": "assets/characters/e28e799943e465d6.webp",
       "aliases": [
         "Delta: Ninja Thief"
       ],
@@ -1886,7 +1886,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김붕붕 2026-04-15 · 이사벨·아르카나 조합: 스킬 이사벨 덱: 1/1/1 가능 / 추가 투자4/1/1 → 7/1/1 오버로드 이사벨 덱: 오버로드 생략 가능. 이사벨·아르카나 덱 한정 가성비. 일반 덱에서의 권장 스킬 경로와 별도.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 (→ 7/7/4) / PvP 스킬 1/1/1 / 오버로드 옵션작 매우 후순위: 장탄 1~2줄 / 역할: 버퍼·버스트 쿨타임 감소 / 현재 평가: 스토리B·보스B·PvPD"
       ],
-      "image": "assets/characters/8dd596ebea7c9ef7.png",
+      "image": "assets/characters/8dd596ebea7c9ef7.webp",
       "aliases": [
         "Dolla"
       ],
@@ -1936,7 +1936,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/21d73a6fb5dd3028.png",
+      "image": "assets/characters/21d73a6fb5dd3028.webp",
       "aliases": [
         "Diesel",
         "디젤 ·애장품 이전",
@@ -2005,7 +2005,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 샷건 덱 전용 버퍼. 초보자 비추천.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/7/4 → 7/7/7 / PvP 스킬 1/1/1 / 역할: 버퍼 / 현재 평가: 스토리E·보스B·PvPD"
       ],
-      "image": "assets/characters/281a4ff9db368e66.png",
+      "image": "assets/characters/281a4ff9db368e66.webp",
       "aliases": [
         "Leona"
       ],
@@ -2070,7 +2070,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 받는 피해 증가·지속 피해 지원",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 4/7/10 (→ 7/10/10) / PvP 스킬 1/1/1 → 1/1/7 → 1/4/10 (→ 1/7/10) / 오버로드 지정 권장 옵션 없음 / 역할: 버퍼·디버퍼·중첩 활용 / 현재 평가: 스토리B·보스A·PvPB"
       ],
-      "image": "assets/characters/8f96f6f470b3653b.png",
+      "image": "assets/characters/8f96f6f470b3653b.webp",
       "aliases": [
         "Rosanna: Chic Ocean"
       ],
@@ -2105,7 +2105,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 막탄 명중 회복. 최신 종합표의 토템7/1/1은 일반 힐러 경로와 별개.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/1 / 오버로드 우월 코드 4줄 · 공격력 4줄 / 역할: 버퍼·힐러 / 현재 평가: 스토리D·보스B·PvPC"
       ],
-      "image": "assets/characters/c3018988e756482d.png",
+      "image": "assets/characters/c3018988e756482d.webp",
       "aliases": [
         "Marciana"
       ],
@@ -2140,7 +2140,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 크리티컬 확률·피해·체력 증가 버퍼.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 (→ 7/4/7) / PvP 스킬 1/1/1 / 역할: 버퍼·디버퍼 / 현재 평가: 스토리D·보스C·PvPB"
       ],
-      "image": "assets/characters/2c0f37a75670b4f3.png",
+      "image": "assets/characters/2c0f37a75670b4f3.webp",
       "aliases": [
         "Mast"
       ],
@@ -2172,7 +2172,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-19 · 풍압 솔로레이드 · 메이드 조합: 스킬 10/10/10 오버로드 오버로드 장착 권장. 옵션 종류·줄 수는 이 표에서 미제시. 풍압 솔로레이드 준비 목표. 최소·가성비 육성은 별도 가이드를 참고하고, 레이드 시작 뒤 우선순위를 보고 투자하라는 전제. 메이드 마스트+메이드 앵커 묶음 목표이며 마스트부터 우선 투자.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/7/4 → 7/10/7 (→ 10/10/10) / PvP 스킬 1/1/1 → 4/1/1 → 7/1/1 (→ 10/1/1) / 역할: 버퍼 / 현재 평가: 스토리SS·보스SS·PvPB"
       ],
-      "image": "assets/characters/2b7c439c287220c1.png",
+      "image": "assets/characters/2b7c439c287220c1.webp",
       "aliases": [
         "Mast: Romantic Maid",
         "메이드 마스트",
@@ -2287,7 +2287,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-07-29 · 맥스웰: 오디너리 미케닉 개별 성능 평가·사용할 경우의 세팅: 스킬 10/10/10 오버로드 장탄1줄(+우월 코드 선택). 사용할 경우 오버로드 장비4부위를 모두 강화. 스테이지·특수 개체 요격전 채용은 부정적이고 레이드도 아쉽다는 평가. PvP 버스트 수급 토템, 미실리스 타워에서 게이지 수급이 필요할 때를 제한적 용도로 제시. 저투자 운용은 성능이 더 낮아 투자 우선도 자체는 낮게 평가한다.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 7/10/10 (→ 10/10/10) / PvP 스킬 4/4/4 → 4/7/4 → 7/10/4 (→ 10/10/4) / 오버로드 우월 코드 4줄 · 장탄 1줄 / 남는 칸: 장탄 / 차지 속도 / 공격력 / 역할: 버퍼·관통·중첩 활용 / 현재 평가: 스토리A·보스A·PvPA"
       ],
-      "image": "assets/characters/5372d3a1f09dd386.png",
+      "image": "assets/characters/5372d3a1f09dd386.webp",
       "aliases": [
         "맥스웰 이격",
         "Maxwell: Ordinary Mechanic",
@@ -2334,7 +2334,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-05-14 · 민트 초기 성능 평가·정성적 투자 기준(evaluation only): 스킬 고정 레벨 숫자열 미제시. 1스킬·버스트는 직접 딜 투자 정도에 따라, 2스킬은 오버로드 크리티컬 확률을 보고 계산. 오버로드 오버로드 기본 적용+소장품 중심. 장탄·차지 속도는 불필요로 기재. 츠바이 조합을 목적으로 키웠다면 다른 곳에도 활용할 수 있으나 범용 육성 대상으로 먼저 키우는 것은 권하지 않는다는 초기 평가. 프리카 스킬 공개 전 리뷰이며 파트너 공개까지 판단을 유보한다. PvP는 버스트 수급과 시작 효과가 부족해 부정적이다.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/4/7 → 10/7/10 (→ 10/10/10) / PvP 스킬 4/4/4 → 4/1/4 → 7/1/7 (→ 10/4/10) / 오버로드 장탄 1~2줄 / 역할: 버퍼·힐러 / 현재 평가: 스토리S·보스SS·PvPB"
       ],
-      "image": "assets/characters/aecc75ef6acdcbbd.png",
+      "image": "assets/characters/aecc75ef6acdcbbd.webp",
       "aliases": [
         "Mint"
       ],
@@ -2404,7 +2404,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/bd29ae518fec23d3.png",
+      "image": "assets/characters/bd29ae518fec23d3.webp",
       "aliases": [
         "Viper",
         "바이퍼 ·애장품 이전",
@@ -2493,7 +2493,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/9641e9fd9747a811.jpg",
+      "image": "assets/characters/9641e9fd9747a811.webp",
       "aliases": [
         "Bay",
         "베이(애장품)",
@@ -2567,7 +2567,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 딜러는 장탄·차속 불필요. 버퍼 겸용은 장탄1을 남길 수 있음.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/5/1 → 1/10/1 → 7/10/10 (→ 10/10/10) / PvP 스킬 1/5/1 → 1/5/1 → 1/10/1 (→ 10/10/4) / 오버로드 우선 옵션: 우월 코드 4줄 · 공격력 2~4줄 · 장탄 0~2줄 · 차지 속도 2~4줄 (각 최대, 합계12줄 내 선택) / 남는 칸: 크리티컬 피해 / 크리티컬 확률 / 역할: 버퍼 / 현재 평가: 스토리A·보스S·PvPC"
       ],
-      "image": "assets/characters/96377b61589f6b54.jpg",
+      "image": "assets/characters/96377b61589f6b54.webp",
       "aliases": [
         "Velvet"
       ],
@@ -2603,7 +2603,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-08-21 · 2026-08 작열 레이드 서포터: 스킬 10/7/10 → 10/10/10 오버로드 이 서포터 운용에서는 우월 코드가 필요 없다고 명시. 작열 레이드 버퍼 운용의 투자 예외.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 4/4/4 → 7/7/7 (→ 10/10/10) / PvP 스킬 4/4/4 → 7/4/7 → 10/7/10 (→ 10/10/10) / 오버로드 선택 투자: 우월 코드 4줄 · 공격력 4줄 · 장탄 1~3줄 / 남는 칸: 크리티컬 확률 / 크리티컬 피해 / 장탄 / 현재 평가: 스토리A·보스S·PvPB"
       ],
-      "image": "assets/characters/0139424c47f47c42.jpg",
+      "image": "assets/characters/0139424c47f47c42.webp",
       "aliases": [
         "클리드",
         "Brid: Silent Track"
@@ -2645,7 +2645,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김진서 2026-07-15 · 아레나 절약 육성: 스킬 4/4/4 → 4/4/7 오버로드 옵션작 생략 저투자 아레나용 권장.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/4 → 4/4/7 → 4/4/10 / 역할: 버퍼·디버퍼·힐러·보호막 / 현재 평가: 스토리A·보스A·PvPSSS"
       ],
-      "image": "assets/characters/86bb55e559620d7a.png",
+      "image": "assets/characters/86bb55e559620d7a.webp",
       "aliases": [
         "Blanc"
       ],
@@ -2681,7 +2681,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김진서 2026-07-15 · 아레나 절약 육성: 오버로드 옵션작 생략 저투자 아레나용 권장.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 4/4/7 (→ 4/4/10) / 역할: 버퍼·엄폐물 회복·힐러 / 현재 평가: 스토리D·보스C·PvPSSS"
       ],
-      "image": "assets/characters/1861c68a6940b5b3.png",
+      "image": "assets/characters/1861c68a6940b5b3.webp",
       "aliases": [
         "Biscuit"
       ],
@@ -2731,7 +2731,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/dd2dc0d911e20ea4.png",
+      "image": "assets/characters/dd2dc0d911e20ea4.webp",
       "aliases": [
         "Centi",
         "애장품 센티",
@@ -2814,7 +2814,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김붕붕 2026-04-15 · 이사벨·아르카나 조합: 스킬 10/10/7 (버스트10은 여유 시) 스킬 우선순위 1스킬 > 2스킬 > 버스트 오버로드 기본 오버로드만. / 우월 코드·장탄은 붙으면 사용, 저격 불필요. 일반 아르카나이며 포츈 메이트 이격과 구분. 시전자 기준 공격력 지원은 장비 기본 강화로 보완.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/4 → 10/10/4 (→ 10/10/10) / PvP 스킬 4/4/4 / 오버로드 장탄 1~2줄 / 남는 칸: 우월 코드 / 공격력 / 차지 속도 / 현재 평가: 스토리D·보스S·PvPC"
       ],
-      "image": "assets/characters/e5e6dfa370df8d3d.jpg",
+      "image": "assets/characters/e5e6dfa370df8d3d.webp",
       "aliases": [
         "Arcana"
       ],
@@ -2868,7 +2868,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김붕붕 2026-04-07 · 일반: 스킬 우선순위 2스킬 > 1스킬 > 버스트 일반 아르카나와 구분.2스킬 → 1스킬 → 버스트 순서.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 10/10/4 → 10/10/7 (→ 10/10/10) / PvP 스킬 4/4/4 → 4/4/4 → 4/7/7 (→ 4/10/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 크리티컬 피해 / 크리티컬 확률 / 명중 / 역할: 버퍼·전체 공격·중첩 활용 / 현재 평가: 스토리C·보스S·PvPB"
       ],
-      "image": "assets/characters/726eb7a39532f84b.jpg",
+      "image": "assets/characters/726eb7a39532f84b.webp",
       "aliases": [
         "Arcana: Fortune Mate"
       ],
@@ -2923,7 +2923,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 사용 빈도 낮음",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 / 역할: 버퍼·보호막 / 현재 평가: 스토리E·보스D·PvPE"
       ],
-      "image": "assets/characters/4040842619d3633b.png",
+      "image": "assets/characters/4040842619d3633b.webp",
       "aliases": [
         "Aria"
       ],
@@ -2953,7 +2953,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 다른 스킬은 설명에서 미기재",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 1/1/5 / PvP 스킬 1/1/1 / 역할: 버퍼 / 현재 평가: 스토리C·보스D·PvPE"
       ],
-      "image": "assets/characters/ce445c91858948e5.png",
+      "image": "assets/characters/ce445c91858948e5.webp",
       "aliases": [
         "Admi"
       ],
@@ -2983,7 +2983,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: PvP 버퍼",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 (→ 4/4/7) / PvP 스킬 1/1/1 → 4/4/4 → 4/4/7 (→ 4/4/10) / 역할: 버퍼·디버퍼·힐러·부활 / 현재 평가: 스토리D·보스D·PvPA"
       ],
-      "image": "assets/characters/f6ce9be7d8d4f5be.png",
+      "image": "assets/characters/f6ce9be7d8d4f5be.webp",
       "aliases": [
         "Anne : Miracle Fairy",
         "Anne: Miracle Fairy"
@@ -3017,7 +3017,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-08 · 서포터 가성비: 스킬 7/7/7 → 10/10/10 오버로드 우월 코드 추가는 가능성으로만 제시(필수 아님). 메이드 마스트와의2스킬 합계17 경로는 별도 자료의 세트 조건.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/7/4 → 7/10/7 (→ 10/10/10) / PvP 스킬 1/1/1 → 4/4/4 → 7/7/7 (→ 10/10/10) / 역할: 버퍼·힐러·중첩 활용 / 현재 평가: 스토리S·보스S·PvPS"
       ],
-      "image": "assets/characters/dd4388147a400594.png",
+      "image": "assets/characters/dd4388147a400594.webp",
       "aliases": [
         "Anchor: Innocent Maid",
         "메이드 앵커",
@@ -3069,7 +3069,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 크라운·나유타 미보유 대체",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 4/4/7 → 7/7/10 (→ 10/10/10) / PvP 스킬 4/4/4 → 4/4/10 / 오버로드 장탄 1~2줄 / 남는 칸: 우월 코드 / 공격력 / 역할: 버퍼·관통·중첩 활용 / 현재 평가: 스토리A·보스S·PvPB"
       ],
-      "image": "assets/characters/9ed310207b58786d.png",
+      "image": "assets/characters/9ed310207b58786d.webp",
       "aliases": [
         "바니 에이드",
         "바이드",
@@ -3106,7 +3106,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: A2만을 위해 육성하는 가성비 낮음.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 / 역할: 버퍼·군중 제어·디버퍼·힐러 / 현재 평가: 스토리E·보스F·PvPD"
       ],
-      "image": "assets/characters/02641dcbbd112f3d.png",
+      "image": "assets/characters/02641dcbbd112f3d.webp",
       "aliases": [
         "Yuni"
       ],
@@ -3136,7 +3136,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 단독2버스트도 가능. 방어 무시 딜러와 시너지.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/7/7 → 7/10/10 (→ 10/10/10) / PvP 스킬 1/1/1 → 4/4/4 → 4/10/4 (→ 4/10/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 2줄 / 남는 칸: 크리티컬 피해 / 장탄 / 크리티컬 확률 / 현재 평가: 스토리A·보스A·PvPA"
       ],
-      "image": "assets/characters/271b7135904a4e06.jpg",
+      "image": "assets/characters/271b7135904a4e06.webp",
       "aliases": [
         "Eunhwa: Tactical Upgrade"
       ],
@@ -3208,7 +3208,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 후반 전용, 초보자 비추천",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 4/4/7 (→ 7/7/10) / PvP 스킬 1/1/1 / 역할: 버퍼·디버퍼 / 현재 평가: 스토리D·보스C·PvPE"
       ],
-      "image": "assets/characters/da05c52bb6bdaf06.png",
+      "image": "assets/characters/da05c52bb6bdaf06.webp",
       "aliases": [
         "Elegg"
       ],
@@ -3243,7 +3243,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 낮은 육성 우선도.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / PvP 스킬 1/1/1 / 역할: 버퍼 / 현재 평가: 스토리D·보스D·PvPE"
       ],
-      "image": "assets/characters/26da179eeb55d5cb.png",
+      "image": "assets/characters/26da179eeb55d5cb.webp",
       "aliases": [
         "Quency",
         "퀀시 ·원본"
@@ -3277,7 +3277,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-08 · 초반 스테이지: 스킬 10/10/10 오버로드 기본 오버로드 적용. 초반 옵션 재설정 투자 비추천. 초반 스테이지1군만 우선 집중. SR15·장비4/3/1/0→5/5/5/0(머리/장갑/상의/신발).",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 10/10/10 / PvP 스킬 4/4/4 → 7/4/7 → 10/4/10 / 오버로드 장탄 2줄 · 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 크리티컬 확률 / 피해 / 장탄 / 역할: 버퍼·보호막·도발 / 현재 평가: 스토리SSS·보스SSS·PvPB"
       ],
-      "image": "assets/characters/dba239bdf57b27b2.png",
+      "image": "assets/characters/dba239bdf57b27b2.webp",
       "aliases": [
         "Crown"
       ],
@@ -3327,7 +3327,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 원하는 타이밍에 디버프 해제,2버스트 부족 시 대체 버퍼.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 3/3/3 → 4/4/4 (→ 5/5/10) / PvP 스킬 1/1/1 / 역할: 버퍼 / 현재 평가: 스토리B·보스B·PvPC"
       ],
-      "image": "assets/characters/dee3231766bfce05.jpg",
+      "image": "assets/characters/dee3231766bfce05.webp",
       "aliases": [
         "Crust"
       ],
@@ -3358,7 +3358,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김진서 2026-07-15 · 아레나 절약 육성: 스킬 4/4/4 오버로드 옵션작 생략 저투자 아레나용 권장.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 4/7/7 (→ 4/10/10) / 오버로드 선택 투자: 차지 속도 4줄 · 장탄 1~3줄 / 남는 칸: 우월 코드 / 공격력 / 역할: 버퍼·힐러 / 현재 평가: 스토리B·보스B·PvPSS"
       ],
-      "image": "assets/characters/a50e52801a1f83fc.jpg",
+      "image": "assets/characters/a50e52801a1f83fc.webp",
       "aliases": [
         "Trina"
       ],
@@ -3403,7 +3403,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 40초 아군 보호 버퍼,40초2버스트 조합 대체재·PvP.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/4 → 4/4/4 → 4/4/7 (→ 4/4/10) / 역할: 버퍼·보호막 / 현재 평가: 스토리C·보스C·PvPB"
       ],
-      "image": "assets/characters/a22abca4bb049f03.png",
+      "image": "assets/characters/a22abca4bb049f03.webp",
       "aliases": [
         "Poli"
       ],
@@ -3433,7 +3433,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 레이드 생존이 부족할 때 제한적 채용",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 / 역할: 버퍼·힐러·보호막·도발 / 현재 평가: 스토리E·보스D·PvPB"
       ],
-      "image": "assets/characters/dc04083bd2f7edfa.png",
+      "image": "assets/characters/dc04083bd2f7edfa.webp",
       "aliases": [
         "Folkwang"
       ],
@@ -3467,7 +3467,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-05-28 · 프리카 개별 성능 평가·민트 동반 운용: 스킬 10/10/7 오버로드 옵션 재설정 비추천. 오버로드 기본 적용·장비 강화만 하고 소장품 투자도 민트 우선. 단독 사용하지 않고 민트와 함께 사용. 테트라 타워·레이드 조합 후보로 평가하되 PvP는 제외한다. 최종 슬라이드에서는 츠바이+민트와 민트+프리카의 활용이 아직 확정되지 않았으므로 쓸 곳을 확인하기 전 과투자하지 말라고 정리한다.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 7/7/7 (→ 10/10/7) / PvP 스킬 1/1/1 → 4/4/4 → 7/7/7 (→ 10/7/10) / 오버로드 장탄 1~2줄 / 역할: 버퍼·힐러·관통 / 현재 평가: 스토리S·보스SS·PvPB"
       ],
-      "image": "assets/characters/5d1b1a8450858555.png",
+      "image": "assets/characters/5d1b1a8450858555.webp",
       "aliases": [
         "Prika"
       ],
@@ -3518,7 +3518,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김진서 2026-09-22: 2스킬과 버스트가 핵심. 시전자 기준 공격력 버프라 캐릭터 공격력 자체는 중요하지만 옵션작 표에는 명시적으로 빨간 X가 있다. SR15단계와 애장품 전제.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 4/7/7 → 7/10/10 / PvP 스킬 4/4/4 → 4/7/4 → 7/10/7 (→ 7/10/10) / 오버로드 선택 옵션: 우월 코드 / 공격력 / 장탄 / 현재 평가: 스토리SSS·보스SS·PvPB"
       ],
-      "image": "assets/characters/85497233dc418ccf.png",
+      "image": "assets/characters/85497233dc418ccf.webp",
       "aliases": [
         "Flora",
         "플로라(애장품)",
@@ -3557,7 +3557,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 버스트 쿨타임 감소와 받는 피해 증가를 제공. 철갑 약점 유니온 레이드·솔로 레이드 보스용.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/7/4 → 4/10/4 / PvP 스킬 1/1/1 / 오버로드 지정 권장 옵션 없음 / 역할: 버퍼·버스트 쿨타임 감소·디버퍼 / 현재 평가: 스토리B·보스A·PvPD"
       ],
-      "image": "assets/characters/410e07ea4523a9ef.png",
+      "image": "assets/characters/410e07ea4523a9ef.webp",
       "aliases": [
         "Helm: Aquamarine"
       ],
@@ -3651,7 +3651,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 니어 콜라보 이후 입지가 낮아졌다는 당시 평가.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 / 역할: 버퍼 / 현재 평가: 스토리D·보스D·PvPD"
       ],
-      "image": "assets/characters/08432b14a5425778.png",
+      "image": "assets/characters/08432b14a5425778.webp",
       "aliases": [
         "D ·원본",
         "디",
@@ -3683,7 +3683,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 엘리시온 타워·전격 약점 딜러. 초보자 비추천.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/7/4 (→ 4/10/4) / PvP 스킬 1/1/1 / 현재 평가: 스토리C·보스C·PvPD"
       ],
-      "image": "assets/characters/b4c0b6fcfa8467cf.png",
+      "image": "assets/characters/b4c0b6fcfa8467cf.webp",
       "aliases": [
         "Guillotine"
       ],
@@ -3713,7 +3713,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 수냉 딜버퍼",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 7/7/7 (→ 10/10/10) / 역할: 버퍼 / 현재 평가: 스토리C·보스A·PvPE"
       ],
-      "image": "assets/characters/2a94963462d3cd58.png",
+      "image": "assets/characters/2a94963462d3cd58.webp",
       "aliases": [
         "Guillotine: Winter Slayer"
       ],
@@ -3744,7 +3744,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김붕붕 2026-09-17 · 수냉 레이드·신/플로라 조합: 스킬 7/10/10 → 10/10/10 스킬 우선순위 2스킬·버스트 > 1스킬 오버로드 우월 코드4·공격력4·장탄1 권장. / 장탄1은 버스트 후 버스트 수급용. 2스킬·버스트 우선. 별도 버스트 수급 요원이 충분하면 장탄 확보의 급한 정도가 낮아진다.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 4/7/7 → 7/10/10 (→ 10/10/10) / PvP 스킬 4/4/4 → 7/7/4 → 10/10/4 (→ 10/10/7) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 1~2줄 / 남는 칸: 차지 속도 / 크리티컬 확률 / 크리티컬 피해 ≥ 차지 피해 / 역할: 방어 무시 / 현재 평가: 스토리A·보스A·PvPB"
       ],
-      "image": "assets/characters/7989905a4e02983d.png",
+      "image": "assets/characters/7989905a4e02983d.webp",
       "aliases": [
         "바니 길티",
         "Guilty: Mighty Bunny"
@@ -3781,7 +3781,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-19 · 풍압 솔로레이드 · 딜러 목표: 스킬 4/7/7 오버로드 우월 코드4. 풍압 솔로레이드 준비 목표. 최소·가성비 육성은 별도 가이드를 참고하고, 레이드 시작 뒤 우선순위를 보고 투자하라는 전제. 차지 속도의 정확한% 임계값이나 장탄 합계%는 이 표에서 미제시.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 7/5/4 → 10/9/4 (→ 10/10/4) / PvP 스킬 1/1/1 → 7/5/4 (→ 10/5/4) / 역할: 버퍼 / 현재 평가: 스토리B·보스B·PvPA"
       ],
-      "image": "assets/characters/cdb5359fe9d8e08d.png",
+      "image": "assets/characters/cdb5359fe9d8e08d.webp",
       "aliases": [
         "Noir"
       ],
@@ -3905,7 +3905,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-08 · 샷건 덱 가성비: 스킬 10/10/10 오버로드 장탄2 우선. 수냉 솔로 레이드 때 옵션 투자. 샷건 덱용. 다른 가이드의 고점 단계와 구분.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 7/10/10 (→ 10/10/10) / 오버로드 장탄 4줄 · 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 크리티컬 확률 / 크리티컬 피해 / 역할: 버퍼 / 현재 평가: 스토리A·보스SS·PvPB"
       ],
-      "image": "assets/characters/918eb4dc7dde7b42.png",
+      "image": "assets/characters/918eb4dc7dde7b42.webp",
       "aliases": [
         "수로시",
         "수로롱",
@@ -3962,7 +3962,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/c034066044105b63.png",
+      "image": "assets/characters/c034066044105b63.webp",
       "aliases": [
         "Drake",
         "드레이크 ·애장품 이전",
@@ -4062,7 +4062,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-08-21 · 2026-08 작열 솔로 레이드: 스킬 10/10/10 오버로드 최소우코4 → 고점우코4·공격력4·크리티컬4. 작열 솔로 레이드 고점 표의 옵션 구성.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 4/7/7 → 7/10/10 (→ 10/10/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 장탄 / 크리티컬 확률 / 크리티컬 피해 / 역할: 디버퍼·중첩 활용 / 현재 평가: 스토리B·보스SS·PvPB"
       ],
-      "image": "assets/characters/571cc99935a6a40d.jpg",
+      "image": "assets/characters/571cc99935a6a40d.webp",
       "aliases": [
         "Diesel: Winter Sweets"
       ],
@@ -4117,7 +4117,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/f112bd68371bda13.png",
+      "image": "assets/characters/f112bd68371bda13.webp",
       "aliases": [
         "Laplace",
         "라플라스 ·애장품 이전",
@@ -4200,7 +4200,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김붕붕 2026-07-29 · 일반: 스킬 우선순위 1스킬·버스트 > 2스킬 1스킬·버스트 우선. 리타1스킬10 동반 시 장탄56.6% 이상1줄로 첫240발 구간을 맞출 수 있음. 장탄300%는4줄 고수치 선택 투자.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 10/7/10 (→ 10/10/10) / 오버로드 우월 코드 4줄 · 장탄 4줄 / 남는 칸: 공격력 / 크리티컬 확률 / 크리티컬 피해 / 현재 평가: 스토리SS·보스S·PvPSS"
       ],
-      "image": "assets/characters/7d0c42e8942dd627.png",
+      "image": "assets/characters/7d0c42e8942dd627.webp",
       "aliases": [
         "Laplace: Ultimate Hero",
         "풍라플",
@@ -4290,7 +4290,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-09-25 · 수냉 솔로 레이드 육성: 스킬 10/7/7 → 10/7/10 → 10/10/10 오버로드 최소우코4·장탄1 → 타협우코4·장탄1·공2. 고점우코4·공4·크리4. 탄 보조15레벨이면 장탄 생략 가능. 헬름 시너지 수냉 조합 기준; 과투자 주의.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/4/5 → 10/4/10 (→ 10/7/10) / PvP 스킬 4/4/4 / 오버로드 장탄 2줄 · 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 장탄 / 크리티컬 확률 / 크리티컬 피해 / 현재 평가: 스토리B·보스S·PvPD"
       ],
-      "image": "assets/characters/269102f57b0021aa.png",
+      "image": "assets/characters/269102f57b0021aa.webp",
       "aliases": [
         "Ludmilla: Winter owner",
         "클루드",
@@ -4334,7 +4334,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-19 · 풍압 솔로레이드 · 딜러 목표: 스킬 10/10/10 오버로드 우월 코드4·공격력4·차지 속도4. 풍압 솔로레이드 준비 목표. 최소·가성비 육성은 별도 가이드를 참고하고, 레이드 시작 뒤 우선순위를 보고 투자하라는 전제. 차지 속도의 정확한% 임계값이나 장탄 합계%는 이 표에서 미제시.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 7/7/7 (→ 10/10/10) / PvP 스킬 1/1/1 → 4/1/4 → 7/1/7 (→ 10/3/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 1줄 / 남는 칸: 차지 속도 / 크리티컬 피해 / 현재 평가: 스토리S·보스SS·PvPSS"
       ],
-      "image": "assets/characters/93752767bfcee703.png",
+      "image": "assets/characters/93752767bfcee703.webp",
       "aliases": [
         "Liberalio"
       ],
@@ -4380,7 +4380,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-19 · 풍압 솔로레이드 · 딜러 목표: 스킬 4/7/7 오버로드 우월 코드4. 풍압 솔로레이드 준비 목표. 최소·가성비 육성은 별도 가이드를 참고하고, 레이드 시작 뒤 우선순위를 보고 투자하라는 전제. 차지 속도의 정확한% 임계값이나 장탄 합계%는 이 표에서 미제시.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 7/7/7 (→ 10/10/10) / PvP 스킬 1/1/1 → 4/4/4 → 7/4/4 (→ 10/10/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 / 역할: 버퍼·힐러·부활 / 현재 평가: 스토리C·보스B·PvPA"
       ],
-      "image": "assets/characters/5d751959e712b695.png",
+      "image": "assets/characters/5d751959e712b695.webp",
       "aliases": [
         "Mana"
       ],
@@ -4422,7 +4422,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김붕붕 2026-07-08 · 일반: 2스킬도 공격력·우월 코드 버프를 제공하므로 최종적으로 투자 가치가 있음.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 10/10/7 (→ 10/10/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 크리티컬 피해 4줄 / 역할: 버퍼·디버퍼·전체 공격·중첩 활용 / 현재 평가: 스토리C·보스A·PvPB"
       ],
-      "image": "assets/characters/23f267fa19c102ea.png",
+      "image": "assets/characters/23f267fa19c102ea.webp",
       "aliases": [
         "Marciana: Marine Study"
       ],
@@ -4463,7 +4463,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-07-15 · 철갑 솔로레이드 · 레이드 시작 후 판단: 스킬 10/1/10 오버로드 선호 세팅: 우월 코드4·장탄2. 추가 공격력·크리티컬. 유효 옵션 총4~6줄 목표. 철갑 솔로레이드의 준비 목표. 영상 시점과 레이드 사용 조합을 전제로 하며 모든 계정의 공통 최소 요구는 아님. 슬라이드에서 기다리라고 분류하므로 레이드 시작 후 채용 여부를 보고 투자한다. 오디너리 미케닉과 구분.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/1/4 → 7/1/4 → 10/1/7 (→ 10/4/10) / PvP 스킬 4/1/4 → 7/4/4 (→ 10/4/4) / 역할: 버퍼 / 현재 평가: 스토리A·보스A·PvPB"
       ],
-      "image": "assets/characters/c599770d760d4c52.png",
+      "image": "assets/characters/c599770d760d4c52.webp",
       "aliases": [
         "Maxwell"
       ],
@@ -4501,7 +4501,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김붕붕 2026-10-13 · 일반: 스킬 7/10/7 → 7/10/10 스킬 우선순위 2스킬 > 버스트 >> 1스킬 오버로드 가성비: 우월 코드4. / 공격력·크리티컬·장탄 추가; 차지 속도는 후순위. 2스킬 → 버스트 → 1스킬. 장탄은 평타 추가 피해에 유효; 차지 속도1~2줄의 효율은 낮다고 평가.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/7/4 → 4/10/4 → 7/10/10 (→ 10/10/10) / PvP 스킬 4/7/4 → 4/10/4 → 7/10/7 (→ 10/10/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 1~2줄 / 남는 칸: 차지 속도 / 역할: 버퍼 / 현재 평가: 스토리B·보스S·PvPS"
       ],
-      "image": "assets/characters/6dd3bb1ec78efca1.png",
+      "image": "assets/characters/6dd3bb1ec78efca1.webp",
       "aliases": [
         "Maiden: Ice Rose"
       ],
@@ -4552,7 +4552,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-08-21 · 2026-08 작열 솔로 레이드: 스킬 토템10/10/1 오버로드 우코4·장탄2·공격력4·크리티컬2. 해당 작열 레이드에서는 명시적으로 신규 투자 비추천.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/4 → 10/10/4 / PvP 스킬 4/4/4 / 오버로드 장탄 4줄 · 공격력 4줄 · 우월 코드 4줄 / 남는 칸: 명중 / 크리티컬 확률 / 역할: 버퍼 / 현재 평가: 스토리A·보스B·PvPC"
       ],
-      "image": "assets/characters/3fed56f9ffe7baff.png",
+      "image": "assets/characters/3fed56f9ffe7baff.webp",
       "aliases": [
         "Modernia"
       ],
@@ -4593,7 +4593,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-08-21 · 2026-08 작열 솔로 레이드: 스킬 10/10/10 오버로드 최소우코4·장탄1 → 종결우코4·공4·장탄0~1·크리티컬 피해3~4. 버스트를 쓰지 않는 조합도 가능. 장탄/크리티컬 피해 합계는12슬롯 내 조절.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 5/5/5 → 7/7/7 (→ 10/10/10) / PvP 스킬 1/1/1 → 5/3/3 → 7/5/5 (→ 10/10/7) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 3줄 / 남는 칸: 크리티컬 확률 / 크리티컬 피해 / 장탄 / 현재 평가: 스토리E·보스SS·PvPS"
       ],
-      "image": "assets/characters/4274d5ab4ef016bc.jpg",
+      "image": "assets/characters/4274d5ab4ef016bc.webp",
       "aliases": [
         "Mihara: Bonding Chain",
         "미하라 이격"
@@ -4635,7 +4635,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-07-15 · 철갑 솔로레이드 · 레이드 시작 후 판단: 스킬 7/10/10 오버로드 선호 세팅: 우월 코드4·장탄2. 추가 크리티컬·장탄·공격력. 유효 옵션 총6줄 목표. 철갑 솔로레이드의 준비 목표. 영상 시점과 레이드 사용 조합을 전제로 하며 모든 계정의 공통 최소 요구는 아님. 슬라이드에서 기다리라고 분류하므로 레이드 시작 후 채용 여부를 보고 투자한다.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 4/7/7 → 10/10/10 / PvP 스킬 4/4/4 → 4/4/10 → 4/10/10 / 오버로드 장탄 4줄 · 우월 코드 4줄 · 공격력 4줄 / 역할: 관통 / 현재 평가: 스토리S·보스S·PvPD"
       ],
-      "image": "assets/characters/28c3642761080340.png",
+      "image": "assets/characters/28c3642761080340.webp",
       "aliases": [
         "바니 밀크",
         "바밀크",
@@ -4677,7 +4677,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 엘리시온 타워·토커티브 보조",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / PvP 스킬 1/1/1 / 역할: 버퍼 / 현재 평가: 스토리D·보스E·PvPD"
       ],
-      "image": "assets/characters/ee77deecb4b7b5ec.png",
+      "image": "assets/characters/ee77deecb4b7b5ec.webp",
       "aliases": [
         "Vesti",
         "베스티 ·원본",
@@ -4709,7 +4709,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 탄수4의 배수. 장탄1줄44.28~52.50%면12발. 최신 스킬표는7/7/7→7/9/9.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/7/7 → 7/10/10 / 오버로드 우월 코드 4줄 · 장탄 2줄 · 차지 속도 2줄 · 공격력 4줄 / 남는 칸: 장탄 / 크리티컬 피해 / 크리티컬 확률 / 현재 평가: 스토리SSS·보스B·PvPSSS"
       ],
-      "image": "assets/characters/df76f407ac696778.jpg",
+      "image": "assets/characters/df76f407ac696778.webp",
       "aliases": [
         "베스티(이격)",
         "Vesti: Tactical Upgrade"
@@ -4747,7 +4747,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-09-25 · 수냉 솔로 레이드 육성: 스킬 스킬·소장품 MAX(영상 표기) 오버로드 유효 옵션6개 이상 필요(개별 옵션 줄수 미명시). 수냉 조합의 낮은 투자 대체재로 권하지 않음.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 7/7/7 (→ 10/10/10) / PvP 스킬 1/1/1 / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 1줄 / 남는 칸: 장탄 / 차지 속도 / 크리티컬 확률 / 피해 / 역할: 버퍼·디버퍼 / 현재 평가: 스토리B·보스A·PvPE"
       ],
-      "image": "assets/characters/d63b173ede20f7e6.jpg",
+      "image": "assets/characters/d63b173ede20f7e6.webp",
       "aliases": [
         "Bready"
       ],
@@ -4793,7 +4793,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-19 · 풍압 솔로레이드 · 딜러 목표: 스킬 4/7/7 오버로드 우월 코드4. 풍압 솔로레이드 준비 목표. 최소·가성비 육성은 별도 가이드를 참고하고, 레이드 시작 뒤 우선순위를 보고 투자하라는 전제. 차지 속도의 정확한% 임계값이나 장탄 합계%는 이 표에서 미제시.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 5/7/7 (→ 7/10/10) / PvP 스킬 1/1/1 → 1/4/4 → 1/7/7 (→ 1/10/10) / 오버로드 옵션작 매우 후순위: 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 크리티컬 피해 / 역할: 디버퍼·중첩 활용 / 현재 평가: 스토리D·보스B·PvPB"
       ],
-      "image": "assets/characters/0e546efa6b7cc3a2.png",
+      "image": "assets/characters/0e546efa6b7cc3a2.webp",
       "aliases": [
         "Sakura: Bloom in Summer"
       ],
@@ -4830,7 +4830,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-07-15 · 철갑 솔로레이드 · 레이드 시작 후 판단: 스킬 10/10/7 오버로드 선호 세팅: 우월 코드4·장탄2. 추가 공격력·크리티컬·장탄·명중. 유효 옵션 총4~6줄 목표. 철갑 솔로레이드의 준비 목표. 영상 시점과 레이드 사용 조합을 전제로 하며 모든 계정의 공통 최소 요구는 아님. 슬라이드에서 기다리라고 분류하므로 레이드 시작 후 채용 여부를 보고 투자한다.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 4/7/7 → 7/10/7 (→ 10/10/10) / PvP 스킬 4/4/4 → 7/4/7 → 7/4/10 (→ 7/10/10) / 오버로드 장탄 1~2줄 · 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 명중 / 크리티컬 확률 / 크리티컬 피해 / 역할: 버프 시간 변경·버퍼·전체 공격·중첩 활용 / 현재 평가: 스토리C·보스A·PvPA"
       ],
-      "image": "assets/characters/4d4d634915864eba.png",
+      "image": "assets/characters/4d4d634915864eba.webp",
       "aliases": [
         "Soda: Twinkling Bunny",
         "바니 소다",
@@ -4892,7 +4892,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/57bd3f4aca0ab261.png",
+      "image": "assets/characters/57bd3f4aca0ab261.webp",
       "aliases": [
         "Suger",
         "Sugar",
@@ -4974,7 +4974,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김진서 2026-07-12: 스킬 4/4/10 오버로드 우월 코드 대미지·공격력·크리티컬 대미지. 우코4줄/공격4줄이 이상적이나, 미란다 크확 버프 대상 유지에 문제가 없으면 우코4줄·공격2줄로 타협 가능. 일반 스노우 화이트. 확정 크리티컬 조합에서 크댐 효율이 좋음. 최고점 세팅과 가성비 타협을 구분.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/10 (→ 4/7/10) / PvP 스킬 1/1/1 / 역할: 관통 / 현재 평가: 스토리B·보스S·PvPD"
       ],
-      "image": "assets/characters/d41fc5192237d0dd.png",
+      "image": "assets/characters/d41fc5192237d0dd.webp",
       "aliases": [
         "Snow White"
       ],
@@ -5014,7 +5014,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 딜러 풀이 없을 때 임시 사용",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / PvP 스킬 1/1/1 / 현재 평가: 스토리C·보스C·PvPE"
       ],
-      "image": "assets/characters/c67e134096675c1b.png",
+      "image": "assets/characters/c67e134096675c1b.webp",
       "aliases": [
         "Snow White: Innocent Days"
       ],
@@ -5046,7 +5046,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-08 · 초반 스테이지: 스킬 10/10/10 오버로드 초반우월 코드·장탄·공격력 몇 줄부터 진행. 이후10~12줄 종결. 초반 스테이지1군만 우선 집중. SR15·장비4/3/1/0→5/5/5/0(머리/장갑/상의/신발).",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 10/10/7 (→ 10/10/10) / PvP 스킬 4/4/4 → 4/4/4 → 7/7/7 (→ 10/10/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 장탄 / 크리티컬 확률 / 크리티컬 피해 / 현재 평가: 스토리SS·보스SSS·PvPSSS"
       ],
-      "image": "assets/characters/c2068f3d87e07961.jpg",
+      "image": "assets/characters/c2068f3d87e07961.webp",
       "aliases": [
         "수화",
         "건담 스화",
@@ -5184,7 +5184,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-10-16 · 전격 솔로 레이드 육성: 스킬 10/7/10 타협 → 10/10/10 오버로드 최소우월 코드4 → 우월 코드4·장탄2 + 공격력/크리티컬 크라운 조합은 공격력, 플로라 조합은 크리티컬 선호. SR15.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/4/7 → 10/7/10 (→ 10/10/10) / PvP 스킬 4/4/4 → 7/4/7 → 10/4/10 (→ 10/7/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 2줄 / 남는 칸: 크리티컬 확률 / 피해 / 장탄 / 현재 평가: 스토리A·보스SS·PvPSS"
       ],
-      "image": "assets/characters/150cba16f752e5c5.png",
+      "image": "assets/characters/150cba16f752e5c5.webp",
       "aliases": [
         "Cinderella"
       ],
@@ -5230,7 +5230,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김붕붕 2026-07-02 · 일반: 1스킬·버스트 우선. 장탄은1~2줄로 타협 가능.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 10/10/10 / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 3~4줄 / 남는 칸: 크리티컬 피해 / 크리티컬 확률 / 역할: 버퍼·분신·관통·전체 공격 / 현재 평가: 스토리SS·보스SSS·PvPB"
       ],
-      "image": "assets/characters/cdf8b3fa13bed92e.png",
+      "image": "assets/characters/cdf8b3fa13bed92e.webp",
       "aliases": [
         "Cinderella: Crystal Wave"
       ],
@@ -5272,7 +5272,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-10-16 · 전격 솔로 레이드 육성: 스킬 4/4/4 → 7/7/9 → 10/10/9 / 프리바티 동반7/7/7 가능 오버로드 최소우월 코드4 → 우월 코드4·공격력4 + 크리티컬. 장탄 금지. 버스트9가 중요하고10은 생략 가능. 프리바티 동반 예외와 분리. SR15.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/5 → 7/7/9 → 10/10/9 (→ 10/10/10) / PvP 스킬 4/4/5 → 7/7/9 → 10/10/9 / 오버로드 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 크리티컬 확률 / 크리티컬 피해 / 명중 / 역할: 버퍼 / 현재 평가: 스토리A·보스S·PvPA"
       ],
-      "image": "assets/characters/e7367f34ee2421b8.png",
+      "image": "assets/characters/e7367f34ee2421b8.webp",
       "aliases": [
         "Anis: Sparkling Summer",
         "수니스",
@@ -5458,7 +5458,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김진서 2026-10-20: 스킬 7/7/7 오버로드 우월 코드 대미지 → 공격력 → 크리티컬 대미지 또는 최대 장탄 수. 줄 수 미제시. 대체 전격 딜러가 없을 때의 절약 육성. 후반 개인 의견에서는 우선 스킬만 투자하라고 제안한다. 방무댐·차지 유지 활용이며 일반적인 종결 10/10/10 권장이 아니다.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 7/7/7 (→ 10/10/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 2~3줄 / 남는 칸: 장탄 / 차지 속도 / 크리티컬 확률 / 크리티컬 피해 / 역할: 방어 무시 / 현재 평가: 스토리S·보스A·PvPA"
       ],
-      "image": "assets/characters/1f103a71c577a203.png",
+      "image": "assets/characters/1f103a71c577a203.webp",
       "aliases": [
         "Ein"
       ],
@@ -5499,7 +5499,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-08-21 · 2026-08 작열 솔로 레이드: 오버로드 우코4·차지 속도2·장탄2·공격력2. 코어 없는 해당 보스에서는 후순위. 이미 키운 이용자만 활용.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 10/4/10 / 오버로드 우선 옵션: 차지 속도 2줄 · 공격력 3~4줄 · 장탄 2~3줄 · 우월 코드 4줄 (각 최대, 합계12줄 내 선택) / 역할: 버퍼·관통 / 현재 평가: 스토리S·보스S·PvPA"
       ],
-      "image": "assets/characters/0828841f6884afc6.png",
+      "image": "assets/characters/0828841f6884afc6.webp",
       "aliases": [
         "Alice",
         "핑그림"
@@ -5617,7 +5617,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 대체 딜러로 쓸 경우만.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / PvP 스킬 1/1/1 / 현재 평가: 스토리D·보스D·PvPD"
       ],
-      "image": "assets/characters/f1d44e16071f58c7.png",
+      "image": "assets/characters/f1d44e16071f58c7.webp",
       "aliases": [
         "Epinel"
       ],
@@ -5648,7 +5648,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김진서 2026-05-21: 오버로드 우월 코드 대미지 → 크리티컬 확률 → 공격력. 줄 수 미제시. 크리티컬로 추가타가 발동하므로 크확 옵션이 특히 중요. 철갑 한정 딜러 풀이 부족할 때 추천하는 조건부 투자이며 SR15단계와 애장품 전제.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 7/7/7 (→ 10/10/10) / 역할: 전체 공격·중첩 활용 / 현재 평가: 스토리D·보스B·PvPC"
       ],
-      "image": "assets/characters/fac68828a0ef3cba.png",
+      "image": "assets/characters/fac68828a0ef3cba.webp",
       "aliases": [
         "Julia",
         "율리아(애장품)",
@@ -5687,7 +5687,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 고인물 전용 버퍼.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 1/4/1 → 1/7/1 (→ 1/10/1) / PvP 스킬 1/1/1 / 역할: 버퍼 / 현재 평가: 스토리E·보스C·PvPD"
       ],
-      "image": "assets/characters/9a7669889a38d5b0.png",
+      "image": "assets/characters/9a7669889a38d5b0.webp",
       "aliases": [
         "Yulha"
       ],
@@ -5761,7 +5761,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김붕붕 2026-04-15 · 이사벨·아르카나 조합: 스킬 가성비: 7/7/7 이상 오버로드 우월 코드4·장탄 최소2. / 공격력·크리티컬은 붙는 값으로 타협. 샷건 조합의 높은 공격력 버프 때문에 공격력 옵션만 고집하지 않음.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 7/7/7 (→ 10/10/10) / PvP 스킬 1/1/1 / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 4줄 / 역할: 버퍼·디버퍼 / 현재 평가: 스토리E·보스S·PvPD"
       ],
-      "image": "assets/characters/2e47bf1899fb2085.png",
+      "image": "assets/characters/2e47bf1899fb2085.webp",
       "aliases": [
         "Isabel"
       ],
@@ -5812,7 +5812,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-09-25 · 수냉 솔로 레이드 육성: 스킬 토템10/1/1 / 일반10/7/7 → 10/10/10 오버로드 최소우코4 → 타협우코4·공2~3 → 고점우코4·공4·크리4. 클루드보다 먼저 육성하려면 헬름 쪽 조합에 퀀시 등 다른 수냉 딜러 필요. SR5→SR15.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 7/4/4 → 10/7/7 (→ 10/10/10) / PvP 스킬 1/1/1 / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 1줄 / 남는 칸: 장탄 / 크리티컬 피해 / 크리티컬 확률 / 역할: 버퍼 / 현재 평가: 스토리D·보스S·PvPC"
       ],
-      "image": "assets/characters/41756c3c9326fb6c.png",
+      "image": "assets/characters/41756c3c9326fb6c.webp",
       "aliases": [
         "Elegg: Boom and Shock"
       ],
@@ -5885,7 +5885,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-09-25 · 수냉 솔로 레이드 육성: 스킬 10/10/10 오버로드 최소우월 코드4. 종결:우코4+공격력/크리티컬. 타협6옵션. SR15. 제시한 최소 투자보다 못 갖추면 육성 시작 비추천.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 4/7/7 → 7/10/8 (→ 10/10/10) / PvP 스킬 4/4/4 → 7/7/7 → 10/10/10 / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 2~3줄 · 명중1~2줄 / 남는 칸: 크리티컬 피해 / 크리티컬 확률 / 명중 / 장탄 / 역할: 전체 공격·중첩 활용 / 현재 평가: 스토리B·보스A·PvPB"
       ],
-      "image": "assets/characters/11e76d65ae5565cd.png",
+      "image": "assets/characters/11e76d65ae5565cd.webp",
       "aliases": [
         "Quency: Escape Queen",
         "퀀시 이격"
@@ -5930,7 +5930,7 @@ window.NIKKE_GROWTH_GUIDE = {
       "notes": [
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 → 4/4/7 / PvP 스킬 1/1/1 → 4/4/7 → 4/4/10 / 오버로드 우월 코드 4줄 · 크리티컬 확률 4줄 · 크리티컬 피해 4줄 / 역할: 보호막 / 현재 평가: 스토리D·보스F·PvPB"
       ],
-      "image": "assets/characters/cefa0a135f3e5feb.png",
+      "image": "assets/characters/cefa0a135f3e5feb.webp",
       "aliases": [
         "Kilo"
       ],
@@ -6010,7 +6010,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/3b36fa490344dd2a.png",
+      "image": "assets/characters/3b36fa490344dd2a.webp",
       "aliases": [
         "Phantom",
         "팬텀(애장품)",
@@ -6115,7 +6115,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/c32d4f2716dd334e.png",
+      "image": "assets/characters/c32d4f2716dd334e.webp",
       "aliases": [
         "Privaty",
         "프리바티(애장품)",
@@ -6201,7 +6201,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 샷건 메인 딜러.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/4 → 4/4/4 → 7/7/4 (→ 10/10/7) / PvP 스킬 1/1/4 → 4/4/4 → 4/4/7 (→ 4/4/10) / 오버로드 선택 투자: 장탄 3~4줄 · 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 명중 / 크리티컬 확률 / 크리티컬 피해 / 역할: 전체 공격 / 현재 평가: 스토리C·보스B·PvPB"
       ],
-      "image": "assets/characters/840bc48906e5b6f1.png",
+      "image": "assets/characters/840bc48906e5b6f1.webp",
       "aliases": [
         "Privaty: Unkind Maid",
         "메이드 프리바티",
@@ -6238,7 +6238,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: 딜러 부족시 스테이지, PvP 버스트 투자",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/4 / PvP 스킬 1/1/1 → 4/4/4 → 4/4/7 (→ 4/4/10) / 역할: 관통·전체 공격 / 현재 평가: 스토리C·보스F·PvPB"
       ],
-      "image": "assets/characters/4ddf42f664bbd0ad.png",
+      "image": "assets/characters/4ddf42f664bbd0ad.webp",
       "aliases": [
         "Harran"
       ],
@@ -6283,7 +6283,7 @@ window.NIKKE_GROWTH_GUIDE = {
         }
       ],
       "notes": [],
-      "image": "assets/characters/1c71da12520ed1a4.png",
+      "image": "assets/characters/1c71da12520ed1a4.webp",
       "aliases": [
         "Helm",
         "헬름 ·애장품 이전",
@@ -6383,7 +6383,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "스페란도: PvE는2스 덜 투자 가능, 트리나 필요",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/4/4 → 10/4/7 (→ 10/4/10) / PvP 스킬 4/4/4 → 7/4/7 → 10/7/10 (→ 10/10/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 4줄 / 남는 칸: 명중 / 크리티컬 확률 / 크리티컬 피해 / 현재 평가: 스토리A·보스B·PvPSS"
       ],
-      "image": "assets/characters/8de515b9d44d03a1.png",
+      "image": "assets/characters/8de515b9d44d03a1.webp",
       "aliases": [
         "Hongryeon",
         "Scarlet"
@@ -6423,7 +6423,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-06-08 · 크라켄 준비: 스킬 10/7/10 오버로드 이 페이지의 별도 옵션 목표 미제시. 리버렐리오와 크라켄 모듈 파밍을 준비하는 경로.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/4/7 → 10/7/10 / 오버로드 장탄 1줄 · 차지 속도 1줄 · 우월 코드 4줄 · 공격력 4줄 / 남는 칸: 차지 속도 / 현재 평가: 스토리SS·보스SS·PvPA"
       ],
-      "image": "assets/characters/8b91edd99f58dde8.png",
+      "image": "assets/characters/8b91edd99f58dde8.webp",
       "aliases": [
         "Hongryeon: Black Shadow",
         "흑련",
@@ -6481,7 +6481,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김붕붕 2026-10-08 · 일반: 스킬 우선순위 1·2스킬 > 버스트 오버로드 머리·갑옷·장갑 기본 오버로드. / 우월 코드·장탄은 붙으면 사용, 저격 투자 비추천. 1·2스킬 우선, 버스트 후순위. 권장 스킬 레벨 숫자는 미제시.",
         "Prydwen (2026.10.28 확인): PvP 스킬 4/4/4 → 4/7/7 → 7/10/10 (→ 10/10/10) / 역할: 버퍼·디버퍼 / 현재 평가: 스토리B·보스A·PvPB"
       ],
-      "image": "assets/characters/b6d987f6061bb84c.png",
+      "image": "assets/characters/b6d987f6061bb84c.webp",
       "aliases": [
         "Belorta: Pumpkin Witch",
         "벨로타 이격",
@@ -6512,7 +6512,7 @@ window.NIKKE_GROWTH_GUIDE = {
       "notes": [
         "Prydwen (2026.10.28 확인): PvP 스킬 1/1/1 → 1/1/1 / 역할: 버퍼·버스트 단계 재진입 / 현재 평가: 스토리D·보스B·PvPE"
       ],
-      "image": "assets/characters/e6222782dafe4387.png",
+      "image": "assets/characters/e6222782dafe4387.webp",
       "aliases": [
         "Chime"
       ],
@@ -6538,7 +6538,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-09-03: 풍압 솔로 레이드가 시작된 후 필요에 따라 육성. PvP 활용은 별도.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 10/10/7 (→ 10/10/10) / PvP 스킬 4/4/4 → 7/7/7 → 10/10/10 / 오버로드 우월 코드 4줄 / 남는 칸: 크리티컬 확률 / 크리티컬 피해 / 차지 피해 / 역할: 버퍼·전체 공격·중첩 활용 / 현재 평가: 스토리B·보스S·PvPA"
       ],
-      "image": "assets/characters/2f3dccad0146e9d6.png",
+      "image": "assets/characters/2f3dccad0146e9d6.webp",
       "aliases": [
         "Drake: Great Villain",
         "파워업 드레이크",
@@ -6576,7 +6576,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-03-05: 영상의 기본 결론은 육성·오버로드 투자 비추천. 애정·예외 활용용 경로.",
         "Prydwen (2026.10.28 확인): PvE 스킬 1/1/1 → 4/4/10 → 7/7/10 (→ 10/10/10) / PvP 스킬 1/1/1 → 4/4/10 / 오버로드 선택 투자: 우월 코드 4줄 · 장탄 3줄 · 공격력 4줄 / 남는 칸: 명중 / 크리티컬 확률 / 크리티컬 피해 / 역할: 중첩 활용 / 현재 평가: 스토리B·보스B·PvPC"
       ],
-      "image": "assets/characters/59883ae66bd5730e.jpg",
+      "image": "assets/characters/59883ae66bd5730e.webp",
       "aliases": [
         "E.H."
       ],
@@ -6605,7 +6605,7 @@ window.NIKKE_GROWTH_GUIDE = {
       "notes": [
         "Prydwen (2026.10.28 확인): PvP 스킬 1/1/1 → 1/4/1 → 1/7/1 (→ 7/10/4) / 역할: 버퍼·보호막·중첩 활용 / 현재 평가: 스토리B·보스B·PvPS"
       ],
-      "image": "assets/characters/bb347db67e859727.jpg",
+      "image": "assets/characters/bb347db67e859727.webp",
       "aliases": [
         "Label"
       ],
@@ -6634,7 +6634,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-04-29: 스킬 10/10/10 (버스트 특히 중요) 오버로드 우월 코드4·차지 속도4 우선. 남는 칸 공격력·크리티컬; 장탄1은 선택 검토. 공격력보다 차지 속도를 먼저 확보. 전격 전용이며 리버렐리오와 스펙 관계 주의.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 4/4/4 → 7/7/7 (→ 10/10/10) / PvP 스킬 4/4/4 → 4/4/4 → 4/7/7 (→ 10/10/10) / 오버로드 우선 옵션: 우월 코드 4줄 · 차지 속도 4줄 · 공격력 2~3줄 · 장탄 1~2줄 (각 최대, 합계12줄 내 선택) / 역할: 중첩 활용 / 현재 평가: 스토리S·보스SS·PvPSS"
       ],
-      "image": "assets/characters/5f127a9d2e86c226.jpg",
+      "image": "assets/characters/5f127a9d2e86c226.webp",
       "aliases": [
         "Neon: Vision Eye",
         "네온 이격",
@@ -6682,7 +6682,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "뚜레 2026-09-23: 스킬 10/10/10 오버로드 우월 코드4 + 크리티컬 피해·공격력. 차지 피해는 차선. 스테이지·타워 및 수냉 레이드용. 나머지 옵션의 완성 줄수는 미명시.",
         "Prydwen (2026.10.28 확인): PvE 스킬 4/4/4 → 7/7/7 → 10/10/7 (→ 10/10/10) / PvP 스킬 4/4/4 → 4/7/7 → 7/10/10 (→ 10/10/10) / 오버로드 우월 코드 4줄 · 공격력 4줄 · 장탄 1~2줄 / 남는 칸: 크리티컬 확률 / 크리티컬 피해 / 차지 피해 / 역할: 전체 공격·방어 무시 / 현재 평가: 스토리S·보스A·PvPA"
       ],
-      "image": "assets/characters/5273d6c90400051b.png",
+      "image": "assets/characters/5273d6c90400051b.webp",
       "aliases": [
         "Sin: Swift Bunny",
         "바니신",
@@ -6719,7 +6719,7 @@ window.NIKKE_GROWTH_GUIDE = {
       "notes": [
         "Prydwen (2026.10.28 확인): PvP 스킬 1/1/1 → 4/4/4 → 7/4/7 (→ 10/7/10) / 역할: 디버퍼·힐러·관통·보호막 / 현재 평가: 스토리D·보스D·PvPB"
       ],
-      "image": "assets/characters/d77ff4a0c2b71c50.jpg",
+      "image": "assets/characters/d77ff4a0c2b71c50.webp",
       "aliases": [
         "Snow Crane"
       ],
@@ -6743,7 +6743,7 @@ window.NIKKE_GROWTH_GUIDE = {
       "notes": [
         "Prydwen (2026.10.28 확인): PvP 스킬 1/1/1 → 4/4/4 → 4/1/7 (→ 7/1/10) / 역할: 버퍼·해제·힐러·중첩 활용 / 현재 평가: 스토리E·보스D·PvPC"
       ],
-      "image": "assets/characters/9a82d06c0fda7d1a.jpg",
+      "image": "assets/characters/9a82d06c0fda7d1a.webp",
       "aliases": [
         "Sora"
       ],
@@ -6769,7 +6769,7 @@ window.NIKKE_GROWTH_GUIDE = {
         "김붕붕 2026-06-11 · 일반: 스킬 10/7/10 → 10/10/10 스킬 우선순위 1스킬·버스트 > 2스킬 1스킬·버스트 우선. 자체 공격력 버프가 높아 우월 코드부터 확보.",
         "뚜레 2026-06-11: 스킬 4/7/7 → 7/10/10 → 10/10/10 오버로드 우월 코드4 확정. 공격력 추가는 후순위; 미란다 동반은 크리티컬 피해 유효. 풍압·파츠 보스 전용. 재화가 부족하거나 일반 육성이 목적이면 비추천."
       ],
-      "image": "assets/characters/46a4a6626ea9153b.png",
+      "image": "assets/characters/46a4a6626ea9153b.webp",
       "aliases": [
         "아크블"
       ],

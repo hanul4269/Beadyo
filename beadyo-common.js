@@ -5,7 +5,16 @@
 
     const SUPABASE_URL = 'https://qlmcwobfldgmhwhptkfz.supabase.co';
     const SUPABASE_ANON_KEY = 'sb_publishable_jMhCscf87Dtt38Wk_ASKrw_dRtQExSR';
-    const OWNER_EMAIL = 'riosniper12@gmail.com';
+    // 오너 로그인 이메일의 SHA-256(소문자). 화면 표시용 판별에만 쓰고, 실제 권한은 DB 정책이 정한다.
+    const OWNER_EMAIL_SHA256 = '9be6e351d1e34dcbfa230786a534ce3375461bbebaae4edb67f0a2e82a52583e';
+
+    async function isOwnerEmail(email) {
+        const normalized = String(email || '').trim().toLowerCase();
+        if (!normalized || !global.crypto?.subtle) return false;
+        const digest = await global.crypto.subtle.digest('SHA-256', new TextEncoder().encode(normalized));
+        const hex = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
+        return hex === OWNER_EMAIL_SHA256;
+    }
 
     // Google sign-in returns a PKCE code. Discard bearer tokens sent in a link.
     const fragment = new URLSearchParams(global.location.hash.slice(1));
@@ -1169,7 +1178,7 @@
     const api = Object.freeze({
         SUPABASE_URL,
         SUPABASE_ANON_KEY,
-        OWNER_EMAIL,
+        isOwnerEmail,
         getSupabaseClient,
         esc,
         safeUrl,
@@ -1195,7 +1204,7 @@
         BeadyoCommon: { value: api, enumerable: true, configurable: true },
         SUPABASE_URL: { value: SUPABASE_URL, configurable: true },
         SUPABASE_ANON_KEY: { value: SUPABASE_ANON_KEY, configurable: true },
-        OWNER_EMAIL: { value: OWNER_EMAIL, configurable: true },
+        isBeadyoOwnerEmail: { value: isOwnerEmail, configurable: true },
         getBeadyoSupabaseClient: { value: getSupabaseClient, configurable: true },
         esc: { value: esc, configurable: true },
         safeUrl: { value: safeUrl, configurable: true },

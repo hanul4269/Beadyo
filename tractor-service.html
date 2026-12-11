@@ -22,7 +22,7 @@
     <script src="beadyo-common.js?v=auth-security-20261105"></script>
     <script src="modal-focus.js?v=deploy-20261126"></script>
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-    <link rel="preconnect" href="https://www.youtube.com">
+    <link rel="preconnect" href="https://www.youtube-nocookie.com">
     <link rel="preconnect" href="https://i.ytimg.com">
     <link href="assets/fonts/pretendard/pretendard-subset.css?v=subset-20261112" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="assets/fonts/pretendard/pretendard-subset.css?v=subset-20261112" rel="stylesheet"></noscript>
@@ -811,7 +811,7 @@
             .video-modal { padding: 12px; }
         }
     </style>
-    <script defer src="page-footer.js?v=release-20261011-all"></script>
+    <script defer src="page-footer.js?v=privacy-link-20261211"></script>
 </head>
 <body>
     <main class="page">
@@ -972,7 +972,7 @@
             const frameWrap = document.getElementById('videoFrameWrap');
             if (!modal || !frameWrap || !titleEl) return;
             titleEl.textContent = title || '트랙터서비스';
-            frameWrap.innerHTML = `<iframe src="https://www.youtube.com/embed/${esc(videoId)}?autoplay=1&rel=0" title="${esc(title || '트랙터서비스 영상')}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" sandbox="allow-scripts allow-same-origin allow-presentation allow-popups" allowfullscreen></iframe>`;
+            frameWrap.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(videoId)}?autoplay=1&rel=0" title="${esc(title || '트랙터서비스 영상')}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" sandbox="allow-scripts allow-same-origin allow-presentation allow-popups" allowfullscreen></iframe>`;
             modal.classList.add('open');
             modal.setAttribute('aria-hidden', 'false');
             document.body.style.overflow = 'hidden';

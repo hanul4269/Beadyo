@@ -62,7 +62,7 @@ test('archive preserves supported YouTube and SOOP embeds', () => {
     for (const url of [
         'https://youtu.be/abc123_-XYZ', 'https://www.youtube.com/watch?v=abc123_-XYZ',
         'https://www.youtube.com/shorts/abc123_-XYZ', 'https://www.youtube.com/embed/abc123_-XYZ',
-    ]) assert.equal(ctx.getVideoEmbedUrl({ url }), 'https://www.youtube.com/embed/abc123_-XYZ?autoplay=1&rel=0');
+    ]) assert.equal(ctx.getVideoEmbedUrl({ url }), 'https://www.youtube-nocookie.com/embed/abc123_-XYZ?autoplay=1&rel=0');
     assert.equal(ctx.getVideoEmbedUrl({ url: 'https://vod.sooplive.com/player/123456/catch' }),
         'https://vod.sooplive.com/player/123456/embed?autoPlay=true&showChat=false&mutePlay=false');
 });

@@ -15,9 +15,9 @@
                     <span>Discord</span>
                 </a>
             </div>
-            <div class="footer-line">© 2026 BEADYO 사이트 모든 저작물의 권리는 원저작자에게 있습니다.</div>
+            <div class="footer-line"><span>© 2026 BEADYO 사이트 모든 저작물의 권리는 원저작자에게 있습니다.</span><a class="footer-legal" href="/credits.html" target="_top">저작권·출처 안내</a><a class="footer-legal footer-privacy" href="/privacy.html" target="_top">개인정보 처리방침</a></div>
         </footer>`;
-    const stylesheet = new URL('page-footer.css?v=footer-even-20261211', location.href).href;
+    const stylesheet = new URL('page-footer.css?v=privacy-link-20261211', location.href).href;
     const home = document.getElementById('frame-7');
     if (!home) {
         mountDocumentFooter(document, window);

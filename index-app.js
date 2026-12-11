@@ -1483,7 +1483,10 @@ async function initAuth() {
         currentUrl.searchParams.delete('error_code');
         currentUrl.searchParams.delete('error_description');
         history.replaceState({}, document.title, currentUrl.pathname + currentUrl.search);
-        alert('로그인을 완료하지 못했습니다. 로그인 버튼을 눌러 다시 시도해 주세요.');
+        // 편집자 명단에 없는 Google 계정은 Supabase 훅(hook_beadyo_signup_allowlist)이 새 계정 생성을 거절한다.
+        alert(authError.includes('편집자로 등록된')
+            ? '편집자로 등록된 Google 계정만 로그인할 수 있습니다.'
+            : '로그인을 완료하지 못했습니다. 로그인 버튼을 눌러 다시 시도해 주세요.');
     }
     const authCode = currentUrl.searchParams.get('code');
     if (authCode) {

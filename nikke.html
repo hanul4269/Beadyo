@@ -641,36 +641,16 @@
             </div>
 
             <div class="guide-grid" role="tablist" aria-label="NIKKE 가이드 목차">
-                <button class="guide-card active" type="button" role="tab" aria-selected="true" data-guide="tier">
+                <button class="guide-card active" type="button" role="tab" aria-selected="true" data-guide="skill">
                     <span class="guide-number">FILE 01</span>
-                    <span class="guide-name">티어표</span>
-                    <span class="guide-desc">스토리 · 보스전 · PVP</span>
-                </button>
-                <button class="guide-card" type="button" role="tab" aria-selected="false" data-guide="skill">
-                    <span class="guide-number">FILE 02</span>
                     <span class="guide-name">육성 가이드</span>
                     <span class="guide-desc">니케별 육성 가이드</span>
-                </button>
-                <button class="guide-card" type="button" role="tab" aria-selected="false" data-guide="wish">
-                    <span class="guide-number">FILE 03</span>
-                    <span class="guide-name">위시</span>
-                    <span class="guide-desc">기업별 위시리스트</span>
-                </button>
-                <button class="guide-card" type="button" role="tab" aria-selected="false" data-guide="growth">
-                    <span class="guide-number">FILE 04</span>
-                    <span class="guide-name">육성 추천</span>
-                    <span class="guide-desc">범용 솔레 · 속성 파티</span>
-                </button>
-                <button class="guide-card" type="button" role="tab" aria-selected="false" data-guide="raid">
-                    <span class="guide-number">FILE 05</span>
-                    <span class="guide-name">솔로레이드 뮤지엄</span>
-                    <span class="guide-desc">보스 공략 영상 모음</span>
                 </button>
             </div>
 
             <div class="viewer guide-viewer">
                 <div class="viewer-bar">
-                    <div class="viewer-title"><span class="status-light"></span><span id="guide-title">티어표</span></div>
+                    <div class="viewer-title"><span class="status-light"></span><span id="guide-title">육성 가이드</span></div>
                     <span class="archive-badge">사이트에서 바로 보기</span>
                 </div>
                 <div class="guide-frame-wrap">
@@ -678,8 +658,9 @@
                     <iframe
                         class="guide-content-frame"
                         id="notion-frame"
-                        src="nikke-notion/tier.html?v=3"
-                        title="NIKKE 티어표"
+                        src="nikke-notion/skill.html?v=20261030-merged"
+                        data-guide="skill"
+                        title="NIKKE 육성 가이드"
                         loading="eager"
                         scrolling="no"
                     ></iframe>
@@ -690,25 +671,9 @@
 
     <script>
         const guides = {
-            tier: {
-                title: '티어표',
-                page: 'nikke-notion/tier.html?v=3'
-            },
             skill: {
                 title: '육성 가이드',
                 page: 'nikke-notion/skill.html?v=20261030-merged'
-            },
-            wish: {
-                title: '위시',
-                page: 'nikke-notion/wish.html?v=20261115'
-            },
-            growth: {
-                title: '육성 추천 가이드',
-                page: 'nikke-notion/growth.html?v=20261115'
-            },
-            raid: {
-                title: '솔로레이드 뮤지엄',
-                page: 'nikke-notion/raid.html?v=20261115'
             }
         };
 
