@@ -3,8 +3,14 @@
   "cafeId": "31098081",
   "menuId": "21",
   "boardTitle": "슬요 똥글",
-  "fetchedAt": "2026-12-12T22:16:43.865Z",
+  "fetchedAt": "2026-12-13T09:42:34.828Z",
   "posts": [
+    {
+      "id": "41034",
+      "title": "과메기플랜 하고 먹은",
+      "publishedAt": "2026-12-13T13:17:10.440+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/41034"
+    },
     {
       "id": "41025",
       "title": "이럴수가",
@@ -28,12 +34,6 @@
       "title": "ㅠㅠㅠ",
       "publishedAt": "2026-12-08T14:34:10.920+09:00",
       "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40958"
-    },
-    {
-      "id": "40951",
-      "title": "장기 휴방에 구슬요가 본 넷플릭스들",
-      "publishedAt": "2026-12-07T16:31:21.610+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40951"
     }
   ]
 }
