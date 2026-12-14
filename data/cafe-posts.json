@@ -3,8 +3,20 @@
   "cafeId": "31098081",
   "menuId": "21",
   "boardTitle": "슬요 똥글",
-  "fetchedAt": "2026-12-13T09:42:34.828Z",
+  "fetchedAt": "2026-12-14T01:23:16.377Z",
   "posts": [
+    {
+      "id": "41040",
+      "title": "집 왔다",
+      "publishedAt": "2026-12-13T21:54:31.183+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/41040"
+    },
+    {
+      "id": "41038",
+      "title": "얘두러얘두라 나 서실 오늘 최유라님 콘서트를 갔거든ㅍ?",
+      "publishedAt": "2026-12-13T19:33:46.377+09:00",
+      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/41038"
+    },
     {
       "id": "41034",
       "title": "과메기플랜 하고 먹은",
@@ -22,18 +34,6 @@
       "title": "리허설 하고 왔는데",
       "publishedAt": "2026-12-11T19:06:17.487+09:00",
       "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/41020"
-    },
-    {
-      "id": "41018",
-      "title": "꾸리꾸리",
-      "publishedAt": "2026-12-11T15:07:52.377+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/41018"
-    },
-    {
-      "id": "40958",
-      "title": "ㅠㅠㅠ",
-      "publishedAt": "2026-12-08T14:34:10.920+09:00",
-      "href": "https://cafe.naver.com/f-e/cafes/31098081/articles/40958"
     }
   ]
 }
