@@ -4135,6 +4135,8 @@ async function addCalendarNotice() {
     if (!imageUrl) { showToast('이미지 URL을 입력해주세요'); return; }
     if (linkInput && !linkUrl) { showToast('바로가기 URL은 http 또는 https 주소로 입력해주세요'); return; }
 
+    // 공지 표는 공개로 읽히므로 작성자는 이메일 대신 계정 ID(UUID)로만 남긴다.
+    const { data: { session: noticeSession } = {} } = await db.auth.getSession();
     const { error } = await db.from('calendar_notices').insert({
         title,
         image_url: imageUrl,
@@ -4146,7 +4148,7 @@ async function addCalendarNotice() {
         header_text_color: headerTextColor,
         is_active: isActive,
         sort_order: sortOrder,
-        created_by: state.user?.email || null,
+        created_by: noticeSession?.user?.id || null,
     });
     if (error) {
         await handleSupabaseMutationError(
