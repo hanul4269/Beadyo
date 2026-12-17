@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
   "rangeLabel": "최근 2개월 주요 변경점",
-  "updatedAt": "2026.12.14",
+  "updatedAt": "2026.12.17",
   "notes": [
+    {
+      "date": "2026.12.17",
+      "tag": "관리",
+      "items": [
+        "플레이한 게임에 12월 11일~17일 기록 추가 (공응연식 공포 진단, Dumpster Gang, 끝나지않는NowLoading 등 새 게임 7개와 폴가이즈)"
+      ]
+    },
     {
       "date": "2026.12.14",
       "tag": "관리",

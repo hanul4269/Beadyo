@@ -6429,6 +6429,92 @@
         "Digging",
         "Simulation"
       ]
+    },
+    "iaft-fear-diagnosis": {
+      "genres": [
+        "horror",
+        "adventure"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/5349710/",
+      "sourceTags": [
+        "Horror",
+        "Psychological Horror",
+        "Comedy",
+        "Adventure"
+      ]
+    },
+    "iraedo-golla": {
+      "genres": [
+        "party-social"
+      ],
+      "sourceUrl": "https://iraedo-golla.web.app/",
+      "sourceTags": [
+        "밸런스 게임",
+        "웹게임"
+      ]
+    },
+    "quadrillion-carrots": {
+      "genres": [
+        "simulation"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/5152560/",
+      "sourceTags": [
+        "Incremental",
+        "Casual",
+        "Simulation"
+      ]
+    },
+    "dumpster-gang": {
+      "genres": [
+        "action",
+        "simulation",
+        "party-social"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/2870790/",
+      "sourceTags": [
+        "Online Co-op",
+        "Action",
+        "Sandbox",
+        "Simulation"
+      ]
+    },
+    "pukey-goddess-shot-trick": {
+      "genres": [
+        "adventure"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/4150720/",
+      "sourceTags": [
+        "Russian roulette",
+        "Roguelite",
+        "Adventure",
+        "Casual"
+      ]
+    },
+    "abyssal-lapidary": {
+      "genres": [
+        "simulation",
+        "rpg"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/3797790/",
+      "sourceTags": [
+        "Job Simulator",
+        "Shop Keeper",
+        "RPG",
+        "Simulation"
+      ]
+    },
+    "nowloading-forever": {
+      "genres": [
+        "action",
+        "rpg",
+        "puzzle"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/4731230/",
+      "sourceTags": [
+        "Action",
+        "RPG",
+        "Puzzle"
+      ]
     }
   }
 }
