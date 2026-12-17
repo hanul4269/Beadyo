@@ -6515,6 +6515,74 @@
         "RPG",
         "Puzzle"
       ]
+    },
+    "pokemon-survivor-burst": {
+      "genres": [
+        "action",
+        "survival"
+      ],
+      "sourceUrl": "https://eeveeexpo.com/threads/9705/",
+      "sourceTags": [
+        "fan game",
+        "vampire survivors"
+      ]
+    },
+    "kimbap-heaven-simulator": {
+      "genres": [
+        "simulation"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/4206910/",
+      "sourceTags": [
+        "캐주얼",
+        "인디",
+        "시뮬레이션"
+      ]
+    },
+    "playduo-iq-test": {
+      "genres": [
+        "puzzle"
+      ],
+      "sourceUrl": "https://playduo.kr/iq",
+      "sourceTags": [
+        "도형 규칙·수열·논리 퍼즐",
+        "기억·공간 퍼즐",
+        "웹게임"
+      ]
+    },
+    "playduo-aging-clinic": {
+      "genres": [
+        "action",
+        "rhythm",
+        "puzzle"
+      ],
+      "sourceUrl": "https://playduo.kr/clinic",
+      "sourceTags": [
+        "반응속도·에임·연타 미니게임",
+        "기억력 미니게임",
+        "리듬 미니게임"
+      ]
+    },
+    "double-dealers": {
+      "genres": [
+        "strategy",
+        "party-social"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/4218620/",
+      "sourceTags": [
+        "캐주얼",
+        "전략",
+        "온라인 PvP"
+      ]
+    },
+    "jigex": {
+      "genres": [
+        "puzzle"
+      ],
+      "sourceUrl": "https://jigex.com/",
+      "sourceTags": [
+        "온라인 직소 퍼즐",
+        "웹게임"
+      ]
     }
   }
 }

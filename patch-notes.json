@@ -1,8 +1,16 @@
 {
   "schemaVersion": 1,
   "rangeLabel": "최근 2개월 주요 변경점",
-  "updatedAt": "2026.12.17",
+  "updatedAt": "2026.12.18",
   "notes": [
+    {
+      "date": "2026.12.18",
+      "tag": "관리",
+      "items": [
+        "플레이한 게임에 빠졌던 11월 1일~2일 기록 추가 (Pokémon Survivor Burst, 김밥천국 시뮬레이터, Double Dealers 등 새 게임 6개)",
+        "참가 콘텐츠에 10월 31일~12월 6일 기록 4건 추가 (SCHOOL OF ROCK! 콘서트, 미현영의 미친토크룸, 마크 이터널리턴 레드존, AGF 2026)"
+      ]
+    },
     {
       "date": "2026.12.17",
       "tag": "관리",

@@ -3,17 +3,17 @@
   "preparedOn": "2026-11-16",
   "channel": "beadyo97",
   "coverage": {
-    "period": "2026-10-31 수집 방송국 전체 목록(2023–2026년) + 2026-11-03~12-17 추가 검토(11월 2~3일 경계 방송 포함)",
-    "totalVods": 1127,
-    "reviewedVods": 1078,
-    "restrictedVods": 47,
+    "period": "2026-10-31 수집 방송국 전체 목록(2023–2026년) + 2026-10-31~12-17 추가 검토",
+    "totalVods": 1130,
+    "reviewedVods": 1080,
+    "restrictedVods": 48,
     "partialVods": 0,
     "pendingVods": 0,
     "unresolvedVods": 0,
     "sampleIntervalSeconds": 60,
     "continuousPlaybackReviewed": false,
     "reviewComplete": false,
-    "replayVods": 1093,
+    "replayVods": 1096,
     "clipVods": 34,
     "recheckedOn": "2026-11-02",
     "baseSampleIntervalSeconds": 60,
@@ -230,6 +230,32 @@
           214967115
         ],
         "scopeNote": "12월 11일 새벽까지의 방송은 기존 검토·기록을 보존하고, 이후 새 공개 다시보기 8개(12월 11일 저녁~12월 17일)를 60초 간격 장면 표본과 15초 변화 후보로 추가 검토했습니다. 12월 10일 다시보기 3개는 60초 간격으로 다시 확인했고 기존 기록과 같았습니다. 12월 17일 공개 목록 기준입니다.",
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      },
+      {
+        "reviewedOn": "2026-12-17",
+        "from": "2026-10-31",
+        "through": "2026-11-02",
+        "vodIds": [
+          211420553,
+          211452573
+        ],
+        "reviewedVods": 2,
+        "directlyViewedSampleFrames": 577,
+        "gapCandidateFramesViewed": 0,
+        "additionalOriginalFramesViewed": 22,
+        "baseSampleIntervalSeconds": 60,
+        "gapCandidateScanIntervalSeconds": null,
+        "addedGames": 6,
+        "addedGameDates": 6,
+        "previouslyReviewedBoundaryVodIds": [
+          211582727
+        ],
+        "restrictedVodIds": [
+          211343077
+        ],
+        "scopeNote": "10월 31일 목록 수집과 11월 2일 이후 추가 검토 사이에서 빠졌던 11월 1일 다시보기 2개를 60초 간격으로 보충 검토하고, 11월 2일 다시보기는 120초 간격으로 다시 확인했습니다. 10월 31일 저녁 구독자 전용 방송은 확인하지 못했습니다.",
         "continuousPlaybackReviewed": false,
         "audioReviewed": false
       }
@@ -104916,18 +104942,68 @@
       "access": "public",
       "sampledReviewComplete": true,
       "reviewStatus": "sampled_scene_review_completed",
-      "findings": [],
+      "findings": [
+        {
+          "date": "2026-11-02",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211582727?change_second=15000",
+          "confidence": "video",
+          "eventTitle": "후열은 뭐하지?",
+          "timestampLabel": "04:10:00",
+          "seconds": 15000,
+          "playedAt": "2026-11-02T22:11:01.000+09:00",
+          "broadcastDate": "2026-11-02",
+          "vodId": 211582727,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "double-dealers",
+          "description": "21:51 Steam 라이브러리의 Double Dealers 페이지에 이어 머리퍼리 멤버들과 경매장에서 입찰하는 원본 프레임을 확인했다. 표본에서 21:53~23:11 무렵 이어진다.",
+          "broadcastTitle": "후열은 뭐하지?",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 장면 표본 대조",
+          "reviewedOn": "2026-12-17",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-02 18:01:01",
+          "fileLocalSeconds": 15000,
+          "fileIndex": 0
+        },
+        {
+          "date": "2026-11-02",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211582727?change_second=2520",
+          "confidence": "video",
+          "eventTitle": "후열은 뭐하지?",
+          "timestampLabel": "00:42:00",
+          "seconds": 2520,
+          "playedAt": "2026-11-02T18:43:01.000+09:00",
+          "broadcastDate": "2026-11-02",
+          "vodId": 211582727,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "jigex",
+          "description": "시청자들과 함께 구슬요 그림 직소 퍼즐을 맞추는 원본 프레임을 확인했다. 표본에서 18:31~19:03과 23:26~23:55 무렵 두 번 이어지며, 23:27 화면의 채팅에 jigex.com 퍼즐 링크가 보인다.",
+          "broadcastTitle": "후열은 뭐하지?",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 장면 표본 대조",
+          "reviewedOn": "2026-12-17",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-02 18:01:01",
+          "fileLocalSeconds": 2520,
+          "fileIndex": 0
+        }
+      ],
       "unresolved": [],
       "excluded": [
         "11월 3일 자정 이후에는 이미지 검색·캐릭터/굿즈 이미지 열람·캘린더·소통만 확인. 게임 직접 플레이는 발견하지 못함.",
-        "전반부 영상/다른 방송 시청·스팀 상점 열람은 플레이에서 제외.",
-        "03:52~05:10경 탁상 추리 게임 플레이 장면은 11월 2일에 해당하여 이번 요청 기간(11월 3~6일) 등록에서 제외."
+        "전반부 영상/다른 방송 시청·스팀 상점 열람은 플레이에서 제외."
       ],
       "notes": [
-        "등록 대상은 실제 플레이 날짜가 2026-11-03~2026-11-06인 기록입니다."
+        "11월 6일 검토 때 요청 기간 밖이라 뺐던 11월 2일 플레이를 12월 17일에 120초 간격 표본 233장과 원본 프레임으로 다시 확인해 등록했다."
       ],
       "missingSceneSegments": [],
-      "reviewedOn": "2026-11-06",
+      "reviewedOn": "2026-12-17",
       "incrementalSampleReview": {
         "complete": true,
         "pagesActuallyViewed": 4,
@@ -108198,6 +108274,192 @@
         "continuousPlaybackReviewed": false,
         "audioReviewed": false
       }
+    },
+    {
+      "vodId": 211420553,
+      "title": "소통",
+      "sourceUrl": "https://vod.sooplive.com/player/211420553",
+      "broadcastStart": "2026-11-01 15:04:03",
+      "durationSeconds": 2657.784,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [
+        "소통과 이미지 검색 구간이라 게임이 없다."
+      ],
+      "notes": [
+        "10월 31일 목록 수집과 11월 2일 이후 추가 검토 사이에서 빠졌던 방송을 12월 17일에 보충 검토했다."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-17",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 46,
+        "baseSampleIntervalSeconds": 60,
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 211452573,
+      "title": "후열 김밥천국 장사 시작했습니다.",
+      "sourceUrl": "https://vod.sooplive.com/player/211452573",
+      "broadcastStart": "2026-11-01 15:49:53",
+      "durationSeconds": 17761.85,
+      "fileType": "REVIEW",
+      "access": "public",
+      "sampledReviewComplete": true,
+      "reviewStatus": "sampled_scene_review_completed",
+      "findings": [
+        {
+          "date": "2026-11-01",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211452573?change_second=10590",
+          "confidence": "video",
+          "eventTitle": "후열 김밥천국 장사 시작했습니다.",
+          "timestampLabel": "02:56:30",
+          "seconds": 10590,
+          "playedAt": "2026-11-01T18:46:24.000+09:00",
+          "broadcastDate": "2026-11-01",
+          "vodId": 211452573,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "pokemon-survivor-burst",
+          "description": "18:40 Pokémon Survivor Burst 실행기(버전 10.0.1)에서 내려받은 뒤 ‘15분 동안 생존하세요’ 스테이지를 플레이하는 원본 프레임을 확인했다. 표본에서 18:41~19:06 무렵 이어진다.",
+          "broadcastTitle": "후열 김밥천국 장사 시작했습니다.",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 장면 표본 대조",
+          "reviewedOn": "2026-12-17",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-01 17:40:24",
+          "fileLocalSeconds": 3960.0,
+          "fileIndex": 2
+        },
+        {
+          "date": "2026-11-01",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211452573?change_second=12990",
+          "confidence": "video",
+          "eventTitle": "후열 김밥천국 장사 시작했습니다.",
+          "timestampLabel": "03:36:30",
+          "seconds": 12990,
+          "playedAt": "2026-11-01T19:26:24.000+09:00",
+          "broadcastDate": "2026-11-01",
+          "vodId": 211452573,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "kimbap-heaven-simulator",
+          "description": "19:12 Steam 라이브러리의 김밥천국 시뮬레이터 페이지에 이어 김밥을 말고 손님을 받는 원본 프레임을 확인했다. 표본에서 19:13~20:16 무렵 이어진다.",
+          "broadcastTitle": "후열 김밥천국 장사 시작했습니다.",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 장면 표본 대조",
+          "reviewedOn": "2026-12-17",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-01 17:40:24",
+          "fileLocalSeconds": 6360.0,
+          "fileIndex": 2
+        },
+        {
+          "date": "2026-11-01",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211452573?change_second=16350",
+          "confidence": "video",
+          "eventTitle": "후열 김밥천국 장사 시작했습니다.",
+          "timestampLabel": "04:32:30",
+          "seconds": 16350,
+          "playedAt": "2026-11-01T20:22:24.000+09:00",
+          "broadcastDate": "2026-11-01",
+          "vodId": 211452573,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "playduo-iq-test",
+          "description": "브라우저에서 웹게임 ‘플듀 IQ 테스트 진단소’(playduo.kr/iq) 빠른검사 10문항을 푸는 원본 프레임(도형 회전 4/10)을 확인했다. 표본에서 20:20~20:25 무렵 이어진다.",
+          "broadcastTitle": "후열 김밥천국 장사 시작했습니다.",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 장면 표본 대조",
+          "reviewedOn": "2026-12-17",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-01 17:40:24",
+          "fileLocalSeconds": 9720.0,
+          "fileIndex": 2
+        },
+        {
+          "date": "2026-11-01",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211452573?change_second=16650",
+          "confidence": "video",
+          "eventTitle": "후열 김밥천국 장사 시작했습니다.",
+          "timestampLabel": "04:37:30",
+          "seconds": 16650,
+          "playedAt": "2026-11-01T20:27:24.000+09:00",
+          "broadcastDate": "2026-11-01",
+          "vodId": 211452573,
+          "dateBasis": "file_start_plus_file_local_time",
+          "gameId": "playduo-aging-clinic",
+          "description": "브라우저에서 웹게임 ‘게이머 에이징 커브 진단소’(playduo.kr/clinic) 빠른검사의 연타 미니게임을 플레이하는 원본 프레임을 확인했다. 11월 3일에 한 ‘나 아직 에이징 커브 아니야’와는 주소와 제목이 다른 게임이다. 표본에서 20:26~20:29 무렵 이어진다.",
+          "broadcastTitle": "후열 김밥천국 장사 시작했습니다.",
+          "videoVerified": true,
+          "verificationMethod": "공개 원본 영상 프레임 직접 확인 및 장면 표본 대조",
+          "reviewedOn": "2026-12-17",
+          "continuousPlaybackReviewed": false,
+          "audioReviewed": false,
+          "fileStart": "2026-11-01 17:40:24",
+          "fileLocalSeconds": 10020.0,
+          "fileIndex": 2
+        }
+      ],
+      "unresolved": [],
+      "excluded": [
+        "15:49~17:37 V리그 배구 경기 같이보기다.",
+        "17:44~18:04 영상·카페 글 보기는 플레이가 아니다.",
+        "20:30 이후 카페 글·일정 보기와 소통이라 게임이 없다."
+      ],
+      "notes": [
+        "10월 31일 목록 수집과 11월 2일 이후 추가 검토 사이에서 빠졌던 방송을 12월 17일에 보충 검토했다."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-17",
+      "incrementalSampleReview": {
+        "complete": true,
+        "samplesActuallyViewed": 298,
+        "baseSampleIntervalSeconds": 60,
+        "displayedTileResolution": [
+          240,
+          135
+        ],
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      }
+    },
+    {
+      "vodId": 211343077,
+      "title": "타닥타닥 키보드 소리 asmr",
+      "sourceUrl": "https://vod.sooplive.com/player/211343077",
+      "broadcastStart": "2026-10-31 18:34:53",
+      "durationSeconds": 10516.0,
+      "fileType": "REVIEW",
+      "access": "subscription_restricted",
+      "sampledReviewComplete": false,
+      "reviewStatus": "restricted_not_reviewed",
+      "findings": [],
+      "unresolved": [],
+      "excluded": [],
+      "notes": [
+        "구독자 전용 방송이라 공개 장면 이미지와 영상이 없어 확인하지 못했다."
+      ],
+      "missingSceneSegments": [],
+      "reviewedOn": "2026-12-17"
     }
   ],
   "technicalGapReaudit": {

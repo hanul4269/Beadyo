@@ -3,17 +3,17 @@
   "updatedAt": "2026-12-17",
   "calendarPeriod": "2026년 5월 1일~10월 27일",
   "videoReview": {
-    "period": "2026-10-31 수집 방송국 전체 목록(2023–2026년) + 2026-11-03~12-17 추가 검토(11월 2~3일 경계 방송 포함)",
-    "totalVods": 1127,
-    "reviewedVods": 1078,
-    "restrictedVods": 47,
+    "period": "2026-10-31 수집 방송국 전체 목록(2023–2026년) + 2026-10-31~12-17 추가 검토",
+    "totalVods": 1130,
+    "reviewedVods": 1080,
+    "restrictedVods": 48,
     "partialVods": 0,
     "pendingVods": 0,
     "unresolvedVods": 0,
     "sampleIntervalSeconds": 60,
     "continuousPlaybackReviewed": false,
     "reviewComplete": false,
-    "replayVods": 1093,
+    "replayVods": 1096,
     "clipVods": 34,
     "recheckedOn": "2026-11-02",
     "baseSampleIntervalSeconds": 60,
@@ -230,6 +230,32 @@
           214967115
         ],
         "scopeNote": "12월 11일 새벽까지의 방송은 기존 검토·기록을 보존하고, 이후 새 공개 다시보기 8개(12월 11일 저녁~12월 17일)를 60초 간격 장면 표본과 15초 변화 후보로 추가 검토했습니다. 12월 10일 다시보기 3개는 60초 간격으로 다시 확인했고 기존 기록과 같았습니다. 12월 17일 공개 목록 기준입니다.",
+        "continuousPlaybackReviewed": false,
+        "audioReviewed": false
+      },
+      {
+        "reviewedOn": "2026-12-17",
+        "from": "2026-10-31",
+        "through": "2026-11-02",
+        "vodIds": [
+          211420553,
+          211452573
+        ],
+        "reviewedVods": 2,
+        "directlyViewedSampleFrames": 577,
+        "gapCandidateFramesViewed": 0,
+        "additionalOriginalFramesViewed": 22,
+        "baseSampleIntervalSeconds": 60,
+        "gapCandidateScanIntervalSeconds": null,
+        "addedGames": 6,
+        "addedGameDates": 6,
+        "previouslyReviewedBoundaryVodIds": [
+          211582727
+        ],
+        "restrictedVodIds": [
+          211343077
+        ],
+        "scopeNote": "10월 31일 목록 수집과 11월 2일 이후 추가 검토 사이에서 빠졌던 11월 1일 다시보기 2개를 60초 간격으로 보충 검토하고, 11월 2일 다시보기는 120초 간격으로 다시 확인했습니다. 10월 31일 저녁 구독자 전용 방송은 확인하지 못했습니다.",
         "continuousPlaybackReviewed": false,
         "audioReviewed": false
       }
@@ -25964,6 +25990,224 @@
           "playedAt": "2026-12-12T19:32:53.000+09:00",
           "broadcastDate": "2026-12-12",
           "vodId": 215152309,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pokemon-survivor-burst",
+      "title": "Pokémon Survivor Burst",
+      "aliases": [
+        "Pokemon Survivor Burst",
+        "포켓몬 서바이버 버스트",
+        "포켓몬 서바이버"
+      ],
+      "image": "assets/game-log/pokemon-survivor-burst-verified-20261217.webp",
+      "officialUrl": "https://eeveeexpo.com/threads/9705/",
+      "imageCredit": {
+        "type": "broadcast",
+        "label": "방송 플레이 화면",
+        "sourceUrl": "https://vod.sooplive.com/player/211452573?change_second=10950"
+      },
+      "dates": [
+        {
+          "date": "2026-11-01",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211452573?change_second=10590",
+          "confidence": "video",
+          "eventTitle": "후열 김밥천국 장사 시작했습니다.",
+          "timestampLabel": "02:56:30",
+          "seconds": 10590,
+          "playedAt": "2026-11-01T18:46:24.000+09:00",
+          "broadcastDate": "2026-11-01",
+          "vodId": 211452573,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kimbap-heaven-simulator",
+      "title": "김밥천국 시뮬레이터",
+      "aliases": [
+        "Kimbap Heaven Simulator",
+        "김밥천국 시뮬",
+        "김밥천국"
+      ],
+      "image": "assets/game-log/kimbap-heaven-simulator-official-20261217.webp",
+      "officialUrl": "https://store.steampowered.com/app/4206910/",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://store.steampowered.com/app/4206910/"
+      },
+      "dates": [
+        {
+          "date": "2026-11-01",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211452573?change_second=12990",
+          "confidence": "video",
+          "eventTitle": "후열 김밥천국 장사 시작했습니다.",
+          "timestampLabel": "03:36:30",
+          "seconds": 12990,
+          "playedAt": "2026-11-01T19:26:24.000+09:00",
+          "broadcastDate": "2026-11-01",
+          "vodId": 211452573,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "playduo-iq-test",
+      "title": "플듀 IQ 테스트 진단소",
+      "aliases": [
+        "PlayDuo IQ 테스트",
+        "플듀 IQ 테스트",
+        "IQ 테스트 진단소",
+        "게임 IQ 테스트"
+      ],
+      "image": "assets/game-log/playduo-iq-test-official-20261217.webp",
+      "officialUrl": "https://playduo.kr/iq",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://playduo.kr/iq"
+      },
+      "dates": [
+        {
+          "date": "2026-11-01",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211452573?change_second=16350",
+          "confidence": "video",
+          "eventTitle": "후열 김밥천국 장사 시작했습니다.",
+          "timestampLabel": "04:32:30",
+          "seconds": 16350,
+          "playedAt": "2026-11-01T20:22:24.000+09:00",
+          "broadcastDate": "2026-11-01",
+          "vodId": 211452573,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "playduo-aging-clinic",
+      "title": "게이머 에이징 커브 진단소",
+      "aliases": [
+        "PlayDuo 에이징 커브",
+        "에이징 커브 진단소",
+        "게임 피지컬 나이 테스트"
+      ],
+      "image": "assets/game-log/playduo-aging-clinic-official-20261217.webp",
+      "officialUrl": "https://playduo.kr/clinic",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://playduo.kr/clinic"
+      },
+      "dates": [
+        {
+          "date": "2026-11-01",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211452573?change_second=16650",
+          "confidence": "video",
+          "eventTitle": "후열 김밥천국 장사 시작했습니다.",
+          "timestampLabel": "04:37:30",
+          "seconds": 16650,
+          "playedAt": "2026-11-01T20:27:24.000+09:00",
+          "broadcastDate": "2026-11-01",
+          "vodId": 211452573,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "double-dealers",
+      "title": "Double Dealers",
+      "aliases": [
+        "더블 딜러즈",
+        "더블 딜러스",
+        "경매 사기 게임"
+      ],
+      "image": "assets/game-log/double-dealers-official-20261217.webp",
+      "officialUrl": "https://store.steampowered.com/app/4218620/",
+      "imageCredit": {
+        "type": "official",
+        "label": "공식 게임 이미지",
+        "sourceUrl": "https://store.steampowered.com/app/4218620/"
+      },
+      "dates": [
+        {
+          "date": "2026-11-02",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211582727?change_second=15000",
+          "confidence": "video",
+          "eventTitle": "후열은 뭐하지?",
+          "timestampLabel": "04:10:00",
+          "seconds": 15000,
+          "playedAt": "2026-11-02T22:11:01.000+09:00",
+          "broadcastDate": "2026-11-02",
+          "vodId": 211582727,
+          "dateBasis": "file_start_plus_file_local_time",
+          "evidenceCount": 1,
+          "sourceLabels": [
+            "SOOP 다시보기"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jigex",
+      "title": "Jigex 직소 퍼즐",
+      "aliases": [
+        "Jigex",
+        "jigex.com",
+        "직소 퍼즐",
+        "온라인 직소 퍼즐"
+      ],
+      "image": "assets/game-log/jigex-verified-20261217.webp",
+      "officialUrl": "https://jigex.com/",
+      "imageCredit": {
+        "type": "broadcast",
+        "label": "방송 플레이 화면",
+        "sourceUrl": "https://vod.sooplive.com/player/211582727?change_second=2520"
+      },
+      "dates": [
+        {
+          "date": "2026-11-02",
+          "dateEnd": null,
+          "sourceLabel": "SOOP 다시보기",
+          "sourceUrl": "https://vod.sooplive.com/player/211582727?change_second=2520",
+          "confidence": "video",
+          "eventTitle": "후열은 뭐하지?",
+          "timestampLabel": "00:42:00",
+          "seconds": 2520,
+          "playedAt": "2026-11-02T18:43:01.000+09:00",
+          "broadcastDate": "2026-11-02",
+          "vodId": 211582727,
           "dateBasis": "file_start_plus_file_local_time",
           "evidenceCount": 1,
           "sourceLabels": [
