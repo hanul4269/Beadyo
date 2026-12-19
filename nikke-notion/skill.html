@@ -4,6 +4,19 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'">
+    <meta name="robots" content="noindex">
+    <script>
+        // NIKKE 페이지(nikke.html)에서 오너 계정이 확인됐을 때만 내용을 보여준다.
+        // 주소로 직접 열면 확인을 거치도록 NIKKE 페이지로 보낸다.
+        window.nikkeGuideAllowed = false;
+        try {
+            window.nikkeGuideAllowed = window.parent !== window && window.parent.nikkeGuideUnlocked === true;
+        } catch {}
+        if (!window.nikkeGuideAllowed) {
+            document.documentElement.hidden = true;
+            if (window.parent === window) window.location.replace('../nikke.html#guide');
+        }
+    </script>
     <script src="../site-backdrop.js?v=release-20261011-all"></script>
     <title>육성 가이드 · NIKKE</title>
     <script src="archive-theme.js?v=release-20261011-all"></script>
@@ -46,12 +59,20 @@
             <noscript><p class="growth-empty">가이드를 보려면 자바스크립트를 켜 주세요.</p></noscript>
         </div>
         <footer class="growth-source">
-            <p>같은 니케는 한 행에 모으고 일반·애장품의 권장 차이는 구분합니다. 이격은 별도입니다. 조합별 권장은 운용·참고에서 확인하세요. 자료 확인 2026.10.28</p>
+            <p>같은 니케는 한 행에 모으고 일반·애장품의 권장 차이는 구분합니다. 이격은 별도입니다. 조합별 권장은 운용·참고에서 확인하세요. 자료 확인 2026.12.20</p>
             <p>자료 <a href="https://www.youtube.com/@Sperando_TV" target="_blank" rel="noopener noreferrer">스페란도 GAME TV</a> · <a href="https://www.prydwen.gg/nikke/characters" target="_blank" rel="noopener noreferrer">Prydwen</a> · <a href="https://www.youtube.com/@%EB%9A%9C%EB%A0%88-z4s" target="_blank" rel="noopener noreferrer">뚜레</a> · <a href="https://www.youtube.com/@jinseo0101" target="_blank" rel="noopener noreferrer">김진서</a> · <a href="https://www.youtube.com/@kimboongboongtube" target="_blank" rel="noopener noreferrer">김붕붕</a>
             <span aria-hidden="true">/</span> 이미지 <a href="https://game.naver.com/lounge/NIKKE_The_Goddess_of_Victory/db/character" target="_blank" rel="noopener noreferrer">네이버 게임</a> · <a href="https://www.prydwen.gg/nikke/characters" target="_blank" rel="noopener noreferrer">Prydwen</a></p>
         </footer>
     </main>
-    <script src="skill-guide-data.js?v=20261211-webp"></script>
-    <script src="skill-guide.js?v=20261030-merged"></script>
+    <script>
+        if (window.nikkeGuideAllowed) {
+            ['skill-guide-data.js?v=20261220-videos', 'skill-guide.js?v=20261030-merged'].forEach(src => {
+                const script = document.createElement('script');
+                script.src = src;
+                script.async = false;
+                document.body.append(script);
+            });
+        }
+    </script>
 </body>
 </html>

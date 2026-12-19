@@ -203,7 +203,7 @@ const TABS = [
     { type: 'songbook', src: 'songbook.html?view=live', directUrl: 'songbook.html?view=live', assetVersion: 'review-20261115' },
     { type: 'songs', src: 'songs.html', directUrl: 'songs.html', assetVersion: 'review-20261115' },
     { type: 'content', src: 'content.html', directUrl: 'content.html', assetVersion: 'count-gap-20261211' },
-    { type: 'games', src: 'games.html', directUrl: 'games.html', assetVersion: 'storyline-20261115' },
+    { type: 'games', src: 'games.html', directUrl: 'games.html', assetVersion: 'owner-guide-20261220' },
     { type: 'home' },
     { type: 'game-log', src: 'game-log.html', directUrl: 'game-log.html', assetVersion: 'tight-gaps-20261211' },
     { type: 'participation', src: 'participation.html', directUrl: 'participation.html', assetVersion: 'tight-gaps-20261211' },

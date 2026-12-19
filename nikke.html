@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="tokens.css?v=deploy-20261126">
     <link rel="stylesheet" href="nikke-storyline/storyline-base.css?v=inline-20261115">
     <link rel="stylesheet" href="nikke-storyline/beadyo.css?v=inline-20260929">
+    <script defer src="supabase.min.js?v=supabase-2-119-0"></script>
     <script src="beadyo-common.js?v=auth-security-20261105"></script>
     <style>
         * { box-sizing: border-box; }
@@ -159,6 +160,8 @@
             font-weight: 900;
             white-space: nowrap;
         }
+
+        .view-tab[hidden] { display: none; }
 
         .view-tab::before {
             content: "";
@@ -535,7 +538,7 @@
         @media (max-width: 780px) {
             .shell { padding-top: 16px; }
             .topbar { align-items: stretch; flex-direction: column; gap: 17px; }
-            .view-tabs { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+            .view-tabs { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); width: 100%; }
             .view-tab { justify-content: center; padding: 0 10px; }
             .briefing { grid-template-columns: 1fr; gap: 15px; padding: 17px; }
             .story-types { grid-template-columns: repeat(2, 1fr); margin: 15px 0; }
@@ -581,7 +584,7 @@
             </div>
             <nav class="view-tabs" aria-label="NIKKE 자료 선택">
                 <button class="view-tab active" type="button" data-view="story" aria-pressed="true">스토리 감상 순서</button>
-                <button class="view-tab" type="button" data-view="guide" aria-pressed="false">NIKKE 가이드</button>
+                <button class="view-tab" type="button" data-view="guide" aria-pressed="false" hidden>NIKKE 가이드</button>
             </nav>
         </header>
 
@@ -658,7 +661,6 @@
                     <iframe
                         class="guide-content-frame"
                         id="notion-frame"
-                        src="nikke-notion/skill.html?v=20261030-merged"
                         data-guide="skill"
                         title="NIKKE 육성 가이드"
                         loading="eager"
@@ -673,7 +675,7 @@
         const guides = {
             skill: {
                 title: '육성 가이드',
-                page: 'nikke-notion/skill.html?v=20261030-merged'
+                page: 'nikke-notion/skill.html?v=20261220-owner'
             }
         };
 
@@ -729,6 +731,7 @@
         }
 
         notionFrame.addEventListener('load', () => {
+            if (!notionFrame.getAttribute('src')) return;
             finishLoading(notionFrame);
             syncEmbeddedThemes();
             scheduleLayoutSync();
@@ -741,6 +744,7 @@
             }
 
 
+            if (!notionFrame.getAttribute('src')) return;
             const expectedPath = new URL(notionFrame.src, window.location.href).pathname;
             if (
                 event.origin !== window.location.origin ||
@@ -773,6 +777,7 @@
         document.querySelectorAll('.view-tab').forEach(tab => {
             tab.addEventListener('click', () => {
                 const view = tab.dataset.view;
+                if (view === 'guide' && !window.nikkeGuideUnlocked) return;
                 document.querySelectorAll('.view-tab').forEach(item => {
                     const active = item === tab;
                     item.classList.toggle('active', active);
@@ -831,15 +836,60 @@
             });
         });
 
-        if (location.hash === '#guide') {
-            document.querySelector('[data-view="guide"]')?.click();
+        // NIKKE 가이드는 오너 계정으로 로그인했을 때만 보여준다.
+        // 화면에서만 숨기는 처리라 정적 파일 자체의 접근을 막지는 않는다.
+        const guideTab = document.querySelector('[data-view="guide"]');
+        const storyTab = document.querySelector('[data-view="story"]');
+        const initialGuide = new URLSearchParams(location.search).get('guide');
+        let guideRequested = location.hash === '#guide' ||
+            Object.prototype.hasOwnProperty.call(guides, initialGuide);
+        let guideCheck = 0;
+        window.nikkeGuideUnlocked = false;
+
+        function setGuideUnlocked(unlocked) {
+            if (window.nikkeGuideUnlocked === unlocked) return;
+            window.nikkeGuideUnlocked = unlocked;
+            guideTab.hidden = !unlocked;
+            if (unlocked) {
+                document.getElementById('guide-loader').classList.remove('done');
+                notionFrame.src = (guides[notionFrame.dataset.guide] || guides.skill).page;
+                if (guideRequested) {
+                    guideTab.click();
+                    if (Object.prototype.hasOwnProperty.call(guides, initialGuide)) {
+                        document.querySelector(`.guide-card[data-guide="${initialGuide}"]`)?.click();
+                    }
+                }
+            } else {
+                if (guideTab.classList.contains('active')) storyTab.click();
+                // 로그아웃하면 이미 불러온 가이드 내용도 화면에서 비운다.
+                notionFrame.contentWindow?.location.replace('about:blank');
+                notionFrame.removeAttribute('src');
+            }
+            guideRequested = false;
+            scheduleLayoutSync();
         }
 
-        const initialGuide = new URLSearchParams(location.search).get('guide');
-        if (Object.prototype.hasOwnProperty.call(guides, initialGuide)) {
-            document.querySelector('[data-view="guide"]')?.click();
-            document.querySelector(`.guide-card[data-guide="${initialGuide}"]`)?.click();
+        async function refreshGuideAccess() {
+            const check = ++guideCheck;
+            let owner = false;
+            try {
+                const { data } = await getBeadyoSupabaseClient().auth.getSession();
+                owner = await isBeadyoOwnerEmail(data?.session?.user?.email);
+            } catch {}
+            if (check === guideCheck) setGuideUnlocked(owner);
         }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            void refreshGuideAccess();
+            try {
+                getBeadyoSupabaseClient().auth.onAuthStateChange(() => {
+                    setTimeout(() => { void refreshGuideAccess(); }, 0);
+                });
+            } catch {}
+        });
+        window.addEventListener('storage', event => {
+            if (event.key === null || /^sb-.+-auth-token$/.test(event.key)) void refreshGuideAccess();
+        });
 
         window.addEventListener('resize', scheduleLayoutSync);
         new ResizeObserver(scheduleLayoutSync).observe(document.querySelector('.shell'));
