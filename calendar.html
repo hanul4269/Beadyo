@@ -242,78 +242,6 @@
             transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.1s;
         }
         .today-btn:hover { background: var(--accent-light); border-color: var(--accent); color: var(--accent-dark); transform: translateY(-1px); }
-        .today-group { display: inline-flex; align-items: center; gap: 6px; }
-        /* 움직임 줄이기 설정이면 정지 이미지로 바뀜 */
-        .today-buddy-pic { display: contents; }
-        .today-buddy {
-            width: 32px; height: 32px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 2px solid var(--surface, #fff);
-            box-shadow: 0 2px 6px rgba(0,0,0,0.12);
-            flex-shrink: 0;
-            user-select: none;
-            -webkit-user-drag: none;
-        }
-        .today-buddy-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 0;
-            border: none;
-            background: none;
-            border-radius: 50%;
-            cursor: zoom-in;
-            transition: transform 0.12s;
-        }
-        .today-buddy-btn:hover { transform: scale(1.08) rotate(-4deg); }
-        .today-buddy-btn:focus-visible { outline: 2px solid var(--accent-dark, #4f7f25); outline-offset: 2px; }
-        .today-buddy-mini {
-            width: 22px; height: 22px;
-            border-radius: 50%;
-            object-fit: cover;
-            display: block;
-        }
-        #mobileBuddyBtn { display: none; }
-        .view-toggle #mobileBuddyBtn { padding: 2px; }
-
-        /* ── 움짤 크게 보기 ── */
-        .buddy-viewer-card {
-            position: relative;
-            width: min(84vw, 380px);
-            aspect-ratio: 1 / 1;
-            border-radius: 26px;
-            overflow: hidden;
-            border: 4px solid var(--surface, #fff);
-            /* 큰 파일을 받는 동안 작은 움짤을 먼저 보여 줌 */
-            background: #e9f3dc url("assets/calendar/today-buddy.webp?v=anim-20261221") center / cover no-repeat;
-            box-shadow: 0 18px 50px rgba(0,0,0,0.32);
-        }
-        .buddy-viewer-img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        .buddy-viewer-close {
-            position: absolute;
-            top: 10px; right: 10px;
-            width: 36px; height: 36px;
-            border: none;
-            border-radius: 50%;
-            background: rgba(0,0,0,0.5);
-            color: #fff;
-            font-size: 22px;
-            line-height: 1;
-            cursor: pointer;
-            display: flex; align-items: center; justify-content: center;
-        }
-        .buddy-viewer-close:hover { background: rgba(0,0,0,0.7); }
-        .buddy-viewer-close:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
-        @media (prefers-reduced-motion: no-preference) {
-            #buddyViewer.open .buddy-viewer-card { animation: buddyViewerIn 0.18s ease-out; }
-            @keyframes buddyViewerIn { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: none; } }
-        }
 
         .view-toggle {
             display: flex;
@@ -3183,7 +3111,6 @@
             .nav-btn {
                 display: none;
             }
-            .today-group,
             .today-btn {
                 display: none;
             }
@@ -3193,9 +3120,6 @@
             }
             #mobileTodayBtn {
                 display: inline-block;
-            }
-            #mobileBuddyBtn {
-                display: inline-flex;
             }
             .month-label {
                 min-width: auto;
@@ -3671,22 +3595,13 @@
 <!-- 네비게이션 -->
 <div class="cal-nav">
     <div class="nav-center">
-        <span class="today-group">
-            <button type="button" class="today-buddy-btn" onclick="openBuddyViewer()" aria-label="움짤 크게 보기" title="크게 보기">
-                <picture class="today-buddy-pic">
-                    <source srcset="assets/calendar/today-buddy-still.webp?v=20261221" media="(prefers-reduced-motion: reduce)">
-                    <img class="today-buddy" src="assets/calendar/today-buddy.webp?v=anim-20261221" alt="" aria-hidden="true" width="32" height="32" decoding="async">
-                </picture>
-            </button>
-            <button class="today-btn" onclick="goToday()">Today</button>
-        </span>
+        <button class="today-btn" onclick="goToday()">Today</button>
         <button class="nav-btn prev" onclick="changeMonth(-1)" data-tip="이전 달">&#8249;</button>
         <span class="month-label" id="monthLabel"></span>
         <button class="nav-btn next" onclick="changeMonth(1)" data-tip="다음 달">&#8250;</button>
         <div class="view-toggle" role="group" aria-label="캘린더 보기">
             <button type="button" id="weekModeBtn" onclick="setViewMode('week')">주간</button>
             <button type="button" id="monthModeBtn" onclick="setViewMode('month')">월간</button>
-            <button type="button" id="mobileBuddyBtn" class="today-buddy-btn" onclick="openBuddyViewer()" aria-label="움짤 크게 보기"><picture class="today-buddy-pic"><source srcset="assets/calendar/today-buddy-still.webp?v=20261221" media="(prefers-reduced-motion: reduce)"><img class="today-buddy-mini" src="assets/calendar/today-buddy.webp?v=anim-20261221" alt="" aria-hidden="true" width="22" height="22" decoding="async"></picture></button>
             <button type="button" id="mobileTodayBtn" onclick="goToday()">Today</button>
             <button type="button" onclick="openUpModal()"><img src="stickers/s8.webp" alt="" style="width:14px;height:14px;vertical-align:middle;margin-right:3px;">UP</button>
             <button type="button" class="paint-launcher" onclick="openPaintModal()" title="그림판" aria-label="그림판 열기">
@@ -4109,35 +4024,6 @@
         </div>
     </div>
 </div>
-
-<div class="modal-overlay" id="buddyViewer" onmousedown="if(event.target===this)closeBuddyViewer()">
-    <div class="buddy-viewer-card" role="dialog" aria-modal="true" aria-label="움짤 크게 보기">
-        <img class="buddy-viewer-img" id="buddyViewerImg" alt="초록 머리 캐릭터 움짤" width="420" height="420" decoding="async">
-        <button type="button" class="buddy-viewer-close" onclick="closeBuddyViewer()" aria-label="닫기">×</button>
-    </div>
-</div>
-<script>
-    // Today 옆 움짤 크게 보기: 큰 파일은 처음 열 때만 받는다.
-    (() => {
-        const LARGE = 'assets/calendar/today-buddy-large.webp?v=20261221';
-        const LARGE_STILL = 'assets/calendar/today-buddy-large-still.webp?v=20261221';
-        window.openBuddyViewer = function () {
-            const overlay = document.getElementById('buddyViewer');
-            const img = document.getElementById('buddyViewerImg');
-            const still = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-            const src = still ? LARGE_STILL : LARGE;
-            if (img.getAttribute('src') !== src) img.setAttribute('src', src);
-            overlay.classList.add('open');
-            window.BeadyoModalFocus?.activate(overlay, closeBuddyViewer);
-        };
-        window.closeBuddyViewer = function () {
-            const overlay = document.getElementById('buddyViewer');
-            if (!overlay.classList.contains('open')) return;
-            overlay.classList.remove('open');
-            window.BeadyoModalFocus?.release(overlay);
-        };
-    })();
-</script>
 
 </body>
 </html>

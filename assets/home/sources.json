@@ -70,6 +70,28 @@
       "animation_bytes": null,
       "output": "forest-background.webp",
       "output_sha256": "c0a44da929ad384c4b0231acef0e8992a361518b9d9d8faffc2388f919b468a0"
+    },
+    {
+      "source": "420_420soop-ezgif.com-optimize.gif",
+      "provenance": "User supplied the GIF in chat and requested its use under the HOME photo strip on 2026-12-22.",
+      "source_bytes": 731259,
+      "source_size": [
+        420,
+        420
+      ],
+      "display_size": [
+        420,
+        420
+      ],
+      "frames": 24,
+      "duration_ms": 4800,
+      "extraction": "Poster is the first frame as lossy WebP; animation keeps all 24 frames at 200ms each as lossy WebP.",
+      "poster_bytes": 30706,
+      "animation_bytes": 428794,
+      "output": "buddy.webp",
+      "output_animation": "buddy-motion.webp",
+      "output_sha256": "4caa534b6ccccb36d0153986df71b92aa0f5ed34ff9e626d999c788c4f76e16f",
+      "output_animation_sha256": "2ed7688e74242cb45c13053b09c964fa14786218b49b83748c54a10705ed98b9"
     }
   ]
 }

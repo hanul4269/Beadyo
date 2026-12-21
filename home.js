@@ -40,12 +40,13 @@
         return `<div data-home-live-media><a class="home-live-thumbnail" data-home-live-thumbnail href="${SOOP}" target="_blank" rel="noopener noreferrer" hidden><img data-home-broadcast-image alt="현재 구슬요 SOOP 방송 썸네일" width="640" height="360" decoding="async"></a>${motionImage('wave', '손을 흔드는 구슬요', 480, 480)}</div>`;
     }
     function photoStrip() {
-        return `<aside class="home-photostrip" aria-label="슬요네컷">
+        return `<div class="home-side"><aside class="home-photostrip" aria-label="슬요네컷">
             <button type="button" class="home-photostrip-open" data-home-photo-open aria-label="슬요네컷 사진 크게 보기" aria-haspopup="dialog" aria-controls="home-photo-dialog">
                 <img src="assets/home/photostrip-20261026.webp" alt="네 가지 표정의 구슬요가 담긴 홀로그램 네컷 사진, 2026년 10월 26일" width="600" height="1800" decoding="async">
                 <span class="home-photostrip-hint">크게 보기 <span aria-hidden="true">↗</span></span>
             </button>
         </aside>
+        <figure class="home-side-art" data-home-motion-frame><img src="assets/home/buddy.webp?v=20261222" data-home-poster="assets/home/buddy.webp?v=20261222" data-home-animation="assets/home/buddy-motion.webp?v=20261222" alt="눈물이 그렁그렁한 초록 머리 캐릭터" width="420" height="420" loading="lazy" decoding="async"><figcaption hidden><span class="home-motion-note" role="status"></span></figcaption></figure></div>
         <dialog class="home-photo-dialog" id="home-photo-dialog" aria-labelledby="home-photo-title">
             <div class="home-photo-toolbar"><h2 id="home-photo-title">슬요네컷 <span>2026.10.26</span></h2><button type="button" class="home-photo-close" data-home-photo-close autofocus aria-label="사진 닫기">닫기 <span aria-hidden="true">×</span></button></div>
             <img data-home-photo-full alt="구슬요 슬요네컷 전체 사진" width="1448" height="4344" decoding="async">
