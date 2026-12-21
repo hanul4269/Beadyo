@@ -242,6 +242,26 @@
             transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.1s;
         }
         .today-btn:hover { background: var(--accent-light); border-color: var(--accent); color: var(--accent-dark); transform: translateY(-1px); }
+        .today-group { display: inline-flex; align-items: center; gap: 6px; }
+        /* 움직임 줄이기 설정이면 정지 이미지로 바뀜 */
+        .today-buddy-pic { display: contents; }
+        .today-buddy {
+            width: 32px; height: 32px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--surface, #fff);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+            flex-shrink: 0;
+            user-select: none;
+            -webkit-user-drag: none;
+        }
+        .today-buddy-mini {
+            width: 16px; height: 16px;
+            border-radius: 50%;
+            object-fit: cover;
+            vertical-align: middle;
+            margin-right: 4px;
+        }
 
         .view-toggle {
             display: flex;
@@ -3111,6 +3131,7 @@
             .nav-btn {
                 display: none;
             }
+            .today-group,
             .today-btn {
                 display: none;
             }
@@ -3595,14 +3616,20 @@
 <!-- 네비게이션 -->
 <div class="cal-nav">
     <div class="nav-center">
-        <button class="today-btn" onclick="goToday()">Today</button>
+        <span class="today-group">
+            <picture class="today-buddy-pic">
+                <source srcset="assets/calendar/today-buddy-still.webp?v=20261221" media="(prefers-reduced-motion: reduce)">
+                <img class="today-buddy" src="assets/calendar/today-buddy.webp?v=anim-20261221" alt="" aria-hidden="true" width="32" height="32" decoding="async">
+            </picture>
+            <button class="today-btn" onclick="goToday()">Today</button>
+        </span>
         <button class="nav-btn prev" onclick="changeMonth(-1)" data-tip="이전 달">&#8249;</button>
         <span class="month-label" id="monthLabel"></span>
         <button class="nav-btn next" onclick="changeMonth(1)" data-tip="다음 달">&#8250;</button>
         <div class="view-toggle" role="group" aria-label="캘린더 보기">
             <button type="button" id="weekModeBtn" onclick="setViewMode('week')">주간</button>
             <button type="button" id="monthModeBtn" onclick="setViewMode('month')">월간</button>
-            <button type="button" id="mobileTodayBtn" onclick="goToday()">Today</button>
+            <button type="button" id="mobileTodayBtn" onclick="goToday()"><picture class="today-buddy-pic"><source srcset="assets/calendar/today-buddy-still.webp?v=20261221" media="(prefers-reduced-motion: reduce)"><img class="today-buddy-mini" src="assets/calendar/today-buddy.webp?v=anim-20261221" alt="" aria-hidden="true" width="16" height="16" decoding="async"></picture>Today</button>
             <button type="button" onclick="openUpModal()"><img src="stickers/s8.webp" alt="" style="width:14px;height:14px;vertical-align:middle;margin-right:3px;">UP</button>
             <button type="button" class="paint-launcher" onclick="openPaintModal()" title="그림판" aria-label="그림판 열기">
                 <svg viewBox="0 0 24 24"><path d="M4 16.5V20h3.5L18.2 9.3l-3.5-3.5L4 16.5Z"/><path d="m13.5 7 3.5 3.5"/><path d="M5 21h14"/></svg>

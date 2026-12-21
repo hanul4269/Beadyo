@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
   "rangeLabel": "최근 2개월 주요 변경점",
-  "updatedAt": "2026.12.20",
+  "updatedAt": "2026.12.21",
   "notes": [
+    {
+      "date": "2026.12.21",
+      "tag": "관리",
+      "items": [
+        "일정표 Today 버튼 옆에 작은 움짤을 넣었어요"
+      ]
+    },
     {
       "date": "2026.12.20",
       "tag": "관리",
