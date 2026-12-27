@@ -6583,6 +6583,58 @@
         "온라인 직소 퍼즐",
         "웹게임"
       ]
+    },
+    "pubes": {
+      "genres": [
+        "action",
+        "adventure"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/4357470/",
+      "sourceTags": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ]
+    },
+    "where-to-pee": {
+      "genres": [
+        "simulation"
+      ],
+      "sourceUrl": "https://store.steampowered.com/app/5548820/",
+      "sourceTags": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ]
+    },
+    "se-n-web-games": {
+      "genres": [
+        "simulation"
+      ],
+      "sourceUrl": "https://se-n.com/?lang=ko",
+      "sourceTags": [
+        "웹게임",
+        "미니게임 모음"
+      ]
+    },
+    "metro-typing": {
+      "genres": [],
+      "sourceUrl": "https://metrotyping.kr/",
+      "sourceTags": [
+        "타이핑",
+        "지하철·버스 노선",
+        "웹게임"
+      ]
+    },
+    "nisemono-ai": {
+      "genres": [
+        "party-social"
+      ],
+      "sourceUrl": "https://nisemono-ai.pages.dev/ko/",
+      "sourceTags": [
+        "웹게임",
+        "질문·답변"
+      ]
     }
   }
 }
